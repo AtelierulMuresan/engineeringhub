@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:30:04.725490+00:00",
+  "updated": "2026-11-30T13:03:55.166746+00:00",
   "feeds": [
     {
       "name": "BMW Group PressClub",
@@ -89,14 +89,120 @@
     {
       "name": "Automotive World",
       "cat": "automotive",
-      "items": [],
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://www.automotiveworld.com/feed/"
+      "items": [
+        {
+          "title": "Global light vehicle sales forecast – November 2026 edition",
+          "link": "https://www.automotiveworld.com/data/global-light-vehicle-sales-forecast-november-2026-edition/",
+          "date": "2026-11-30T08:29:30+00:00",
+          "image": "https://www.automotiveworld.com/app/uploads/2024/04/cropped-cropped-aw-favicon-18-32x32.png",
+          "summary": "Automotive World's monthly global LV sales forecast provides a snapshot of past and future sales volumes broken down by region. By Jonathan Storey The post Global light vehicle…"
+        },
+        {
+          "title": "Volkswagen and Accenture turn IAV into AI engineering JV",
+          "link": "https://www.automotiveworld.com/news/volkswagen-and-accenture-turn-iav-into-ai-engineering-jv/",
+          "date": "2026-11-30T06:15:46+00:00",
+          "image": "https://www.automotiveworld.com/app/uploads/2024/04/cropped-cropped-aw-favicon-18-32x32.png",
+          "summary": "Accenture is betting that vehicle software engineering can be resold to aerospace and defence clients facing the same complexity The post Volkswagen and Accenture turn IAV into AI…"
+        },
+        {
+          "title": "Seres Group’s Aito enters UAE with two localised SUVs",
+          "link": "https://www.automotiveworld.com/news/seres-groups-aito-enters-uae-with-two-localised-suvs/",
+          "date": "2026-11-30T06:10:40+00:00",
+          "image": "https://www.automotiveworld.com/app/uploads/2024/04/cropped-cropped-aw-favicon-18-32x32.png",
+          "summary": "By launching with stock, service centres and roadside support in place, Aito is treating after-sales as part of its product in the UAE The post Seres Group’s Aito enters UAE with…"
+        },
+        {
+          "title": "Toyota Industries and onsemi team up on e-compressor work",
+          "link": "https://www.automotiveworld.com/news/toyota-industries-and-onsemi-team-up-on-e-compressor-work/",
+          "date": "2026-11-30T06:05:56+00:00",
+          "image": "https://www.automotiveworld.com/app/uploads/2024/04/cropped-cropped-aw-favicon-18-32x32.png",
+          "summary": "As electrified vehicles run hotter at higher voltages, the electric compressor is now as much an electronics task as a mechanical one The post Toyota Industries and onsemi team up…"
+        },
+        {
+          "title": "Pony.ai wins approval for robotaxi testing in Changsha",
+          "link": "https://www.automotiveworld.com/news/pony-ai-wins-approval-for-robotaxi-testing-in-changsha/",
+          "date": "2026-11-30T06:00:28+00:00",
+          "image": "https://www.automotiveworld.com/app/uploads/2024/04/cropped-cropped-aw-favicon-18-32x32.png",
+          "summary": "Pony.ai’s move into Changsha tests whether lessons from China’s biggest cities can speed robotaxi rollouts in second-tier markets The post Pony.ai wins approval for robotaxi…"
+        },
+        {
+          "title": "WeRide gains ISO 24089 certification for OTA update safety",
+          "link": "https://www.automotiveworld.com/news/weride-gains-iso-24089-certification-for-ota-update-safety/",
+          "date": "2026-11-30T05:55:39+00:00",
+          "image": "https://www.automotiveworld.com/app/uploads/2024/04/cropped-cropped-aw-favicon-18-32x32.png",
+          "summary": "As autonomous fleets rely on frequent remote updates, WeRide is treating certified update processes as a passport to new markets The post WeRide gains ISO 24089 certification for…"
+        },
+        {
+          "title": "Scania Next Era named Chinese Truck of the Year 2027",
+          "link": "https://www.automotiveworld.com/news/scania-next-era-named-chinese-truck-of-the-year-2027/",
+          "date": "2026-11-30T05:50:35+00:00",
+          "image": "https://www.automotiveworld.com/app/uploads/2024/04/cropped-cropped-aw-favicon-18-32x32.png",
+          "summary": "Scania’s award suggests that European truckmakers can compete in China by building locally and adopting Chinese technology The post Scania Next Era named Chinese Truck of the Year…"
+        },
+        {
+          "title": "Changan SDA Pilot Ultra 2.0 links parking and city driving",
+          "link": "https://www.automotiveworld.com/news/changan-sda-pilot-ultra-2-0-links-parking-and-city-driving/",
+          "date": "2026-11-30T05:45:57+00:00",
+          "image": "https://www.automotiveworld.com/app/uploads/2024/04/cropped-cropped-aw-favicon-18-32x32.png",
+          "summary": "Changan is treating driver assistance as a live service, shipping frequent gains to owners as it competes on software in China The post Changan SDA Pilot Ultra 2.0 links parking…"
+        },
+        {
+          "title": "MAN hands VAG 21 e-buses powered by Nuremberg-made packs",
+          "link": "https://www.automotiveworld.com/news/man-hands-vag-21-e-buses-powered-by-nuremberg-made-packs/",
+          "date": "2026-11-30T05:40:29+00:00",
+          "image": "https://www.automotiveworld.com/app/uploads/2024/04/cropped-cropped-aw-favicon-18-32x32.png",
+          "summary": "Putting its own Nuremberg battery packs into local buses gives MAN a showcase for keeping e-bus value creation inside Germany The post MAN hands VAG 21 e-buses powered by…"
+        },
+        {
+          "title": "GAC own-brand exports more than double to 223,000 units",
+          "link": "https://www.automotiveworld.com/news/gac-own-brand-exports-more-than-double-to-223000-units/",
+          "date": "2026-11-30T05:35:01+00:00",
+          "image": "https://www.automotiveworld.com/app/uploads/2024/04/cropped-cropped-aw-favicon-18-32x32.png",
+          "summary": "GAC’s exports have more than doubled, and the harder task now is turning that volume into durable local businesses abroad The post GAC own-brand exports more than double to…"
+        }
+      ],
+      "ok": true,
+      "from_cache": false
     },
     {
       "name": "Automotive News Europe",
       "cat": "automotive",
       "items": [
+        {
+          "title": "Ford works to root out ‘numerous’ problems with innovative Fathom EV before truck reaches customers",
+          "link": "https://www.autonews.com/ford/an-ford-fathom-launch-risks-1130/",
+          "date": "2026-11-30T11:00:00+00:00",
+          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/Y9ENw9JZDG0Eyg0TIhVVZnih6d8=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/VHUJXV4ONFBIPMVMNC3SLOCK7M.jpeg",
+          "summary": "Ford officials say they've found many small issues while building prototypes of the Fathom electric pickup but are confident they can work out the bugs before the vehicle's launch…"
+        },
+        {
+          "title": "Toyota to sell U.S.-built Camry in Japan; set to outpace Tundra, Highlander sales",
+          "link": "https://www.autonews.com/toyota/an-toyota-camry-japan-imports-american-1130/",
+          "date": "2026-11-30T11:00:00+00:00",
+          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/FLbfs1Lp7f1nwCKUc4oOj8oZYYA=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/7W5GNDBT4BAVDLRCM3BFBSC2LY.jpg",
+          "summary": "Toyota expects far greater Camry sales in Japan than the Tundra pickup and Highlander crossover, its other reverse-import experiments."
+        },
+        {
+          "title": "Czech group to buy German supplier Kiekert, ending Chinese ownership struggles",
+          "link": "https://www.autonews.com/manufacturing/suppliers/ane-germany-kiekert-czech-purchase-cut-china-ties-1130/",
+          "date": "2026-11-30T10:56:27+00:00",
+          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/fzKvuf7w-lb9WI1uVgo1-Jxfx5w=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/HN4LFFVDWJDX5KU2URPSN3JLYA.jpg",
+          "summary": "Czech investment group Akipia is acquiring Kiekert's assets, as Chinese ownership ties increasingly hurt European suppliers that depend on U.S. customers and financing."
+        },
+        {
+          "title": "BYD targets 140,000-unit annual capacity with French plant purchase",
+          "link": "https://www.autonews.com/byd/ane-china-byd-europe-plant-preparation-1130/",
+          "date": "2026-11-30T09:41:24+00:00",
+          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/TbfyDq43JxNs2T-yaiTKu_dAXeM=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/V5UPOTKDFRCZ7BYJOYMEMDPM4U.jpg",
+          "summary": "BYD aims to begin production at Mercedes' former Smart factory in France by the end of 2027, with plans to increase annual output to 140,000 vehicles."
+        },
+        {
+          "title": "Stellantis CEO Antonio Filosa to lead Europe’s auto lobby as EU weighs reforms",
+          "link": "https://www.autonews.com/stellantis/ane-stellantis-ceo-filosa-new-acea-president-1130/",
+          "date": "2026-11-30T07:49:49+00:00",
+          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/3LVgkxzeqYvedLIoM6KQrCB6w3Q=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/VUEQWWOXW5EP5BHNIIXLRV2G6Q.jpg",
+          "summary": "Stellantis CEO Antonio Filosa will succeed Mercedes's Ola Kallenius as ACEA president, putting him in charge of European automaker lobbying as the EU weighs 2035 combustion engine…"
+        },
         {
           "title": "European automakers win delay to plug-in hybrid emissions rule changes",
           "link": "https://www.autonews.com/manufacturing/automakers/ane-plug-in-hybrid-stricter-emissions-delayed-by-eu-1129/",
@@ -131,41 +237,6 @@
           "date": "2026-11-29T11:00:00+00:00",
           "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/tnrsDUNHUqYCmKA4MimFX7XQvqA=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/2MVR3T7DTFEB7MXFBHMGE5WDQE.jpg",
           "summary": "Bespoke orders of one-of-one vehicles are growing as the number of automakers offering to build vehicles with nonstandard colors and trim details filters down to mainstream brands."
-        },
-        {
-          "title": "JLR leans into bespoke vehicles to leverage its legacy and pad profits",
-          "link": "https://www.autonews.com/jaguar-land-rover/an-jlr-expands-bespoke-with-87-million-investment-1129/",
-          "date": "2026-11-29T11:00:00+00:00",
-          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/YWsoOf3bYi0ela5H8BFu66klELg=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/VYXART5XGFHLLINLGDDKDGXABQ.jpg",
-          "summary": "In a low-risk bet aimed at boosting revenue, JLR is investing $87 million at plants in England and Slovakia to double bespoke output, adding Defender and later Jaguar EVs as it…"
-        },
-        {
-          "title": "ANC Podcast Replay | The week’s top stories and Toyota’s Cyril Dimitris on sales, EVs, more",
-          "link": "https://www.autonews.com/podcasts/canada-conversations/anc-automotive-news-canada-podcast-cyril-dimitris-replay/",
-          "date": "2026-11-27T19:46:40+00:00",
-          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/qlKrhm_fNB7Zd_7746UkhtCeG3I=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/QUL4G72GRZC2BL4XIZGONI242Y.jpg",
-          "summary": "Trump’s looming tariff increase; Chinese waffle on Canadian output; Linamar expansion. Plus, in a replay of the July 31 episode, Toyota Canada CEO Cyril Dimitris talks sales,…"
-        },
-        {
-          "title": "5 stories shaping Canadian auto this week: Tariffs biggest trade hurdle, China weighs production, more",
-          "link": "https://www.autonews.com/manufacturing/anc-canadian-auto-news-week-nov-23-2026/",
-          "date": "2026-11-27T19:46:17+00:00",
-          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/k35XvULJUGoHZgaeCprwQD0x8R0=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/2LEDM27U2NBPTNWPQMGYWWPN3A.jpg",
-          "summary": "Here are the most-read Automotive News Canada stories for the week of Nov. 23."
-        },
-        {
-          "title": "Poilievre heading to Washington next week as Canada-U.S. trade talks continue",
-          "link": "https://www.autonews.com/canada/anc-poilievre-washington-trade-talks/",
-          "date": "2026-11-27T19:21:55+00:00",
-          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/Ypk297retKIiouT4H85atweYzXk=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/VWXN43DCBRGOVJYYMU7H3BM72I.jpg",
-          "summary": "Conservative Leader Pierre Poilievre will be in the U.S. capital on Dec. 3 for a fireside chat at an International Democracy Union conference and to deliver a speech at the…"
-        },
-        {
-          "title": "VW on the hook for Tiguan that strands driver in the U.S.",
-          "link": "https://www.autonews.com/retail/anc-legal-vw-tiguan-strands-driver/",
-          "date": "2026-11-27T19:16:30+00:00",
-          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/LGhIzn_zUhtfmqeYF2cqr9OuImk=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/IMK43RLCXRG4BLK5EJPY5WXIIA.png",
-          "summary": "A Tiguan stopped without warning on a highway in New Jersey."
         }
       ],
       "ok": true,
@@ -175,6 +246,13 @@
       "name": "InsideEVs",
       "cat": "automotive",
       "items": [
+        {
+          "title": "Europe’s New Emissions Rule Has Something To Say About EV Batteries",
+          "link": "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/",
+          "date": "2026-11-30T10:48:17+00:00",
+          "image": "https://cdn.motor1.com/images/mgl/pb8n7g/s3/bmw-i3-xdrive-50.jpg",
+          "summary": "Euro 7 sets EV battery health minimums and lets drivers check theirs."
+        },
         {
           "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
           "link": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
@@ -237,13 +315,6 @@
           "date": "2026-11-26T08:03:01+00:00",
           "image": "https://cdn.motor1.com/images/mgl/y23Mpb/s3/ionna-rechargery-alpitronic-hyperchargers.jpg",
           "summary": "The up-and-coming EV charging network is halving prices across its network, just in time for Thanksgiving travel."
-        },
-        {
-          "title": "Europe Gets This Tiny New Suzuki EV. It Makes A Mini Look Big",
-          "link": "https://insideevs.com/news/816798/suzuki-ignis-ev-unveiled-europe/",
-          "date": "2026-11-25T18:59:40+00:00",
-          "image": "https://cdn.motor1.com/images/mgl/y21WVk/s3/suzuki-ignis-2027.jpg",
-          "summary": "The new electric Ignis is a foot shorter than a two-door Mini Cooper S, yet Suzuki still found room for rear doors and four seats."
         }
       ],
       "ok": true,
@@ -346,74 +417,74 @@
       "cat": "automotive",
       "items": [
         {
-          "title": "TNB Remaco Reverse Engineers and 3D Prints Impeller with Meltio as Alternative to Two-Month Conventional Route",
-          "link": "https://3dprintingindustry.com/news/tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route-257392/?utm_source=rss&utm_medium=rss&utm_campaign=tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route",
-          "date": "2026-11-29T07:59:36+00:00",
+          "title": "Matsuura Opens the Door to Affordable MJF in the UK",
+          "link": "https://3dprintingindustry.com/news/matsuura-opens-the-door-to-affordable-mjf-in-the-uk-257624/?utm_source=rss&utm_medium=rss&utm_campaign=matsuura-opens-the-door-to-affordable-mjf-in-the-uk",
+          "date": "2026-11-30T11:51:24+00:00",
           "image": "https://3dprintingindustry.com/wp-content/uploads/2021/05/favicon.ico",
-          "summary": "TNB Remaco, which supports power generation and oil and gas plants, has reverse engineered and 3D printed an open impeller for pumps and compressors using wire-laser metal…"
+          "summary": "Most manufacturers who have evaluated Multi Jet Fusion know the moment the conversation stalls: the hardware cost. With first deliveries expected in early 2027, the HP Multi Jet…"
         },
         {
-          "title": "Pratt & Whitney Develops Valox Drone and Munitions Engines Using 3D Printing That Can Make Parts in Under a Week",
-          "link": "https://3dprintingindustry.com/news/pratt-whitney-develops-valox-drone-and-munitions-engines-using-3d-printing-that-can-make-parts-in-under-a-week-257386/?utm_source=rss&utm_medium=rss&utm_campaign=pratt-whitney-develops-valox-drone-and-munitions-engines-using-3d-printing-that-can-make-parts-in-under-a-week",
-          "date": "2026-11-29T07:47:11+00:00",
+          "title": "CR-3D adds direct pellet extrusion with P65X+: Technical Specifications and Pricing",
+          "link": "https://3dprintingindustry.com/news/cr-3d-adds-direct-pellet-extrusion-with-p65x-technical-specifications-and-pricing-257585/?utm_source=rss&utm_medium=rss&utm_campaign=cr-3d-adds-direct-pellet-extrusion-with-p65x-technical-specifications-and-pricing",
+          "date": "2026-11-30T11:49:21+00:00",
           "image": "https://3dprintingindustry.com/wp-content/uploads/2021/05/favicon.ico",
-          "summary": "RTX business Pratt &#38; Whitney is developing Valox, a family of lightweight engines for small munitions and uncrewed aircraft, using metal additive manufacturing (AM) and a…"
+          "summary": "German 3D printer manufacturer CR-3D has introduced the P65X+, an industrial polymer 3D printer that processes plastic pellets directly rather than relying on conventional…"
         },
         {
-          "title": "Geely Uses 3D Scanning to Measure Crash Deformation and Support Simulation Checks",
-          "link": "https://3dprintingindustry.com/news/geely-uses-3d-scanning-to-measure-crash-deformation-and-support-simulation-checks-257375/?utm_source=rss&utm_medium=rss&utm_campaign=geely-uses-3d-scanning-to-measure-crash-deformation-and-support-simulation-checks",
-          "date": "2026-11-29T07:24:45+00:00",
+          "title": "Simplify3D 6.0 Can Cut Support Material and Print Time by Half",
+          "link": "https://3dprintingindustry.com/news/simplify3d-6-0-can-cut-support-material-and-print-time-by-half-257398/?utm_source=rss&utm_medium=rss&utm_campaign=simplify3d-6-0-can-cut-support-material-and-print-time-by-half",
+          "date": "2026-11-30T11:48:16+00:00",
           "image": "https://3dprintingindustry.com/wp-content/uploads/2021/05/favicon.ico",
-          "summary": "Automaker Geely is using the FreeScan Trak Pro Series, an optical tracking 3D scanning system from SHINING 3D Metrology, to analyze how vehicle bodies deform in crash tests. The…"
+          "summary": "Cincinnati-based Simplify3D released Version 6.0 of its professional 3D printing software on November 17, 2026. The main additions are a completely rebuilt support structure…"
         },
         {
-          "title": "Paanduv adds part-scale analysis and WAAM simulation to AM PravaH v3.0",
-          "link": "https://3dprintingindustry.com/news/paanduv-adds-part-scale-analysis-and-waam-simulation-to-am-pravah-v3-0-257497/?utm_source=rss&utm_medium=rss&utm_campaign=paanduv-adds-part-scale-analysis-and-waam-simulation-to-am-pravah-v3-0",
-          "date": "2026-11-28T11:04:02+00:00",
-          "image": "https://3dprintingindustry.com/wp-content/uploads/2021/05/favicon.ico",
-          "summary": "Indian engineering simulation software developer Paanduv Applications has released AM PravaH v3.0, introducing part-scale thermo-mechanical analysis, Wire Arc Additive…"
+          "title": "Prusa’s Free Beta Puts Its 3D Printers Inside AI Chat",
+          "link": "https://3dprintingindustry.com/news/prusas-free-beta-puts-its-3d-printers-inside-ai-chat-257518/?utm_source=rss&utm_medium=rss&utm_campaign=prusas-free-beta-puts-its-3d-printers-inside-ai-chat",
+          "date": "2026-11-30T11:47:44+00:00",
+          "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/6df874fa-d0ef-4d08-a7b0-43351f6c30e3-150x100.avif",
+          "summary": "Prusa Research has released Prusa MCP, a free beta service that connects AI assistants such as Claude and ChatGPT to Prusa 3D printers. Inside a single conversation, an assistant…"
         },
         {
-          "title": "Fixing a Turbine Blade Instead of Replacing It: Fives AddUp and ADAXIS Show DED Repair",
-          "link": "https://3dprintingindustry.com/news/fixing-a-turbine-blade-instead-of-replacing-it-fives-addup-and-adaxis-show-ded-repair-257531/?utm_source=rss&utm_medium=rss&utm_campaign=fixing-a-turbine-blade-instead-of-replacing-it-fives-addup-and-adaxis-show-ded-repair",
-          "date": "2026-11-28T10:59:20+00:00",
+          "title": "VulcanForms orders 200 metal 3D printers in EOS’s largest-ever order",
+          "link": "https://3dprintingindustry.com/news/vulcanforms-orders-200-metal-3d-printers-in-eoss-largest-ever-order-257597/?utm_source=rss&utm_medium=rss&utm_campaign=vulcanforms-orders-200-metal-3d-printers-in-eoss-largest-ever-order",
+          "date": "2026-11-30T11:45:22+00:00",
           "image": "https://3dprintingindustry.com/wp-content/uploads/2021/05/favicon.ico",
-          "summary": "Fives AddUp and French software developer ADAXIS have formed a strategic partnership that makes ADAXIS&#8217; AdaOne software compatible with AddUp&#8217;s BeAM 400 and BeAM 800…"
+          "summary": "US digital manufacturing company VulcanForms has ordered 200 EOS M4 ONYX metal 3D printers and ancillary equipment, in what EOS describes as the largest single order in its…"
         },
         {
-          "title": "MIT’s 3D Printed Materials Keep Damage 37% More Spread Out, Mitigating Collapse",
-          "link": "https://3dprintingindustry.com/news/mits-3d-printed-materials-keep-damage-37-more-spread-out-mitigating-collapse-257507/?utm_source=rss&utm_medium=rss&utm_campaign=mits-3d-printed-materials-keep-damage-37-more-spread-out-mitigating-collapse",
-          "date": "2026-11-28T10:48:04+00:00",
+          "title": "DWS Systems introduces HYBRID SLA for multi-material 3D printing",
+          "link": "https://3dprintingindustry.com/news/dws-systems-introduces-hybrid-sla-for-multi-material-3d-printing-257589/?utm_source=rss&utm_medium=rss&utm_campaign=dws-systems-introduces-hybrid-sla-for-multi-material-3d-printing",
+          "date": "2026-11-30T11:26:24+00:00",
           "image": "https://3dprintingindustry.com/wp-content/uploads/2021/05/favicon.ico",
-          "summary": "Researchers at MIT and Northeastern University have created a new class of 3D printed &#8220;scale-rich metamaterials&#8221; that replace a repeating unit cell with a disordered…"
+          "summary": "Italian additive manufacturing developer DWS Systems has introduced HYBRID SLA, a proprietary stereolithography (SLA) technology designed to combine SLA resolution and surface…"
         },
         {
-          "title": "Bambu Lab Enters 3D Scanning With $1,699 S1 and Free Pro Editing Tools",
-          "link": "https://3dprintingindustry.com/news/bambu-lab-enters-3d-scanning-with-1699-s1-and-free-pro-editing-tools-257522/?utm_source=rss&utm_medium=rss&utm_campaign=bambu-lab-enters-3d-scanning-with-1699-s1-and-free-pro-editing-tools",
-          "date": "2026-11-28T10:28:08+00:00",
+          "title": "Defense Packaging Supplier Alta Max Adds Impossible Objects CBAM 25 Composite 3D Printer",
+          "link": "https://3dprintingindustry.com/news/defense-packaging-supplier-alta-max-adds-impossible-objects-cbam-25-composite-3d-printer-257563/?utm_source=rss&utm_medium=rss&utm_campaign=defense-packaging-supplier-alta-max-adds-impossible-objects-cbam-25-composite-3d-printer",
+          "date": "2026-11-30T11:26:06+00:00",
           "image": "https://3dprintingindustry.com/wp-content/uploads/2021/05/favicon.ico",
-          "summary": "Bambu Lab has launched the S1, its first 3D scanner, priced at $1,699 for a single unit. The wireless handheld device comes with Bambu Scan, a free application whose full editing…"
+          "summary": "Alta Max, LLC, a New Orleans supplier of specialty and military packaging, seals, and precision components for the U.S. Department of Defense (DOD) and its prime contractors, will…"
         },
         {
-          "title": "Sinto Exits 3DCERAM as Employees Take Over Ceramic AM Firm in Management Buyout",
-          "link": "https://3dprintingindustry.com/news/sinto-exits-3dceram-as-employees-take-over-ceramic-am-firm-in-management-buyout-257460/?utm_source=rss&utm_medium=rss&utm_campaign=sinto-exits-3dceram-as-employees-take-over-ceramic-am-firm-in-management-buyout",
-          "date": "2026-11-28T10:14:29+00:00",
+          "title": "Cognitive Design 2.3 brings automated DoE to concept-stage engineering",
+          "link": "https://3dprintingindustry.com/news/cognitive-design-2-3-brings-automated-doe-to-concept-stage-engineering-257607/?utm_source=rss&utm_medium=rss&utm_campaign=cognitive-design-2-3-brings-automated-doe-to-concept-stage-engineering",
+          "date": "2026-11-30T11:11:08+00:00",
           "image": "https://3dprintingindustry.com/wp-content/uploads/2021/05/favicon.ico",
-          "summary": "Four employees of 3DCERAM, the ceramic additive manufacturing (AM) company based in Bonnac-la-Côte, France, have proposed buying the business through a management buyout. Its…"
+          "summary": "French engineering software developer Cognitive Design Systems (CDS) has released Cognitive Design 2.3, adding an automated Design of Experiments (DoE) workflow for comparing part…"
         },
         {
-          "title": "JEOL Launches Electron Beam Metal 3D Printer for Tungsten 3D Printing: Technical Specifications and Pricing",
-          "link": "https://3dprintingindustry.com/news/jeol-launches-electron-beam-metal-3d-printer-for-tungsten-3d-printing-technical-specifications-and-pricing-257439/?utm_source=rss&utm_medium=rss&utm_campaign=jeol-launches-electron-beam-metal-3d-printer-for-tungsten-3d-printing-technical-specifications-and-pricing",
-          "date": "2026-11-28T09:48:07+00:00",
+          "title": "AVIMETAL scales recycled titanium powder production",
+          "link": "https://3dprintingindustry.com/news/avimetal-scales-recycled-titanium-powder-production-257611/?utm_source=rss&utm_medium=rss&utm_campaign=avimetal-scales-recycled-titanium-powder-production",
+          "date": "2026-11-30T11:10:16+00:00",
           "image": "https://3dprintingindustry.com/wp-content/uploads/2021/05/favicon.ico",
-          "summary": "JEOL Ltd. launched the JAM-5200EBMPlus, an electron beam metal 3D printer. The system offers four build units for different metals and build scales and introduces a scanning mode…"
+          "summary": "Chinese metal additive manufacturing developer AVIMETAL showcased its volume-produced recycled titanium powder alongside its MT400M laser powder bed fusion (LPBF) system at…"
         },
         {
-          "title": "SINTX Completes 3D Printing Facility for Patient-Specific Silicon Nitride-PEEK Implants",
-          "link": "https://3dprintingindustry.com/news/sintx-completes-3d-printing-facility-for-patient-specific-silicon-nitride-peek-implants-257435/?utm_source=rss&utm_medium=rss&utm_campaign=sintx-completes-3d-printing-facility-for-patient-specific-silicon-nitride-peek-implants",
-          "date": "2026-11-27T08:13:22+00:00",
+          "title": "Eplus3D and Oqton expand 3DXpert integration",
+          "link": "https://3dprintingindustry.com/news/eplus3d-and-oqton-expand-3dxpert-integration-257619/?utm_source=rss&utm_medium=rss&utm_campaign=eplus3d-and-oqton-expand-3dxpert-integration",
+          "date": "2026-11-30T11:07:18+00:00",
           "image": "https://3dprintingindustry.com/wp-content/uploads/2021/05/favicon.ico",
-          "summary": "SINTX Technologies, a silicon nitride biomaterials developer based in Salt Lake City, Utah, has finished building its additive manufacturing (AM) facility and received its EXT-220…"
+          "summary": "Chinese metal 3D printer manufacturer Eplus3D and additive manufacturing software developer Oqton are expanding the integration of 3DXpert with Eplus3D’s laser powder bed fusion…"
         }
       ],
       "ok": true,
@@ -509,6 +580,20 @@
       "cat": "space",
       "items": [
         {
+          "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+          "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+          "date": "2026-11-30T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg?w=2048&#038;h=2048&#038;fit=clip",
+          "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
+        },
+        {
+          "title": "Alpenglow Bathes Himalayas in Gold",
+          "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+          "date": "2026-11-30T05:01:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074.jpg?w=1440&#038;h=960&#038;fit=clip",
+          "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow."
+        },
+        {
           "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
           "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
           "date": "2026-11-29T20:17:39+00:00",
@@ -563,20 +648,6 @@
           "date": "2026-11-26T05:05:00+00:00",
           "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Milky_Way_Lencois.jpg?w=2048&#038;h=2048&#038;fit=clip",
           "summary": "APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
-        },
-        {
-          "title": "Seeking Refuge on Resolution Island",
-          "link": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-          "date": "2026-11-26T05:01:00+00:00",
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212.jpg?w=2048&#038;h=1949&#038;fit=clip",
-          "summary": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own."
-        },
-        {
-          "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-          "link": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-          "date": "2026-11-25T19:06:56+00:00",
-          "image": "https://www.nasa.gov/wp-content/uploads/2026/11/lrs00622.jpg?w=2048",
-          "summary": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions…"
         }
       ],
       "ok": true,
@@ -821,6 +892,20 @@
       "cat": "space",
       "items": [
         {
+          "title": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
+          "link": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
+          "date": "2026-11-30T13:00:54+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/xAbK3Aj2MDW3k9AH66ez2W-1920-80.png",
+          "summary": "LISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves."
+        },
+        {
+          "title": "Astronomers uncover new evidence in the hunt for a missing planet beyond Neptune",
+          "link": "https://www.space.com/astronomy/solar-system/astronomers-uncover-new-evidence-in-the-hunt-for-a-missing-planet-beyond-neptune",
+          "date": "2026-11-30T11:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/trYq5cDwh7JRNFgti4NHSR-1920-80.png",
+          "summary": "The concept of Planet Nine has caught the astronomical community’s imagination, but is the world we are looking for just a little more massive than Earth?"
+        },
+        {
           "title": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
           "link": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
           "date": "2026-11-29T22:40:57+00:00",
@@ -838,8 +923,8 @@
           "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
           "link": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
           "date": "2026-11-29T18:30:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/yaLGHjnPRBmSGKyHhn2yua-1920-80.jpg",
-          "summary": "From investment telescopes that will last you years and are fully customizable to perfectly portable beginner telescopes, these are the best telescopes we've ever tested, now on…"
+          "image": "https://cdn.mos.cms.futurecdn.net/FDBRWpVnwXak9UTw563kJc-1920-80.jpg",
+          "summary": "From investment telescopes that will last lifetimes to ultra portable beginner telescopes, these are the best telescopes we've ever tested, now on offer over this Cyber Monday"
         },
         {
           "title": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
@@ -870,25 +955,11 @@
           "summary": "I love this Astronaut Galaxy Star Projector's spaceman design, making it double as a fun toy. Now it's even cheaper in Amazon's Black Friday sale with 20% off."
         },
         {
-          "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
-          "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
-          "date": "2026-11-29T13:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/2M7DPihE29KU7cJYeukUvb-1920-80.jpg",
-          "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to…"
-        },
-        {
           "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
           "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
           "date": "2026-11-29T13:00:00+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/g2coZKRBaUhi9wcUkEio73-1920-80.jpg",
           "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby."
-        },
-        {
-          "title": "Want to explore the cosmos from your backyard? Our best budget telescope is $75 off this Black Friday weekend",
-          "link": "https://www.space.com/stargazing/skywatching-kit/want-to-explore-the-cosmos-from-your-backyard-our-best-budget-telescope-is-usd75-off-this-black-friday-weekend",
-          "date": "2026-11-29T11:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/XvxoJrCbJaFrnQsaPmfZpg-1920-80.jpg",
-          "summary": "Our expert thinks the Celestron StarSense Explorer DX 130AZ is the best budget telescope for galaxies, star clusters and other cosmic wonders. Now it's even cheaper with this…"
         }
       ],
       "ok": true,
@@ -984,11 +1055,11 @@
           "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral…"
         },
         {
-          "title": "Live coverage: SpaceX to launch Falcon 9 rocket with satellites for U.S. Space Force’s data network",
+          "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
           "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
           "date": "2026-11-28T14:05:09+00:00",
           "image": "https://spaceflightnow.com/wp-content/uploads/2026/04/20260414-Falcon-9-File.jpg",
-          "summary": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is…"
+          "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base…"
         },
         {
           "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
@@ -1254,6 +1325,13 @@
       "cat": "space",
       "items": [
         {
+          "title": "A Review on durable stacks for PCECs",
+          "link": "https://physicsworld.com/a/a-review-on-durable-stacks-for-pcecs/",
+          "date": "2026-11-30T12:27:25+00:00",
+          "image": "https://physicsworld.com/wp-content/uploads/2026/10/2026-october-cell-koomson-635x625.png",
+          "summary": "Interview with Dr Samuel Koomson Idaho National Laboratory about their recent Review article The post A Review on durable stacks for PCECs appeared first on Physics World ."
+        },
+        {
           "title": "Quiz of the week: what happens if you apply mechanical strain to stacked sheets of magic-angle graphene?",
           "link": "https://physicsworld.com/a/quiz-of-the-week-what-happens-if-you-apply-mechanical-strain-to-stacked-sheets-of-magic-angle-graphene/",
           "date": "2026-11-27T16:00:24+00:00",
@@ -1315,13 +1393,6 @@
           "date": "2026-11-25T12:00:39+00:00",
           "image": "https://physicsworld.com/wp-content/uploads/2021/01/PW-podcast-logo-STORIES-resized.jpg",
           "summary": "Physics-based image processing algorithms could help astronomers detect planets that were previously too faint to be observed directly The post Suppressing starlight reveals new…"
-        },
-        {
-          "title": "Solving a longstanding geodesy puzzle",
-          "link": "https://physicsworld.com/a/solving-a-longstanding-geodesy-puzzle/",
-          "date": "2026-11-25T09:47:40+00:00",
-          "image": "https://physicsworld.com/wp-content/uploads/2021/01/PW-podcast-logo-STORIES-resized.jpg",
-          "summary": "Researchers link the accuracy of gravity models directly to the mathematical singularities of the gravitational potential The post Solving a longstanding geodesy puzzle appeared…"
         }
       ],
       "ok": true,
@@ -1331,6 +1402,34 @@
       "name": "Phys.org Space",
       "cat": "space",
       "items": [
+        {
+          "title": "Nearby black holes could disrupt a pulsar's cosmic clock",
+          "link": "https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html",
+          "date": "2026-11-30T13:00:01+00:00",
+          "image": null,
+          "summary": "Pulsars are rapidly rotating neutron stars, dense remnants of massive stars. The beams of radiation they emit sweep across space, and astronomers have been tracking the pulses…"
+        },
+        {
+          "title": "Einstein Telescope could detect the tidal vibrations of neutron stars",
+          "link": "https://phys.org/news/2026-11-einstein-telescope-tidal-vibrations-neutron.html",
+          "date": "2026-11-30T11:40:01+00:00",
+          "image": null,
+          "summary": "Neutron stars, the dense remnants of massive star explosions, contain highly compressed matter under conditions that cannot be reproduced in laboratory settings. Studying these…"
+        },
+        {
+          "title": "Freeze-dried poutine headed for International Space Station",
+          "link": "https://phys.org/news/2026-11-dried-poutine-international-space-station.html",
+          "date": "2026-11-30T10:40:01+00:00",
+          "image": null,
+          "summary": "Poutine, the famous Canadian gravy-soaked french fry dish, will soon be headed to the International Space Station as \"a special treat\" for astronaut Joshua Kutryk, the Canadian…"
+        },
+        {
+          "title": "Pakistani and 2 Chinese astronauts return to Earth after China's first space mission with foreigner",
+          "link": "https://phys.org/news/2026-11-pakistani-chinese-astronauts-earth-china.html",
+          "date": "2026-11-30T10:00:16+00:00",
+          "image": null,
+          "summary": "Two Chinese astronauts and one Pakistani returned to Earth on Monday following the first mission to China's space station to include a foreign national."
+        },
         {
           "title": "A distant galaxy may host two supermassive black holes merging into one",
           "link": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
@@ -1372,34 +1471,6 @@
           "date": "2026-11-27T20:20:06+00:00",
           "image": null,
           "summary": "Arriving at the site of humankind's first planetary defense experiment, the European Space Agency's Hera mission has found a miniature world of surprises. Dimorphos—the small…"
-        },
-        {
-          "title": "Robots, not astronauts, will have to fix space data centers",
-          "link": "https://phys.org/news/2026-11-robots-astronauts-space-centers.html",
-          "date": "2026-11-27T18:00:04+00:00",
-          "image": null,
-          "summary": "Yesterday we explored some of the difficulties facing orbital data centers in our look at the bottleneck of launching enough solar panels and radiative cooling systems to power…"
-        },
-        {
-          "title": "Researchers develop mathematical model to estimate age and degradation of lunar impact craters",
-          "link": "https://phys.org/news/2026-11-mathematical-age-degradation-lunar-impact.html",
-          "date": "2026-11-27T17:40:10+00:00",
-          "image": null,
-          "summary": "Researchers from the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS) and their collaborators have developed a mathematical model that uses…"
-        },
-        {
-          "title": "The dark matter puzzle deepens: Nearby galaxies challenge cosmic simulations",
-          "link": "https://phys.org/news/2026-11-dark-puzzle-deepens-nearby-galaxies.html",
-          "date": "2026-11-27T17:00:03+00:00",
-          "image": null,
-          "summary": "Galaxies appear to hold a surprise beneath their visible stars: Their inner regions contain less dark matter than some of our most advanced simulations predict. Dark matter is…"
-        },
-        {
-          "title": "Meteor blast scars hint at Venus's gradual volcanic makeover",
-          "link": "https://phys.org/news/2026-11-meteor-blast-scars-hint-venus.html",
-          "date": "2026-11-27T16:00:07+00:00",
-          "image": null,
-          "summary": "In a radar image from NASA's Magellan spacecraft, a dark spot about 20 kilometers (12 miles) wide sits inside two bright halos on Venus (see images C and D above). The fainter…"
         }
       ],
       "ok": true,
@@ -1416,6 +1487,20 @@
       "name": "GameSpot",
       "cat": "gaming",
       "items": [
+        {
+          "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
+          "link": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/",
+          "date": "2026-11-30T12:07:47+00:00",
+          "image": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-key-art.jpg?w=300",
+          "summary": "Grand Theft Auto 6 has been breaking records since it launched earlier this month, and now the game can add a coveted world first to its list of accolades. The official GTA 6…"
+        },
+        {
+          "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
+          "link": "https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/",
+          "date": "2026-11-30T11:11:29+00:00",
+          "image": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-Squidward.jpg?w=300",
+          "summary": "A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are filling the void by flocking to Red Dead Redemption 2. The game has seen a surge in…"
+        },
         {
           "title": "Hollow Knight: Silksong’s First Expansion Details Coming Friday, Here’s How To Watch",
           "link": "https://www.gamespot.com/articles/hollow-knight-silksongs-first-expansion-details-coming-friday-heres-how-to-watch/",
@@ -1471,20 +1556,6 @@
           "date": "2026-11-25T18:29:11+00:00",
           "image": "https://www.gamespot.com/wp-content/uploads/2026/11/Diablo-4-Hells-Legacy-Season-Becoming-Permanent.jpg?w=300",
           "summary": "Diablo 4 is gearing up for the arrival of Season 16, but it won't be leaving its popular previous season behind entirely. As detailed by Blizzard in a breakdown of the upcoming…"
-        },
-        {
-          "title": "Another Live-Service Game Is Going Extinct, And This One Has Dinosaurs",
-          "link": "https://www.gamespot.com/articles/another-live-service-game-is-going-extinct-and-this-one-has-dinosaurs/",
-          "date": "2026-11-25T17:57:42+00:00",
-          "image": "https://www.gamespot.com/wp-content/uploads/2026/11/Exoprimal.jpg?w=300",
-          "summary": "Capcom has had a big year, but amid the hits comes news that its Overwatch-with-dinosaurs game, Exoprimal, will join the live-service graveyard next year. The game's servers will…"
-        },
-        {
-          "title": "Why GTA 6 Doesn’t Let You Replay Missions–It Felt “Alien And Disconnected”",
-          "link": "https://www.gamespot.com/articles/why-gta-6-doesnt-let-you-replay-missions-it-felt-alien-and-disconnected/",
-          "date": "2026-11-25T17:57:36+00:00",
-          "image": "https://www.gamespot.com/wp-content/uploads/2026/11/Lucia_Caminos_13_242d72.jpg?w=300",
-          "summary": "One of the first things people noticed with Grand Theft Auto 6 is that you cannot replay missions , at least not in a simple, straightforward way. GTA 5 had a mission replay…"
         }
       ],
       "ok": true,
@@ -1495,74 +1566,74 @@
       "cat": "gaming",
       "items": [
         {
-          "title": "37 Years Later, Bart Simpson’s Best Quote is Still an Undeniable Fan Favorite",
-          "link": "https://www.polygon.com/bart-simpson-best-quote-the-simpsons/",
-          "date": "2026-11-30T01:00:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/images.jpeg",
-          "summary": "Bart Simpson from The Simpsons has many catchphrases, but what’s his best quote from the show?"
+          "title": "37 Years Ago, Bill Watterson Sent Stupendous Man On a Battle Against the Evils of Homework",
+          "link": "https://www.polygon.com/calvin-hobbes-best-stupendous-man/",
+          "date": "2026-11-30T13:00:18+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/calvin-and-hobbes-scientific-progress-goes-boink-interior-art.jpg",
+          "summary": "Three pages of reading?! TYRANNY"
         },
         {
-          "title": "Reacher Star Officially Reveals Why His Favorite Lee Child Book Hasn't Been Adapted",
-          "link": "https://www.polygon.com/reacher-alan-ritchson-lee-child-die-trying-book/",
-          "date": "2026-11-30T00:54:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23224411/RCHR_S1_UT_104_210603_MAHSHA_00102R.jpg",
-          "summary": "Lee Child's Die Trying is Reacher star Alan Ritchson's favorite book in the series, but the political climate has prevented a TV adaptation so far."
+          "title": "Red Dead Redemption 2 Hits New Player Record on Steam Amid GTA 6 Frenzy",
+          "link": "https://www.polygon.com/red-dead-redemption-2-rdr-steam-concurrent-player-record-peak/",
+          "date": "2026-11-30T12:16:20+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/red-dead-2-anniversary-2025-2.jpg",
+          "summary": "PC players have been clinging to other modern Rockstar Games while waiting for GTA 6 to launch on PC."
         },
         {
-          "title": "Canceled EA Star Wars Game Revealed in Huge New Leak",
-          "link": "https://www.polygon.com/star-wars-orca-game-canceled-leaked-footage/",
-          "date": "2026-11-29T23:53:09+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/10841865/han_two.jpg",
-          "summary": "EA Vancouver's Star Wars game, Project Orca, leaks in new footage of the canceled project."
+          "title": "Simon Pegg Speaks Up for Rings of Power as Fans Split Over the Fantasy Series",
+          "link": "https://www.polygon.com/simon-pegg-defends-ring-of-power/",
+          "date": "2026-11-30T12:04:24+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/sauron-balrog.jpg",
+          "summary": "Balrog actor for 'Rings of Power' addresses fan controversy over the creative differences of Amazon's fantasy series."
         },
         {
-          "title": "Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
-          "link": "https://www.polygon.com/super-mario-galaxy-movie-streaming-netflix-release-date/",
-          "date": "2026-11-29T22:58:53+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/the-super-mario-galaxy-movie-wart.jpg",
-          "summary": "Nintendo and Illumination's The Super Mario Galaxy Movie officially sets its new streaming home, leaving Peacock for Netflix through 2027."
+          "title": "Apple’s Sci-Fi Thriller Masterpiece Has One of the Best Follow-up Seasons of TV Ever",
+          "link": "https://www.polygon.com/severance-season-2-best-tv-seasons/",
+          "date": "2026-11-30T11:00:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/03/Severance_Photo_021014.jpg",
+          "summary": "Dan Erickson's 2022 sci-fi thriller gave us one of the best seasons in TV history. Then he did it again in 2025."
         },
         {
-          "title": "7 Must-Play BioWare Games for People With Real-Life Schedules",
-          "link": "https://www.polygon.com/bioware-games-real-life-schedules/",
-          "date": "2026-11-29T22:00:18+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/dragon_age_2_hawke.jpg",
-          "summary": "From a robot-dog platformer to Baldur’s Gate, these seven BioWare games fit a long weekend, with game plans for the longer ones."
+          "title": "Fortnite Event Teaser Might Officially Give Away Captain X's True Identity",
+          "link": "https://www.polygon.com/fortnite-event-captain-x-teaser-toronto-drake/",
+          "date": "2026-11-30T10:26:41+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/captain-x-fortnite-teaser.jpg",
+          "summary": "Epic Games put a billboard in Toronto to promote the upcoming Fortnite live event, but it may have just unveiled Captain X's true self."
         },
         {
-          "title": "One of the Greatest Historical Epics Ever Made Is Leaving Netflix",
-          "link": "https://www.polygon.com/gladiator-ridley-scott-leaving-netflix/",
-          "date": "2026-11-29T21:00:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdglad_ec008.jpg",
-          "summary": "Ridley Scott's 2000 epic Gladiator, atrring Russell Crowe, is leaving Netflix on Dec. 21"
+          "title": "57 Years Later, One of John Wayne’s Greatest Westerns Is Streaming for Free",
+          "link": "https://www.polygon.com/true-grit-1969-free-on-streaming/",
+          "date": "2026-11-30T09:00:18+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/true-grit.jpg",
+          "summary": "The 1969 John Wayne Western True Grit is free to stream on Pluto TV. Check out the Oscar-winning film with one of cinema’s best heroes"
         },
         {
-          "title": "Immortal Universe Is Made for Vampire: The Masquerade Players who Live for Drama",
-          "link": "https://www.polygon.com/interview-with-the-vampire-ttrpg-interview/",
-          "date": "2026-11-29T19:00:18+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23970752/interview.png",
-          "summary": "“You are the protagonists in this Anne Rice story.”"
+          "title": "Mortal Kombat Creators Join Forces to Save a Real 6-Year-Old Boy Named Raiden",
+          "link": "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/",
+          "date": "2026-11-30T07:11:09+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raiden-with-mk.png",
+          "summary": "The Raiden Science Foundation's Mortal Kombat-themed auction and fundraiser aims to raise at least $500,000 by the end of the year"
         },
         {
-          "title": "All map fragment locations in the Fortnite Chapter 7 mini season",
-          "link": "https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations/",
-          "date": "2026-11-29T17:34:48+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jlee_261101_1001_fn_mapfragment0.jpg",
-          "summary": "Here's where to find all the currently available map fragments in Fortnite's Chapter 7 mini season."
+          "title": "Crunchyroll's Confirms Its Samurai-Action Anime Will Get an Official Format Change for Global Release",
+          "link": "https://www.polygon.com/sekiro-no-defeat-anime-movie-2027-release-series/",
+          "date": "2026-11-30T04:08:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/15977804/cover.jpg",
+          "summary": "Sekiro: No Defeat has a new confirmed streaming date on Crunchyroll, where it will be released as an 8-episode anime — not a movie."
         },
         {
-          "title": "Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office",
-          "link": "https://www.polygon.com/hexed-opening-weekend-box-office/",
-          "date": "2026-11-29T17:18:26+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/disney-s-hexed_teaser_2.jpg",
-          "summary": "Disney's latest animated movie did worse than the latest Hunger Games and Focker In-Law over Thanksgiving"
+          "title": "Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU",
+          "link": "https://www.polygon.com/marvel-eternals-kit-harrington-black-knight-blade-mcu/",
+          "date": "2026-11-30T03:38:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22948606/MES7050_comp_v151.1034_R2_COMP.jpg",
+          "summary": "Kit Harington's Black Knight isn't returning to the MCU any time soon, the actor says, shooting down rumors of a Midnight Sons Marvel movie."
         },
         {
-          "title": "10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
-          "link": "https://www.polygon.com/final-fantasy-15-10th-anniversary/",
-          "date": "2026-11-29T17:00:19+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3479352/final-fantasy-15-demo-screenshot-13_1280.0.jpg",
-          "summary": "The Final Fantasy 15 multimedia project may not have lived up to its biggest ambitions, but the core four castmembers are still worth celebrating"
+          "title": "31 Years Later, Brad Pitt’s Greatest Crime Thriller Is Free to Stream",
+          "link": "https://www.polygon.com/david-fincher-seven-free-to-stream/",
+          "date": "2026-11-30T03:00:27+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/msdseve_ec005.jpg",
+          "summary": "David Fincher's noir detective thriller Seven is free to stream on Pluto TV, starring Brad Pitt and Morgan Freeman"
         }
       ],
       "ok": true,
@@ -1572,6 +1643,27 @@
       "name": "Eurogamer",
       "cat": "gaming",
       "items": [
+        {
+          "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
+          "link": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
+          "date": "2026-11-30T12:53:20+00:00",
+          "image": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "Bethesda boss Todd Howard has confirmed The Elder Scrolls 6: Sentinel definitely takes place in the region of Hammerfell - a setting heavily suggested but never, seemingly,…"
+        },
+        {
+          "title": "GTA 6 receives its biggest update yet, and here's what it fixes",
+          "link": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
+          "date": "2026-11-30T11:17:20+00:00",
+          "image": "https://assetsio.gnwcdn.com/GTA6_5nov-(9).jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "Grand Theft Auto 6 has just received a big new patch on PlayStation 5 and Xbox Series X/S. Read more"
+        },
+        {
+          "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+          "link": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+          "date": "2026-11-30T09:25:50+00:00",
+          "image": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam. Read more"
+        },
         {
           "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
           "link": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
@@ -1620,27 +1712,6 @@
           "date": "2026-11-28T18:02:30+00:00",
           "image": "https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=690&quality=85&format=jpg&auto=webp",
           "summary": "Hello Games has confirmed that its procedurally generated space sim, No Man's Sky , is getting a major visual upgrade on PS5 as it swaps its existing upscaling for Sony's new…"
-        },
-        {
-          "title": "Call of Duty movie will \"probably\" feature Captain Price",
-          "link": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
-          "date": "2026-11-28T16:33:40+00:00",
-          "image": "https://assetsio.gnwcdn.com/cod-modern-warfare-4-captain-price.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film. Read more"
-        },
-        {
-          "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
-          "link": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
-          "date": "2026-11-28T13:05:00+00:00",
-          "image": "https://assetsio.gnwcdn.com/gta-6-pipework-meeting-mandy.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Warning: spoilers for GTA 6 follow. Read more"
-        },
-        {
-          "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
-          "link": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
-          "date": "2026-11-28T10:44:50+00:00",
-          "image": "https://assetsio.gnwcdn.com/ss_92e884b876577a333b3fb6d34775f2e793d58917.1920x1080.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "XL Games, the South Korean studio behind ArcheAge Chronicles, is planning a major restructuring and has not ruled out closing altogether after the game failed to meet sales…"
         }
       ],
       "ok": true,
@@ -1650,6 +1721,20 @@
       "name": "Kotaku",
       "cat": "gaming",
       "items": [
+        {
+          "title": "GTA 6′s Second Patch Is A Colossal Collection Of Vital Fixes",
+          "link": "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865",
+          "date": "2026-11-30T11:30:52+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/11/gtapatch-1280x720.jpg",
+          "summary": ""
+        },
+        {
+          "title": "Grand Theft Auto 6′s Album Is The First Gaming Soundtrack To Reach No 1 On The Billboard Top 200",
+          "link": "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730",
+          "date": "2026-11-30T11:00:24+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/11/GTA-6-Album-Art-1280x717.jpg",
+          "summary": "The soundtrack for the fastest-selling game of all time is now also breaking records for the music industry"
+        },
         {
           "title": "Steam Temporarily Delists Cult Shooter After Original Designer Demands It Be Made Free Of Charge",
           "link": "https://kotaku.com/steam-temporarily-delists-cult-shooter-after-original-designer-demands-it-be-made-free-of-charge-2001001716",
@@ -1705,20 +1790,6 @@
           "date": "2026-11-28T18:03:53+00:00",
           "image": "https://kotaku.com/app/uploads/2026/11/catchtheUFO.jpg",
           "summary": "1996's Yaoi Junichi Gokuhi Project UFO Wotsuie!! is a collection of interactive alien footage from an illustrious TV personality, but believers now wonder if some of the material…"
-        },
-        {
-          "title": "Fight The Bleak Friday Blues With 12 Incredible Indie Games To Slam On Your Wishlist",
-          "link": "https://kotaku.com/fight-the-bleak-friday-blues-with-12-astonishing-indie-games-to-slam-on-your-wishlist-2001001287",
-          "date": "2026-11-27T16:00:50+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/11/thanksgaming-26-2-1280x720.jpg",
-          "summary": "Thanksgaming continues, breaking through the boundaries of a Thursday into unprecedented Friday territory"
-        },
-        {
-          "title": "Hollow Knight: Silksong DLC Sea Of Sorrow Releases Free For All Players And Adds Fishing",
-          "link": "https://kotaku.com/hollow-knight-silksong-dlc-sea-of-sorrow-releases-free-for-all-players-and-adds-fishing-2001001319",
-          "date": "2026-11-27T15:25:27+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/11/sea-of-sorrow.jpg",
-          "summary": "The expansion is out this December"
         }
       ],
       "ok": true,
@@ -1728,6 +1799,20 @@
       "name": "Rock Paper Shotgun",
       "cat": "gaming",
       "items": [
+        {
+          "title": "This week in PC games: Dawn of War 4, Nightdive's Thief remaster, Rayman Legends Retold and a potentially murderous birthday party",
+          "link": "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party",
+          "date": "2026-11-30T12:43:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/Dawn-of-War-4-AdMech-cinematic.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "As we enter December, it has become apparent that no, tiny nubs of plasticky chocolate pinched out of a cardboard slab do not provide the Maw with adequate nourishment. Sorry, Mr.…"
+        },
+        {
+          "title": "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing",
+          "link": "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing",
+          "date": "2026-11-30T10:24:30+00:00",
+          "image": "https://assetsio.gnwcdn.com/runescape-2026-roadmap-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "RuneScape developers Jagex have confirmed a data breach which potentially saw players' email addresses, hashed passwords, and authenticator token information accessed by an…"
+        },
         {
           "title": "The Sunday Papers",
           "link": "https://www.rockpapershotgun.com/the-sunday-papers-838",
@@ -1783,20 +1868,6 @@
           "date": "2026-11-27T17:30:00+00:00",
           "image": "https://assetsio.gnwcdn.com/exodus-headline-steam.jpg?width=690&quality=85&format=jpg&auto=webp",
           "summary": "Between Matthew McConaughey , the flesh cathedrals , the space bears , FemJun and the tragedy of Biggs \"The Bolt\" Keil , the pre-release reveals for Mass Effect -like space RPG…"
-        },
-        {
-          "title": "Rumoured Simpsons: Hit & Run remake could be dead in the water, as New Radical Games devs suggest their unannounced game's been cancelled",
-          "link": "https://www.rockpapershotgun.com/rumoured-simpsons-hit-run-remake-could-be-dead-in-the-water-as-new-radical-games-devs-suggest-their-unannounced-games-been-cancelled",
-          "date": "2026-11-27T17:00:00+00:00",
-          "image": "https://assetsio.gnwcdn.com/simpsons-hit-and-run.large.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Earlier this year, New Radical Games rocked up on the scene . A successor to Simpsons: Hit & Run and Prototype studio Radical Entertainment, with original Radical co-founder Ian…"
-        },
-        {
-          "title": "Warhammer 40,000: Dawn of War 4 gets a model painter demo, so you can make a mess of your Orks, Necrons, Space Marines and AdMech before they even hit the battlefield",
-          "link": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-model-painter-demo-so-you-can-make-a-mess-of-your-orks-necrons-space-marines-and-admech-before-they-even-hit-the-battlefield",
-          "date": "2026-11-27T16:31:00+00:00",
-          "image": "https://assetsio.gnwcdn.com/dow4-unit-painter-dreadnought.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "In the grim darkness of the week before the release of Warhammer 40,000: Dawn of War 4 , developers King Art and publishers Deep Silver have released a demo model painter. It's…"
         }
       ],
       "ok": true,
@@ -1806,6 +1877,27 @@
       "name": "PC Gamer",
       "cat": "gaming",
       "items": [
+        {
+          "title": "Skyrim lead says players hardly ever play the bad guy, but it would be fatal not to give them the option anyway",
+          "link": "https://www.pcgamer.com/games/the-elder-scrolls/skyrim-lead-says-players-hardly-ever-play-the-bad-guy-but-it-would-be-fatal-not-to-give-them-the-option-anyway/",
+          "date": "2026-11-30T12:13:44+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/7LZeyKngaHMYeRgnBjj9Vn-1920-80.jpg",
+          "summary": "I could. I might. I probably will."
+        },
+        {
+          "title": "Book Nook is the perfect cozy game to play as the winter nights start to roll in",
+          "link": "https://www.pcgamer.com/games/puzzle/book-nook-is-the-perfect-cozy-game-to-play-as-the-winter-nights-start-to-roll-in/",
+          "date": "2026-11-30T11:09:12+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/wZqQW8aSUCdq6KPccBVPZ8-1920-80.jpg",
+          "summary": "Just leave me with some warm lighting and crafts."
+        },
+        {
+          "title": "Make the PC gamer in your life very happy with the best Cyber Monday gift ideas under $50",
+          "link": "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/",
+          "date": "2026-11-30T08:28:09+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/pR8MCQF3xqHu9vZk7cXK9b-1920-80.jpg",
+          "summary": "The PC gamer in your life could be you, that's okay, too."
+        },
         {
           "title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
           "link": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
@@ -1854,27 +1946,6 @@
           "date": "2026-11-29T16:00:00+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/c7WhGsMZcY4QDaFHFxbj6D-1920-80.png",
           "summary": "You can cut the tension up here with a knife."
-        },
-        {
-          "title": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
-          "link": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
-          "date": "2026-11-29T13:43:47+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/XUibMxV6viKMp8vQzgpUSc-1920-80.jpg",
-          "summary": "\"It does have a design that is different from other games.\""
-        },
-        {
-          "title": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
-          "link": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
-          "date": "2026-11-29T12:40:06+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/wfCmgyWNKmbXxQgNqDdhZU-1920-80.jpg",
-          "summary": "Tar Trek will transport players to the sequel's inky depths."
-        },
-        {
-          "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
-          "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-          "date": "2026-11-29T10:49:23+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
-          "summary": "\"We made three versions for all item interactions\"."
         }
       ],
       "ok": true,
@@ -2197,6 +2268,13 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+          "link": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+          "date": "2026-11-29T14:00:01+00:00",
+          "image": "https://assets.rbl.ms/68750921/origin.png",
+          "summary": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum . Back in 2022, I published a roundup of the most popular Hands On projects from the previous five…"
+        },
+        {
           "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
           "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
           "date": "2026-11-28T14:00:01+00:00",
@@ -2258,13 +2336,6 @@
           "date": "2026-11-18T17:33:26+00:00",
           "image": "https://spectrum.ieee.org/media-library/an-illustration-of-stylized-people-wearing-business-casual-clothing.webp?id=65257424&width=980",
           "summary": "This article is crossposted from IEEE Spectrum ’s careers newsletter. Sign up now to get insider tips, expert advice, and practical strategies, written i n partnership with tech…"
-        },
-        {
-          "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
-          "link": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
-          "date": "2026-11-17T19:00:03+00:00",
-          "image": "https://spectrum.ieee.org/media-library/illustration-of-floating-hands-inspecting-the-use-of-ai-features-across-a-laptop-computer-academic-paper-and-the-world-wide-web.jpg?id=68699342&width=980",
-          "summary": "Policymakers, technologists, and members of the public have raised concerns about the harm AI’s rapid advancement might cause to society. Their concerns include bias, data privacy…"
         }
       ],
       "ok": true,
@@ -2275,74 +2346,74 @@
       "cat": "engineering",
       "items": [
         {
-          "title": "Submarine-tech developer to boost photonics platform-making with new acquisition",
-          "link": "https://interestingengineering.com/innovation/submarine-tech-developer-photonics-platform",
-          "date": "2026-11-30T00:35:26+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Photonics.png",
-          "summary": "French defense and technology major Thales has entered into exclusive negotiations to acquire a controlling..."
+          "title": "SpaceX is betting on solar for orbital computing, but NASA finds nuclear can be lighter",
+          "link": "https://interestingengineering.com/space/space-data-centers-hybrid-systems",
+          "date": "2026-11-30T12:37:45+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/orbital-data-center-satellite.jpg",
+          "summary": "Space-based data centers could need a mix of solar power and nuclear energy, depending on..."
         },
         {
-          "title": "Discarded plastic cards get second life, turned into outdoor furniture, other useful products",
-          "link": "https://interestingengineering.com/innovation/discarded-plastic-cards-turned-into-outdoor-furniture",
-          "date": "2026-11-29T23:51:15+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/cards.png",
-          "summary": "In a significant step towards promoting sustainable practices and strengthening the circular economy, global technology..."
+          "title": "Nuclear tests left an atomic calendar in lake mud, here’s how science uses it",
+          "link": "https://interestingengineering.com/science/atomic-calendar-in-south-american-lake-mud",
+          "date": "2026-11-30T12:33:27+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/IE-3.jpg",
+          "summary": "Years back, nuclear weapons tests rained invisible radioactive dust across the planet. Now, that radioactive..."
         },
         {
-          "title": "Grasshoppers walked on water alongside dinosaurs 99 million years ago, fossils suggest",
-          "link": "https://interestingengineering.com/culture/water-walking-grasshoppers-amber-hydrelcanidae",
-          "date": "2026-11-29T18:24:19+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/grasshoppers-walking-on-water.jpg",
-          "summary": "Grasshoppers with extremely long, spindly legs may have scooted across water nearly 100 million years..."
+          "title": "Welding in a vacuum: Lockheed Martin launches orbital construction tech to the ISS",
+          "link": "https://interestingengineering.com/space/lockheed-to-test-robotic-welding-on-iss",
+          "date": "2026-11-30T11:30:06+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/IE-2.jpg",
+          "summary": "Lockheed Martin recently launched its JOining demonstrations IN-Space (JOINS) payload to the International Space Station..."
         },
         {
-          "title": "New test on almost 3,000-year-old hair hints at key ‘drug use’ by ancient Siberians",
-          "link": "https://interestingengineering.com/science/siberian-tomb-reveals-possible-cannabis-use",
-          "date": "2026-11-29T16:22:26+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/q-hr-qc4dz0_a08e7f.jpg",
-          "summary": "People may have been consuming cannabis as early as 2,800 years ago, according to a..."
+          "title": "Video: Robot dog completes 6.3-mile Alpine hike with 96.7% autonomous operation",
+          "link": "https://interestingengineering.com/ai-robotics/robot-dog-navigate-the-swiss-alps",
+          "date": "2026-11-30T10:33:14+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/unnamed-file-34.jpg",
+          "summary": "A four-legged robot dog developed by researchers at ETH Zurich has completed a 6.3-mile (10.1-kilometer)..."
         },
         {
-          "title": "Scientists use crystal symmetry to uncover magnetic patterns hidden in materials",
-          "link": "https://interestingengineering.com/science/symmetry-shortcuts-for-hidden-magnetic-arrangements",
-          "date": "2026-11-29T15:06:55+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/magnetic-arrangements.jpg",
-          "summary": "A crystal can contain an intricate arrangement of tiny magnetic arrows even when the material..."
+          "title": "Hotter than sun: How lightning hurts people, from muscle pain to lasting brain effects",
+          "link": "https://interestingengineering.com/culture/lightning-strike-effects-safety-tips",
+          "date": "2026-11-30T10:17:00+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/4wxnmcfxtsa.jpg",
+          "summary": "Lightning injures an estimated 240,000 people worldwide each year and kills between 6,000 and 24,000,..."
         },
         {
-          "title": "39 to 9 minutes: AI-monitored plant adhesive trims tiny blood vessel repair time by 78%",
-          "link": "https://interestingengineering.com/science/plant-adhesive-trims-blood-vessel-repair",
-          "date": "2026-11-29T14:52:54+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/johan_benitez99co-red-blood-cells-10261579_1920-1.png",
-          "summary": "A new plant-inspired adhesive could offer an alternative to stitching tiny blood vessels together during..."
+          "title": "UBTECH’s new factory humanoid works for eight hours, swaps batteries in just 30 seconds",
+          "link": "https://interestingengineering.com/ai-robotics/ubtechs-walker-s3-humanoid",
+          "date": "2026-11-30T09:36:42+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/unnamed-file-35.jpg",
+          "summary": "UBTECH has unveiled Walker S3, a new-generation industrial humanoid robot designed for tasks such as..."
         },
         {
-          "title": "JUNO’s 12-story-tall neutrino ball buried 2,300 feet under rock wins top engineering prize",
-          "link": "https://interestingengineering.com/culture/juno-neutrino-detector-wins-structural-awards-supreme-award",
-          "date": "2026-11-29T14:44:26+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/giant-transparent-ball.jpg",
-          "summary": "A transparent sphere as tall as a 12-story building, buried 2,300 feet under the hills..."
+          "title": "Scientists turn hard-to-recycle plastic into high-performance oil in three hours",
+          "link": "https://interestingengineering.com/science/hard-to-recycle-plastic-high-performance-oil",
+          "date": "2026-11-30T04:33:36+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/q-hr-qc4dz0_67df89.jpg",
+          "summary": "Old plumbing pipes, window frames, and expired credit cards could one day become valuable ingredients..."
         },
         {
-          "title": "New rubber-like semiconductor stretches 100% and survives 1,000 cycles without cracking",
-          "link": "https://interestingengineering.com/science/stretchable-rubberlike-semiconductor-1000-cycles",
-          "date": "2026-11-29T13:49:20+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/rubber-like-semiconductor-illustration.jpg",
-          "summary": "Researchers have developed a rubber-like semiconductor that can stretch to twice its original length and..."
+          "title": "Scientists uncover hidden nanoscale behaviour of catalysts, open new pathways for cleaner fuels",
+          "link": "https://interestingengineering.com/science/scientists-uncover-hidden-nanoscale-behaviour-of-catalysts",
+          "date": "2026-11-30T04:21:32+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/catalyst.png",
+          "summary": "Researchers from the University of Nottingham and Cardiff University have uncovered previously unseen transformations in..."
         },
         {
-          "title": "5.0 magnitude earthquake shakes Los Angeles’ Manhattan Beach, triggers 40+ aftershocks",
-          "link": "https://interestingengineering.com/culture/earthquake-manhattan-beach-rattles-la",
-          "date": "2026-11-29T12:39:32+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/rudrczgjawu.jpg",
-          "summary": "A magnitude 5 earthquake struck off the coast of Manhattan Beach, California, on Saturday morning,..."
+          "title": "China’s ZTZ-100 tank with unmanned turret could deliver battle major advantage",
+          "link": "https://interestingengineering.com/military/china-ztz-100-tank-airshow-china-2026",
+          "date": "2026-11-30T03:40:02+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Type-100-tanks-of-the-ground-assault-formation-are-reviewed-during-the-V-Day-military-parade-on-September-3-2025-in-Beijing.jpg",
+          "summary": "China&#8217;s in-service military equipment, including several next-generation armored vehicles, is expected to take center stage..."
         },
         {
-          "title": "Autonomous crane system reaches 60 port machines, handles 26 container moves an hour",
-          "link": "https://interestingengineering.com/transportation/autane-autonomous-control-port-cranes",
-          "date": "2026-11-29T12:00:00+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/IE-ABxKK-34.jpg",
-          "summary": "Cranes are used in ports and must often place large containers into tight slots while..."
+          "title": "China-developed Highlander 9X becomes Toyota’s first extended-range EV",
+          "link": "https://interestingengineering.com/transportation/toyota-prepares-its-first-range-extended-ev",
+          "date": "2026-11-30T03:33:29+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/omc9u_hfjjo.jpg",
+          "summary": "Toyota is preparing to introduce a new version of its Highlander SUV in China, with..."
         }
       ],
       "ok": true,
@@ -2359,6 +2430,13 @@
       "name": "ScienceDaily Eng.",
       "cat": "engineering",
       "items": [
+        {
+          "title": "This bullet-stopping metal foam could make cars dramatically safer",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+          "date": "2026-11-30T12:45:40+00:00",
+          "image": "https://www.sciencedaily.com/images/scidaily-logo-rss.png",
+          "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material…"
+        },
         {
           "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
           "link": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
@@ -2421,13 +2499,6 @@
           "date": "2026-11-16T02:56:02+00:00",
           "image": "https://www.sciencedaily.com/images/scidaily-logo-rss.png",
           "summary": "Scientists have unexpectedly discovered how to control the magnetic spin inside a single atom's nucleus using radio waves, overturning previous assumptions about atomic behavior.…"
-        },
-        {
-          "title": "Scientists discover a surprisingly simple way to turn coffee waste into fuel",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261112025544.htm",
-          "date": "2026-11-14T11:42:28+00:00",
-          "image": "https://www.sciencedaily.com/images/scidaily-logo-rss.png",
-          "summary": "Scientists have developed an efficient method to transform used coffee grounds into a potential source of biodiesel while preserving the leftover material for other renewable…"
         }
       ],
       "ok": true,
@@ -2444,6 +2515,13 @@
       "name": "MIT Technology Review",
       "cat": "engineering",
       "items": [
+        {
+          "title": "AI learns from us. How can we learn from AI?",
+          "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+          "date": "2026-11-30T10:00:00+00:00",
+          "image": "https://wp.technologyreview.com/wp-content/uploads/2024/09/cropped-TR-Logo-Block-Centered-R.png?w=32",
+          "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing…"
+        },
         {
           "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
           "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
@@ -2506,13 +2584,6 @@
           "date": "2026-11-24T13:10:00+00:00",
           "image": "https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840",
           "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Data centers are getting…"
-        },
-        {
-          "title": "Data centers are getting their own natural gas power plants",
-          "link": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-          "date": "2026-11-24T11:00:00+00:00",
-          "image": "https://wp.technologyreview.com/wp-content/uploads/2024/09/cropped-TR-Logo-Block-Centered-R.png?w=32",
-          "summary": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t…"
         }
       ],
       "ok": true,
@@ -2522,6 +2593,13 @@
       "name": "Ars Technica",
       "cat": "engineering",
       "items": [
+        {
+          "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+          "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+          "date": "2026-11-30T12:00:18+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PXL_20261103_153645526.PORTRAIT.ORIGINAL-500x500.jpg",
+          "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think."
+        },
         {
           "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
           "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
@@ -2584,13 +2662,6 @@
           "date": "2026-11-26T12:00:14+00:00",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/ars-office-collage-2026-500x500.jpg",
           "summary": "Our home offices range from tasteful to \"please explain yourself.\""
-        },
-        {
-          "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
-          "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-          "date": "2026-11-25T22:36:45+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/hera_arrival1-500x500.jpg",
-          "summary": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\""
         }
       ],
       "ok": true,
@@ -2625,14 +2696,14 @@
           "title": "Brooklyn Collapse Probe Turns to What Was Actually Built at Excavation Site",
           "link": "https://www.enr.com/articles/64408-brooklyn-collapse-probe-turns-to-what-was-actually-built-at-excavation-site",
           "date": "2026-11-26T17:00:00+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/11/26/Brooklyne-Update-4.webp?t=1795700739",
+          "image": "https://www.enr.com/ext/resources/2026/11/26/Brooklyne-Update-4.webp?t=1796039689",
           "summary": "Five injured foundation workers are suing project participants as city investigators reconstruct site conditions and examine whether excavation work matched approved engineering…"
         },
         {
           "title": "Texas Authorizes 10-Block, 2.58-GW Power Plant for AI Campus",
           "link": "https://www.enr.com/articles/64406-texas-authorizes-10-block-258-gw-power-plant-for-ai-campus",
           "date": "2026-11-25T19:47:36+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/11/25/Frontier---Texas.webp?t=1795700135",
+          "image": null,
           "summary": "The west Texas project will rely on modular natural gas generators and redundant power systems, with construction progress and commissioning dates still unconfirmed by developers."
         },
         {
