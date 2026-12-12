@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:14:24.436196+00:00",
+  "updated": "2026-12-12T17:49:45.989503+00:00",
   "feeds": [
     {
       "name": "BMW Group PressClub",
@@ -169,6 +169,13 @@
       "cat": "automotive",
       "items": [
         {
+          "title": "Weekend Drive: Stellantis reverses Brampton sale; House passes Chinese car ban",
+          "link": "https://www.autonews.com/podcasts/daily-drive/an-daily-drive-wd-stellantis-reverses-brampton-plant-sale-1212/",
+          "date": "2026-12-12T11:00:00+00:00",
+          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/Nb_ed3rtrUON8DElfNKm01SVHUk=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/G4YENIVNAFBOVEDH4PYGL2QI3U.jpeg",
+          "summary": "Molly Boigon and Greg Layson break down Stellantis’ reversal on selling its idled Brampton, Ont., assembly plant, the U.S. House vote to ban Chinese cars, and what the Fed’s…"
+        },
+        {
           "title": "Anne Marie Desando & Dave Kostichuk",
           "link": "https://www.autonews.com/classified/people_on_the_move/an-potm-anne-marie-desando-dave-kostichukl/",
           "date": "2026-12-11T22:37:42+00:00",
@@ -230,13 +237,6 @@
           "date": "2026-12-11T16:51:26+00:00",
           "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/ocmnBjETrsflADqA2TlOVj1nJlU=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/PVWRBSXWV5AP5BMO33WHIWCD7Q.jpg",
           "summary": "Waymo has disputed the notion that the eggings are harmless."
-        },
-        {
-          "title": "What Will Define the Next Generation of EVs?",
-          "link": "https://www.autonews.com/resource_center/sp-global/an-what-will-define-the-next-generation-of-evs-guide/",
-          "date": "2026-12-11T16:44:39+00:00",
-          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/NT-DoPuQFB8KsvmoNRBFyaUb5Ic=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/JFZ24UQ735DBRKQD3GEB63SOJU.png",
-          "summary": "In this webinar recap guide, Graham Evans of Mobility Global examines the technologies and market trends shaping the road to 2035. Download the guide to explore the strategic…"
         }
       ],
       "ok": true,
@@ -246,6 +246,27 @@
       "name": "InsideEVs",
       "cat": "automotive",
       "items": [
+        {
+          "title": "Nobody Can Agree On What A Robotaxi Should Look Like",
+          "link": "https://insideevs.com/news/818619/what-should-a-robotaxi-look-like/",
+          "date": "2026-12-12T13:30:00+00:00",
+          "image": "https://cdn.motor1.com/images/mgl/JO6MQn/s3/rivian-s-r2-d2-autonomous-car-for-uber.jpg",
+          "summary": "Tesla, Zoox, Waymo, and now Rivian all have different ideas of what the driverless future should look like."
+        },
+        {
+          "title": "Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff",
+          "link": "https://insideevs.com/news/818331/used-chevrolet-blazer-ev-prices-fall/",
+          "date": "2026-12-12T13:00:00+00:00",
+          "image": "https://cdn.motor1.com/images/mgl/0eELpj/s3/2024-chevy-blazer-ev-owner-review.jpg",
+          "summary": "Chevy’s Model Y rival was once one of the best-selling non-Tesla EVs in the United States. It’s now a used bargain."
+        },
+        {
+          "title": "Rivian Had Its Big Autonomy Day. Here's What We Learned",
+          "link": "https://insideevs.com/news/818636/rivian-autonomy-day-all-announcements/",
+          "date": "2026-12-12T12:49:11+00:00",
+          "image": "https://cdn.motor1.com/images/mgl/zx03ob/s3/rivian-r2-interior-1.jpg",
+          "summary": "Rivian’s answer to Tesla FSD starts rolling out next week at about half the monthly price. We’ve already tried it."
+        },
         {
           "title": "Volvo CEO Reportedly Tells Staff It Faces A 'Critical' Situation",
           "link": "https://insideevs.com/news/818583/volvo-critical-situation-financially/",
@@ -294,27 +315,6 @@
           "date": "2026-12-10T23:12:58+00:00",
           "image": "https://cdn.motor1.com/images/mgl/zx0LgW/s3/uber-ev-charging-hero.jpg",
           "summary": "Uber says that access to charging is now the biggest barrier keeping its drivers from going electric."
-        },
-        {
-          "title": "Chinese Auto Giant Geely Picks E5 SUV for Canadian Debut",
-          "link": "https://insideevs.com/news/818387/geely-e5-canada-launch-2027/",
-          "date": "2026-12-10T16:08:03+00:00",
-          "image": "https://cdn.motor1.com/images/mgl/wlkxBQ/s3/geely-e5-canada.jpg",
-          "summary": "The compact crossover has sold more than 250,000 units since going on sale in 2024."
-        },
-        {
-          "title": "Why The Back Seats In This Little EV Face The Wrong Way",
-          "link": "https://insideevs.com/news/818350/prism-central-battery-rear-facing/",
-          "date": "2026-12-10T12:25:07+00:00",
-          "image": "https://cdn.motor1.com/images/mgl/vx7mRQ/s3/prism-ev.jpg",
-          "summary": "There’s a battery where you’d expect the rear passengers’ knees to go. Turning them around also lets Prism build a lower, more aerodynamic car."
-        },
-        {
-          "title": "Canada’s Largest Railway Company Just Got Its First Battery-Powered Locomotive",
-          "link": "https://insideevs.com/news/818314/cn-railway-canada-first-battery-electric-locomotive/",
-          "date": "2026-12-10T08:52:01+00:00",
-          "image": "https://cdn.motor1.com/images/mgl/6ZOPMZ/s3/wabtec-flxdrive-switcher.jpg",
-          "summary": "Developed by Wabtec in the U.S., the FLXdrive switcher loco is powered by a huge 2.7 MWh battery system."
         }
       ],
       "ok": true,
@@ -580,6 +580,13 @@
       "cat": "space",
       "items": [
         {
+          "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+          "date": "2026-12-12T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&#038;h=1077&#038;fit=clip",
+          "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
+        },
+        {
           "title": "Historical Wind Tunnel Gallery",
           "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
           "date": "2026-12-11T19:22:28+00:00",
@@ -641,13 +648,6 @@
           "date": "2026-12-11T17:01:46+00:00",
           "image": "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg?w=2048",
           "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes&#160;are transportation devices which are designed to&#160;move&#160;people and cargo from one place to another.…"
-        },
-        {
-          "title": "Winglets",
-          "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-          "date": "2026-12-11T17:01:11+00:00",
-          "image": "https://www.nasa.gov/wp-content/uploads/2026/05/airplane-parts-winglets.jpg?w=2048",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many&#160;factors&#160;which influence the amount of aerodynamic&#160;drag&#160;which a body…"
         }
       ],
       "ok": true,
@@ -892,6 +892,34 @@
       "cat": "space",
       "items": [
         {
+          "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
+          "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
+          "date": "2026-12-12T15:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/H9ZGKVmJaz7t2j5j5oU2oJ-1920-80.jpg",
+          "summary": "Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S."
+        },
+        {
+          "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
+          "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
+          "date": "2026-12-12T14:28:24+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/HbB5UVX3dwtGidFgx4oJpm-1920-80.jpg",
+          "summary": "On Dec. 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff occurred on Dec. 13. Here's why it mattered."
+        },
+        {
+          "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
+          "link": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
+          "date": "2026-12-12T13:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/gjP5RDdRuctD9QMHivtxAL-1920-80.png",
+          "summary": "'You really feel your place in the universe. How small of a speck we are in the universe.'"
+        },
+        {
+          "title": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
+          "link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it",
+          "date": "2026-12-12T11:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/s64gz4haKartrUhui6LqEY-1920-80.jpg",
+          "summary": "One of the best meteor showers of the year is here."
+        },
+        {
           "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
           "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
           "date": "2026-12-11T21:01:24+00:00",
@@ -932,34 +960,6 @@
           "date": "2026-12-11T15:33:42+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/V2VwaZ35KwrhuT5CZCWXhR-1920-80.jpg",
           "summary": "After unexpectedly going quiet last month, NASA's intrepid Voyager 1 probe has phoned home from interstellar space."
-        },
-        {
-          "title": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review",
-          "link": "https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review",
-          "date": "2026-12-11T15:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/ZfSgjZJ6DDpAqUiJXqRU6f-1920-80.jpg",
-          "summary": "The Rossetta 3D Galaxy Star Projector trades laser stars and static images for spinning planets, colliding asteroids and swirling trips through space"
-        },
-        {
-          "title": "Europa Clipper probe looks back at Earth on its way to Jupiter system | Space photo of the day for Dec. 11, 2026",
-          "link": "https://www.space.com/astronomy/earth/europa-clipper-probe-looks-back-at-earth-on-its-way-to-jupiter-system-space-photo-of-the-day-for-dec-11-2026",
-          "date": "2026-12-11T15:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/JJvkU2yC3x3PsMuRQRuHB8-1920-80.png",
-          "summary": "NASA's Europa Clipper mission captured these images of Earth during its gravity assist maneuver on Dec. 3, 2026."
-        },
-        {
-          "title": "SpaceX launches mysterious US spy satellite to orbit from California",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
-          "date": "2026-12-11T14:21:20+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/AghnDqrPdkwRXgXCFcCiy5-1920-80.jpg",
-          "summary": "SpaceX sent a classified mission for the U.S. National Reconnaissance Office to orbit today (Dec. 11), continuing a string of national security launches for the company."
-        },
-        {
-          "title": "Every space and sci-fi game at The Game Awards 2026",
-          "link": "https://www.space.com/entertainment/space-games/every-space-and-sci-fi-game-at-the-game-awards-2026",
-          "date": "2026-12-11T14:00:22+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/9amwfsvnjqFMVnvK4c53yT-1920-80.jpg",
-          "summary": "Another year and another batch of good-looking space and sci-fi games worth keeping tabs on after gaming's biggest night."
         }
       ],
       "ok": true,
@@ -1403,6 +1403,27 @@
       "cat": "space",
       "items": [
         {
+          "title": "This autonomous hovering robot could explore lunar lava tubes",
+          "link": "https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html",
+          "date": "2026-12-12T14:30:01+00:00",
+          "image": null,
+          "summary": "Lava tubes could be the key to exploring the moon, and maybe Mars, too. They're natural, ready-made subsurface shelters that could be turned into habitable places, even…"
+        },
+        {
+          "title": "Roman's detailed view of a changing galaxy",
+          "link": "https://phys.org/news/2026-12-roman-view-galaxy.html",
+          "date": "2026-12-12T03:20:03+00:00",
+          "image": null,
+          "summary": "The Nancy Grace Roman Space Telescope's (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images…"
+        },
+        {
+          "title": "A lunar voyage, a dog's survival tale and other stories that made us smile in 2026",
+          "link": "https://phys.org/news/2026-12-lunar-voyage-dog-survival-tale.html",
+          "date": "2026-12-12T03:00:01+00:00",
+          "image": null,
+          "summary": "Between the wars, economic upheaval and political intrigue, 2026 also delivered moments of joy and wonder, both big and small."
+        },
+        {
           "title": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet",
           "link": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
           "date": "2026-12-11T21:40:02+00:00",
@@ -1450,27 +1471,6 @@
           "date": "2026-12-11T14:20:04+00:00",
           "image": null,
           "summary": "Intermittent blips detected by X-ray satellites—emanating from the centers of galaxies—have long been a mystery. The puzzle, once thought unexplainable, has likely been solved…"
-        },
-        {
-          "title": "Sodium and chlorine in Ryugu exist as adsorbed species rather than salt",
-          "link": "https://phys.org/news/2026-12-sodium-chlorine-ryugu-adsorbed-species.html",
-          "date": "2026-12-11T13:20:06+00:00",
-          "image": null,
-          "summary": "A research group including Professor Keisuke Fukushi of the Institute of Nature and Environmental Technology, Kanazawa University; Takahiro Kawai (a graduate student at the time…"
-        },
-        {
-          "title": "In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start",
-          "link": "https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html",
-          "date": "2026-12-11T10:00:01+00:00",
-          "image": null,
-          "summary": "University of Warwick astronomers have found the first strong evidence of a white dwarf and a brown dwarf that formed as a pair, confirming a decades-old prediction."
-        },
-        {
-          "title": "NASA's space station research advances future moon, Mars infrastructure",
-          "link": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
-          "date": "2026-12-11T03:20:01+00:00",
-          "image": null,
-          "summary": "Getting humans to the moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials and repair equipment far from Earth.…"
         }
       ],
       "ok": true,
@@ -1566,74 +1566,74 @@
       "cat": "gaming",
       "items": [
         {
-          "title": "Pokémon Go December Community Weekend 2026 event guide",
-          "link": "https://www.polygon.com/pokemon-go-december-community-weekend-2026-event-shiny-best/",
-          "date": "2026-12-12T02:00:16+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261210_1001_pogo_deccd.jpg",
-          "summary": "Here's everything you need to know about Pokémon Go's 2026 December Community Day event."
+          "title": "Resident Evil's Most Iconic Zombie Is Getting an Official Origin Story in 2027",
+          "link": "https://www.polygon.com/resident-evil-fragments-turning-around-zombie-origin-capcom-2027/",
+          "date": "2026-12-12T17:31:18+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/resident-evil-taz-screenshot.jpeg",
+          "summary": "Capcom's Resident Evil Fragments is finally giving RE1's iconic \"Turning Around Zombie\" an origin story."
         },
         {
-          "title": "Predator Director Is Officially Rebooting Another Cinematic Classic",
-          "link": "https://www.polygon.com/predator-prey-dan-trachtenberg-sleeping-beauty-disney/",
-          "date": "2026-12-12T01:30:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/pb-tp2-088901.jpg",
-          "summary": "Prey and Predator: Badlands director Dan Trachtenberg is rebooting another classic, with a new Sleeping Beauty movie for Disney."
+          "title": "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
+          "link": "https://www.polygon.com/avengers-doomsday-cast-missing-characters/",
+          "date": "2026-12-12T17:00:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-11-at-10-05-35-am.jpg",
+          "summary": "There are going to be a lot of characters in Avengers: Doomsday, but if these 11 characters don’t show up it just won’t make sense"
         },
         {
-          "title": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
-          "link": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17/",
-          "date": "2026-12-11T22:48:28+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box.jpg",
-          "summary": "Check out the free games you can try out this week across all digital platforms."
+          "title": "Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel",
+          "link": "https://www.polygon.com/marvels-wolverine-playstation-ending-sequel-potential-liam-mcintyre/",
+          "date": "2026-12-12T16:31:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/wolvtop.JPG",
+          "summary": "Marvel’s Wolverine actor reveals the ending was shot multiple ways to leave the door open for a potential sequel should PlayStation want it"
         },
         {
-          "title": "All active Petit Planet codes list",
-          "link": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
-          "date": "2026-12-11T21:21:46+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/petit-planet-release-date-trailer-thumb.jpg",
-          "summary": "Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them"
+          "title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
+          "link": "https://www.polygon.com/crossfire-gta-6-interview-taylor-kurosaki/",
+          "date": "2026-12-12T16:00:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG",
+          "summary": "Naughty Dog veteran sees a link between his new studio's debut game, Crossfire, and Grand Theft Auto 6."
         },
         {
-          "title": "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
-          "link": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
-          "date": "2026-12-11T21:06:19+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/panthalus.JPG",
-          "summary": "Palworld is free to play on Steam this weekend. Here’s how to claim it, what the game is about, and how your save carries over."
+          "title": "Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer",
+          "link": "https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/",
+          "date": "2026-12-12T15:41:52+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-winterfest-art-2026.jpg",
+          "summary": "Fortnite's yearly festive event is nearly here, and it's shaping up to be the biggest on yet."
         },
         {
-          "title": "27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming",
-          "link": "https://www.polygon.com/the-matrix-movies-streaming-free-pluto-tv-december-2026/",
-          "date": "2026-12-11T21:04:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdmare_ec116.jpg",
-          "summary": "Rediscover the groundbreaking sci-fi saga that changed action cinema forever, now streaming free on Pluto TV."
+          "title": "Fortnite Officially Reveals Big Plans for the Future",
+          "link": "https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
+          "date": "2026-12-12T15:37:40+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg",
+          "summary": "Epic Games is working on a \"wonky\" overhaul for Fortnite, changing its style and UI to return it to its roots."
         },
         {
-          "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and HBO Max (December 11 - 13)",
-          "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-11-13/",
-          "date": "2026-12-11T21:00:18+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/how-to-rob-a-bank-1.jpg",
-          "summary": "In this week's movie column, there's a gorgeous stop-motion animated movie and some big releases from over the past year."
+          "title": "High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6'",
+          "link": "https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/",
+          "date": "2026-12-12T15:31:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/12881931/Veevee_Volley.png",
+          "summary": "An alleged Pokémon TCG incident involving two masked men saw Anaheim police pulling out helicopters and more"
         },
         {
-          "title": "8 New TV Shows to Watch This Weekend on Netflix, Hulu, and Apple TV (December 11 - 13)",
-          "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-11-13/",
-          "date": "2026-12-11T21:00:18+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/rauls_n_s1_e2_00_34_10_07-r.jpg",
-          "summary": "On this week's TV column there's the return of one of Disney's most famous comedies, several Netflix international shows, and more."
+          "title": "Dungeons & Dragons Just Canceled the Best Subclass from Its Underdark Content",
+          "link": "https://www.polygon.com/dnd-underdark-unearthed-arcana-subclasses-house-agent-rogue/",
+          "date": "2026-12-12T15:15:27+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3790466/vlcsnap-2015-06-14-22h45m12s685.0.png",
+          "summary": "The House Agent Rogue is gone from D&amp;D's Underdark Options playtest material, and the reasons are somewhat questionable."
         },
         {
-          "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
-          "link": "https://www.polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto/",
-          "date": "2026-12-11T20:00:18+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-dslr-camera-zoom.jpg",
-          "summary": "You can steal a DSLR camera in GTA 6 from a tourist, but it's missing one key feature: the ability to take photos."
+          "title": "20 Years Ago, an Iconic Sci-Fi Show Changed Forever With the Introduction of Its Best Character",
+          "link": "https://www.polygon.com/doctor-who-the-runaway-bride-christmas-special-20th-anniversary/",
+          "date": "2026-12-12T15:00:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/runaway-bride-ship.jpg",
+          "summary": "After so many episodes, no one expected 'Doctor Who' to reveal its best companion in a Christmas special."
         },
         {
-          "title": "25 beginner's tips to thrive in Path of Exile 2",
-          "link": "https://www.polygon.com/path-of-exile-2-poe2-beginners-tips-tricks-guide/",
-          "date": "2026-12-11T19:01:21+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/poe2_guide_beginnerstips_lead.jpg",
-          "summary": "We've listed 25 Path of Exile 2 beginner's tips and trick to help you learn the ropes and enjoy playing this action RPG"
+          "title": "Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning",
+          "link": "https://www.polygon.com/control-resonant-protagonist-switch-planned/",
+          "date": "2026-12-12T14:30:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant-key-art.png",
+          "summary": "Control Resonant director Mikael Kasurinen revealed in an interview with Polygon that they always planned for this sequel to switch protagonists."
         }
       ],
       "ok": true,
@@ -1643,6 +1643,34 @@
       "name": "Eurogamer",
       "cat": "gaming",
       "items": [
+        {
+          "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+          "link": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+          "date": "2026-12-12T12:35:50+00:00",
+          "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-12.22.53.png?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down, after Epic…"
+        },
+        {
+          "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+          "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+          "date": "2026-12-12T11:44:40+00:00",
+          "image": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an internal…"
+        },
+        {
+          "title": "007 First Light tops 5 million sales",
+          "link": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+          "date": "2026-12-12T11:04:10+00:00",
+          "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "007 First Light has sold more than 5 million copies. Read more"
+        },
+        {
+          "title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
+          "link": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+          "date": "2026-12-12T08:00:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/blood-ravens-lore.png?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie tries to convince his mum he is who he says he is, Connor gets…"
+        },
         {
           "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
           "link": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
@@ -1684,34 +1712,6 @@
           "date": "2026-12-11T08:34:40+00:00",
           "image": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=690&quality=85&format=jpg&auto=webp",
           "summary": "The internet's most-wanted remake/remaster/revival is really, finally, real. Activision announced \"a modern take\" on The Simpsons: Hit & Run at last night's The Game Awards show.…"
-        },
-        {
-          "title": "Injustice 3 is real and it's coming April 2027",
-          "link": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
-          "date": "2026-12-11T03:58:10+00:00",
-          "image": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "NetherRealm has officially unveiled Injustice 3 to the world at The Game Awards 2026 showcase. The DC superhero fighting game is a direct sequel to 2017's Injustice 2 , continuing…"
-        },
-        {
-          "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
-          "link": "https://www.eurogamer.net/persona-6-game-awards-2026",
-          "date": "2026-12-11T03:54:10+00:00",
-          "image": "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Today, at The Game Awards 2026, Atlus revealed a tiny bit more information about Persona 6. During the show, we saw the in-house musicians for the event perform some of the first…"
-        },
-        {
-          "title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
-          "link": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
-          "date": "2026-12-11T03:45:30+00:00",
-          "image": "https://assetsio.gnwcdn.com/HZOn39fbgAAQgzZ.jpeg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "We've been looking forward to Resident Evil Veronica's appearance on The Game Awards 2026 stage after the game was confirmed to be part of the show's line-up, and our expectations…"
-        },
-        {
-          "title": "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival",
-          "link": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
-          "date": "2026-12-11T03:43:40+00:00",
-          "image": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Following its big Summer Game Fest unveiling earlier this year, Sony's sun-kissed horror sequel Until Dawn 2 has shared fresh gameplay ahead of its 28th January arrival on…"
         }
       ],
       "ok": true,
@@ -1721,6 +1721,20 @@
       "name": "Kotaku",
       "cat": "gaming",
       "items": [
+        {
+          "title": "Jun Maeda, Monumentally Influential Visual Novel Creator Behind Clannad, Dies At 51",
+          "link": "https://kotaku.com/jun-maeda-monumentally-influential-visual-novel-creator-behind-clannad-dies-at-51-2001008138",
+          "date": "2026-12-12T16:45:16+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/clannad.jpg",
+          "summary": "Game developer, composer, co-founder of the studio Key and instrumental in the genre of 'crying games,' Maeda entered palliative care in October for throat cancer"
+        },
+        {
+          "title": "Lady Gaga Reveals Inside Look At The Mocap Session For Her Big Witcher 4 Reveal",
+          "link": "https://kotaku.com/heres-what-lady-gaga-looked-like-in-mocap-for-her-big-witcher-4-reveal-2001007953",
+          "date": "2026-12-12T16:13:49+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/lady-ga.jpg",
+          "summary": "The singer and actor shared a brief clip of her recent mocap performance for the newest trailer"
+        },
         {
           "title": "The Internet Reacts To The Game Awards 2026",
           "link": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
@@ -1776,20 +1790,6 @@
           "date": "2026-12-11T19:02:01+00:00",
           "image": "https://kotaku.com/app/uploads/2025/12/miss-piggy-1280x720.jpg",
           "summary": "Possible recession indicator, possible strategic choice"
-        },
-        {
-          "title": "Zip It! BioShock And Knights Of The Old Republic Need To Be Put Back On The ‘Do Not Spoil’ List",
-          "link": "https://kotaku.com/zip-it-bioshock-and-knights-of-the-old-republic-need-to-be-put-back-on-the-do-not-spoil-list-2001007853",
-          "date": "2026-12-11T18:30:31+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/kotorr-1280x721.jpg",
-          "summary": "With remakes of both games due around 2028, we need to allow a new generation to enjoy the games as we did"
-        },
-        {
-          "title": "GTA 6 Is The Sexiest Game In The Series And It’s Not Even Close",
-          "link": "https://kotaku.com/gta-6-is-atually-the-sexiest-game-in-the-series-2001007859",
-          "date": "2026-12-11T18:00:59+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/gta-6-dancing-1280x731.jpg",
-          "summary": "Fellas, is it gay to have sex with your big-bootied Latina girlfriend on a daily basis?"
         }
       ],
       "ok": true,
@@ -1799,6 +1799,27 @@
       "name": "Rock Paper Shotgun",
       "cat": "gaming",
       "items": [
+        {
+          "title": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
+          "link": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
+          "date": "2026-12-12T17:11:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/marathon-march.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "With Marathon's latest not quite season Symbiosis underway, and seemingly doing relatively well for itself, Bungie are back with another blog talking even more about the future of…"
+        },
+        {
+          "title": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare",
+          "link": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
+          "date": "2026-12-12T12:00:20+00:00",
+          "image": "https://assetsio.gnwcdn.com/Subnautica-2-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "As you cross the halfway mark of this year's Advent Calendar, you find the next door simply won't budge. After attempting again, but with your hand wrapped in a tea towel, you…"
+        },
+        {
+          "title": "What are we all playing this weekend?",
+          "link": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412",
+          "date": "2026-12-12T08:00:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/weekend-bear.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "With Christmas barreling towards us like a loose bear wearing a festive hat, this weekend is one to curl up in a ball and play dead. By which I of course mean, stay in bed and…"
+        },
         {
           "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature",
           "link": "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
@@ -1847,27 +1868,6 @@
           "date": "2026-12-11T12:00:40+00:00",
           "image": "https://assetsio.gnwcdn.com/Control-Resonant-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
           "summary": "The big city always seemed a strange place, but was it ever this... upside down? And why is that street shaped like the Mariana Trench. Or that bus tilted upright, and…"
-        },
-        {
-          "title": "\"We take human rights seriously,\" insist Microsoft, after Big Walk devs call on people to \"cancel your Game Pass\" over Israel war links during Game Awards speech",
-          "link": "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
-          "date": "2026-12-11T10:37:10+00:00",
-          "image": "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Microsoft have been forced to make another statement defending their human rights record, after Big Walk developer House House called on people to boycott Xbox over their…"
-        },
-        {
-          "title": "Boomer shooter turned dungeon crawler Dungeons of DUSK sets its bloody sights on an early access release window",
-          "link": "https://www.rockpapershotgun.com/boomer-shooter-turned-dungeon-crawler-dungeons-of-dusk-sets-its-bloody-sights-on-an-early-access-release-window",
-          "date": "2026-12-10T22:52:10+00:00",
-          "image": "https://assetsio.gnwcdn.com/dungeons-of-dusk.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "The idea of turning something as explosive and volatile like the boomer shooter DUSK and turning it into a more methodical, slower-paced dungeon crawler is an incredibly funny…"
-        },
-        {
-          "title": "\"The numbers to keep Arkheron alive are achievable\": After Bonfire Studios announced the end of their debut game, they're making one last shot to keep it going",
-          "link": "https://www.rockpapershotgun.com/the-numbers-to-keep-arkheron-alive-are-achievable-after-bonfire-studios-announced-the-end-of-their-debut-game-theyre-making-one-last-shot-to-keep-it-going",
-          "date": "2026-12-10T21:39:10+00:00",
-          "image": "https://assetsio.gnwcdn.com/arkheron_RJFobhX.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Earlier this week, after only being out for about a fortnight, Bonfire Studios announced that their first game, Arkheron , will be shutting down at the end of the month . The shut…"
         }
       ],
       "ok": true,
@@ -1878,74 +1878,74 @@
       "cat": "gaming",
       "items": [
         {
-          "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
-          "link": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
-          "date": "2026-12-11T22:48:52+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj-1920-80.jpg",
-          "summary": "In case you've forgotten, it's been almost 20 years since the first BioShock, and technology has come a long way since then."
+          "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
+          "link": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
+          "date": "2026-12-12T17:17:19+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/xKT9SfKYH4LgBeupNcFLfW-1920-80.png",
+          "summary": "This comes after House House dev Jake Strasser spoke in support of BDS at The Game Awards."
         },
         {
-          "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
-          "link": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-          "date": "2026-12-11T20:56:18+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg",
-          "summary": "The only thing better than bugs is bugs at sea—especially when they're free."
+          "title": "Where to find Boatbug in Silksong",
+          "link": "https://www.pcgamer.com/games/action/silksong-boatbug-location/",
+          "date": "2026-12-12T17:00:55+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/KD9QgUc6VZrkLAu6oFXmcG-1920-80.png",
+          "summary": "Track down your wayward gondolier."
         },
         {
-          "title": "The 6 biggest no-shows of The Game Awards",
-          "link": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
-          "date": "2026-12-11T20:19:01+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/kLNkWd5GCVDL2dcwnXzeSP-1920-80.jpg",
-          "summary": "Somehow Gabe didn't ride a superyacht through the back wall of the theater to announce Half-Life 3."
+          "title": "How much customisation is too much customisation in MMOs?",
+          "link": "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/",
+          "date": "2026-12-12T17:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/WRpnUaQdKSjNgFdsCJYzP8-1920-80.png",
+          "summary": "What's the benchmark?"
         },
         {
-          "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
-          "link": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
-          "date": "2026-12-11T20:06:20+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/5ksqqteshZoFah4KsLm8Vo-1920-80.jpg",
-          "summary": "You might be surprised by what you can get for a toonie. You know what a toonie is, right?"
+          "title": "How to complete Reelers' Rite in Silksong",
+          "link": "https://www.pcgamer.com/games/action/silksong-reelers-rite-reelbug-locations/",
+          "date": "2026-12-12T16:25:20+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/w3cG7nCsQSiec2hmqdjmK5-1920-80.png",
+          "summary": "Catch 12 reelbugs for Saltservant Scratch."
         },
         {
-          "title": "How to reach Gamorga in Silksong",
-          "link": "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift/",
-          "date": "2026-12-11T19:51:47+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/NxRyfrkHH9Jf5ySF4K6fEf-1920-80.png",
-          "summary": "Find a way to land on the lightning-wracked island."
+          "title": "How to fish in Silksong",
+          "link": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
+          "date": "2026-12-12T16:25:12+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/j6uzQZo4tdQJoJ5jihSG24-1920-80.png",
+          "summary": "Unlock the ability to catch reelbugs on Pharloom's seas."
         },
         {
-          "title": "All Silksong Squib Jig locations",
-          "link": "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/",
-          "date": "2026-12-11T19:10:15+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/BdtLiDCnsKkspuBdH7nDyb-1920-80.png",
-          "summary": "Retrieve these strange bugs around the local islands."
+          "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
+          "link": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series/",
+          "date": "2026-12-12T16:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK-1920-80.png",
+          "summary": "Good news evil residents, we're going back to Arklay Mansion."
         },
         {
-          "title": "Exodus might not be the Mass Effect successor I'm looking for",
-          "link": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
-          "date": "2026-12-11T18:23:25+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/uQ3bqNsxMaQ5PwRyf8DC7C-1920-80.jpg",
-          "summary": "If only because I really want everyone to stop talking."
+          "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
+          "link": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
+          "date": "2026-12-12T15:41:46+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1920-80.jpg",
+          "summary": "\"I had mentally prepared for the situation that we found ourselves in.\""
         },
         {
-          "title": "How to complete Strength of the Sea in Silksong",
-          "link": "https://www.pcgamer.com/games/action/silksong-strength-of-the-sea-riddle-solution/",
-          "date": "2026-12-11T18:14:57+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/dQcQxtUhjK7tpNhFNpfj2T-1920-80.png",
-          "summary": "Ring all four bells across Sharpshoal Reef to solve this riddle."
+          "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
+          "link": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
+          "date": "2026-12-12T15:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/6xBQjAyU3r29bvq6QETiLD-1920-80.jpg",
+          "summary": "Britain’s best roguelike writers are taking on Stardew Valley."
         },
         {
-          "title": "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February",
-          "link": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
-          "date": "2026-12-11T17:29:05+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/9kHrVWkvexSA3zchspfSgN-1920-80.jpg",
-          "summary": "It's finally time to meet the witch."
+          "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+          "link": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+          "date": "2026-12-12T13:43:24+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/8pNgFy5D7EwxPoGj2YTirY-1920-80.jpg",
+          "summary": "\"Having that information from Ken has really allowed us to be able to move forward.\""
         },
         {
-          "title": "All Silksong Groll Egg locations: How to complete Egg Gathering",
-          "link": "https://www.pcgamer.com/games/action/silksong-groll-egg-locations-egg-gathering/",
-          "date": "2026-12-11T17:09:02+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/PoQ9McwWSvEpsirxXedNuR-1920-80.png",
-          "summary": "Finish this request on the Pharloom Bay wish wall."
+          "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
+          "link": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
+          "date": "2026-12-12T12:22:48+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/aSASjp7mnwjmMinZhFEuBc-1920-80.jpg",
+          "summary": "\"Exodus is our first attempt and first step towards hopefully doing that.\""
         }
       ],
       "ok": true,
@@ -1955,6 +1955,13 @@
       "name": "PlayStation Blog",
       "cat": "gaming",
       "items": [
+        {
+          "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
+          "link": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+          "date": "2026-12-12T04:08:37+00:00",
+          "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg",
+          "summary": "Today’s Until Dawn 2 Live showcase at Alamo Drafthouse offered a closer look at the haunting paradise of Akishima Island, with new gameplay, a panel with the cast and more. If you…"
+        },
         {
           "title": "Share of the Week: Grand Theft Auto VI",
           "link": "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/",
@@ -2017,13 +2024,6 @@
           "date": "2026-12-08T19:54:06+00:00",
           "image": "https://live.staticflickr.com/65535/55684598992_d4411b63c9_4k.jpg",
           "summary": "Hey there PS VR2 players, we are happy to announce that our hit VR title Payday: Aces High is coming to PS VR2 in early 2027! In this solo and co-op game, you get to put on the…"
-        },
-        {
-          "title": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
-          "link": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
-          "date": "2026-12-08T16:00:04+00:00",
-          "image": "https://blog.playstation.com/tachyon/2026/12/1e2b7f43c1c776b9df8b9710735785225ac45a08.png",
-          "summary": "What a year for video games! 2026 has been packed with awesome releases like Marvel’s Wolverine, Saros, MARVEL Tōkon: Fighting Souls, Resident Evil Requiem, Control Resonant, and…"
         }
       ],
       "ok": true,
@@ -2346,74 +2346,74 @@
       "cat": "engineering",
       "items": [
         {
-          "title": "China anchors world’s first floating wind-to-hydrogen platform off Hainan",
-          "link": "https://interestingengineering.com/innovation/china-semi-submersible-wind-to-hydrogen",
-          "date": "2026-12-12T01:44:17+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/prmm07vjpvm_a323c2.jpg",
-          "summary": "China has reportedly anchored the the world’s first semi-submersible offshore wind power hydrogen production demonstration..."
+          "title": "China’s C919 narrow-body jet crosses 10 million passenger trips across 70 routes",
+          "link": "https://interestingengineering.com/transportation/c919-hits-10-million-passenger-milestone",
+          "date": "2026-12-12T17:34:59+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/China-Homegrown-Aircraft-1.jpg",
+          "summary": "China&#8217;s domestically developed C919 narrow-body passenger jet has safely surpassed 10 million cumulative passenger trips,..."
         },
         {
-          "title": "Strange lights, 2,600-mph radar targets haunt newly released US military UFO files",
-          "link": "https://interestingengineering.com/culture/us-releases-declassified-ufo-files-1952-sightings",
-          "date": "2026-12-12T01:11:21+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2025/10/Untitled-design-33-1.jpg",
-          "summary": "The US Department of War has released another batch of previously classified records documenting unidentified..."
+          "title": "Astronomers find 55% more silver in Sun using clues from 4.6-billion-year-old rocks",
+          "link": "https://interestingengineering.com/science/silver-sun-meteorite-abundance-system",
+          "date": "2026-12-12T17:30:00+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Feb_25_Flare_304_Still.jpg",
+          "summary": "Astronomers at Uppsala University have revised the Sun&#8217;s estimated silver abundance upward by 55%, using..."
         },
         {
-          "title": "1,500-mph F-16 fighter tests Stand-In missile built to strike enemy launchers, jammers",
-          "link": "https://interestingengineering.com/military/northrop-grumman-stand-in-missile-flight-test",
-          "date": "2026-12-12T01:01:54+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-061158.png?w=150&h=150&crop=1",
-          "summary": "Northrop Grumman has completed a developmental flight test of a new air-to-ground missile designed to..."
+          "title": "China showcases a thousand-drone swarm showdown to counter mass drone raids",
+          "link": "https://interestingengineering.com/military/china-showcases-thousand-drone-swarm-battle",
+          "date": "2026-12-12T17:25:23+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/China-drone-swarm-test-Air-Show.jpg",
+          "summary": "A video demonstration displayed at Airshow China in Zhuhai has showcased a thousand-drone-scale counter-unmanned aerial..."
         },
         {
-          "title": "Scientists crack unusual quantum effects in alloy made using carbon",
-          "link": "https://interestingengineering.com/science/scientists-crack-unusual-quantum-effects-in-alloy",
-          "date": "2026-12-12T00:19:23+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Semiconductor-material.jpg",
-          "summary": "A collaborative effort from scientists at the Forschungszentrum Jülich in Germany and the NTT Basic..."
+          "title": "Japan fires improved 600-mile anti-ship missile six times from a warship off Iwo Jima",
+          "link": "https://interestingengineering.com/military/japan-fires-improved-type-12-anti-ship-missile",
+          "date": "2026-12-12T17:21:15+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Japan-warship-missile-test.jpg",
+          "summary": "Japan has successfully fired the ship-launched variant of its upgraded Type 12 anti-ship missile six..."
         },
         {
-          "title": "Trump orders federal cybersecurity overhaul as sophisticated attacks hit US systems",
-          "link": "https://interestingengineering.com/ai-robotics/trump-federal-cybersecurity-review-ai-attacks",
-          "date": "2026-12-11T23:15:43+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/09/Donald-Trump.jpg",
-          "summary": "President Donald Trump has ordered a sweeping cybersecurity review of federal civilian agencies, directing them..."
+          "title": "3D-printed dehumidifier turns rice husks into silica gel, removes 22 pounds hourly",
+          "link": "https://interestingengineering.com/science/3d-printed-dehumidifier-silica-gel",
+          "date": "2026-12-12T16:30:00+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-22.jpg",
+          "summary": "Scientists at the University of Córdoba, known as UCO, in Spain have created a 3D-printed..."
         },
         {
-          "title": "Giant 100 MW floating data center to boast onboard power plant, use LNG for cooling",
-          "link": "https://interestingengineering.com/energy/floating-data-center-power-plant",
-          "date": "2026-12-11T22:28:18+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/bapyxxp_myc.jpg",
-          "summary": "A new floating data center that could support 100 megawatts (MW) of computing capacity and..."
+          "title": "2.7 billion years ago, microbes may have breathed sulfate instead of oxygen: Study",
+          "link": "https://interestingengineering.com/science/2-7-bya-microbes-breathed-sulfate",
+          "date": "2026-12-12T16:15:35+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Lake-Orny-provides-an-opportunity-to-study-the-microbial-signature-in-sediments-under-sulfate-poor-conditions.jpg",
+          "summary": "Sediments from modern lakes are helping scientists understand how microorganisms generated energy billions of years..."
         },
         {
-          "title": "Here’s why the warships of tomorrow may not need sailors",
-          "link": "https://interestingengineering.com/military/ai-autonomous-warships-future-naval-warfare",
-          "date": "2026-12-11T22:05:37+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Code-Over-Metal_-Naval-AI-Revolution.jpg",
-          "summary": "In our latest episode of Lexicon, we sat down with Idan Levy, co-founder of Skana..."
+          "title": "Quantum chaos may turn one tiny part of system into precise stopwatch, tracks information spread",
+          "link": "https://interestingengineering.com/science/quantum-chaos-precise-stopwatch",
+          "date": "2026-12-12T15:47:51+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/quantum-stopwatch.jpg",
+          "summary": "A quantum system may seem an unlikely place to find a stopwatch. As its particles..."
         },
         {
-          "title": "OpenAI’s GPT-6.3 Astra can now hear and see, then work alone for up to 24 hours",
-          "link": "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video",
-          "date": "2026-12-11T21:07:31+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/openai-gpt-6-3-astra-model-galaxy.jpg",
-          "summary": "OpenAI has introduced GPT-6.3 Astra, its latest flagship model designed to handle complex professional tasks...."
+          "title": "Tesla’s under $30,000 Cybercab appears in buyers’ apps ahead of its first robotaxi deliveries",
+          "link": "https://interestingengineering.com/transportation/teslas-cybercab-appears-buyers-apps",
+          "date": "2026-12-12T15:20:36+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/we2zd0-ixpm.jpg",
+          "summary": "Tesla&#8217;s Cybercab has started appearing in the Tesla mobile app accounts of at least two..."
         },
         {
-          "title": "Google Gemini solves 20-year-old symmetric q-stability conjecture with Lean 4 proof",
-          "link": "https://interestingengineering.com/ai-robotics/google-gemini-4-solves-q-stability-conjecture",
-          "date": "2026-12-11T19:34:14+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Gemini-Google-symmetric-q-stability-conjecture.jpg",
-          "summary": "Google Research has announced a formally verified solution to a mathematical problem that has challenged..."
+          "title": "US team finds sodium battery material can handle 13% humidity for 24 hours",
+          "link": "https://interestingengineering.com/energy/sodium-battery-materials-withstands-humid-air",
+          "date": "2026-12-12T15:00:49+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/lithium-battery.jpg",
+          "summary": "A sodium-based material used in solid-state batteries can withstand 24 hours of exposure to 13..."
         },
         {
-          "title": "Mirage 2000D makes first flight with onboard intelligence for future drone combat",
-          "link": "https://interestingengineering.com/military/france-fighter-jet-ai-system-missions",
-          "date": "2026-12-11T17:35:15+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-24.jpg",
-          "summary": "France has carried out initial tests of a Mirage 2000D plane fitted with artificial intelligence,..."
+          "title": "1,450-mph speeding fighter jet that conducts precision strikes gets AI before drone flight",
+          "link": "https://interestingengineering.com/military/1450-mph-speeding-fighter-jet-that-conducts-precision-strikes-gets-ai-before-drone-flight",
+          "date": "2026-12-12T14:55:48+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Mirage-2000D-2.jpg",
+          "summary": "One of France&#8217;s veteran fighter jets has taken to the skies with artificial intelligence (AI)..."
         }
       ],
       "ok": true,
@@ -2430,6 +2430,13 @@
       "name": "ScienceDaily Eng.",
       "cat": "engineering",
       "items": [
+        {
+          "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+          "date": "2026-12-12T13:22:11+00:00",
+          "image": "https://www.sciencedaily.com/images/scidaily-logo-rss.png",
+          "summary": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without…"
+        },
         {
           "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
           "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
@@ -2492,13 +2499,6 @@
           "date": "2026-11-22T11:59:29+00:00",
           "image": "https://www.sciencedaily.com/images/scidaily-logo-rss.png",
           "summary": "Scientists have discovered a surprising obstacle to interstellar travel: at extreme speeds, the light propelling futuristic solar sails could actually begin slowing them down.…"
-        },
-        {
-          "title": "CERN scientists finally find evidence of a particle decay so rare it took 40 years to detect",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261119194530.htm",
-          "date": "2026-11-20T12:23:23+00:00",
-          "image": "https://www.sciencedaily.com/images/scidaily-logo-rss.png",
-          "summary": "Scientists at CERN have found the first evidence of an incredibly rare particle decay after more than 40 years of searching, detecting a process expected to occur just once in…"
         }
       ],
       "ok": true,
@@ -2594,6 +2594,20 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "For sale: Custom space program, ready to launch",
+          "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+          "date": "2026-12-12T12:11:14+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-500x500.jpg",
+          "summary": "Countries no longer need a national space program. What does that mean for geopolitics?"
+        },
+        {
+          "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+          "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+          "date": "2026-12-12T11:00:57+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120926a-lg-500x500.jpg",
+          "summary": "95,000 pages: A transcription odyssey."
+        },
+        {
           "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
           "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
           "date": "2026-12-11T22:44:19+00:00",
@@ -2648,20 +2662,6 @@
           "date": "2026-12-11T19:05:47+00:00",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/brendan-carr-fcc-crest-500x500-1771622581.jpg",
           "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal."
-        },
-        {
-          "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-          "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-          "date": "2026-12-11T18:41:06+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor-500x500.png",
-          "summary": "Previous terms forced users to allow their footage to be used for AI training."
-        },
-        {
-          "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
-          "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-          "date": "2026-12-11T18:13:47+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-23-of-30-500x500-1797007542.jpg",
-          "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost."
         }
       ],
       "ok": true,
@@ -2686,6 +2686,13 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "Government Shutdown Averted as Senate Clears 'Skinny' Funding Bill 82-14",
+          "link": "https://www.enr.com/articles/64532-government-shutdown-averted-as-senate-clears-skinny-funding-bill-82-14",
+          "date": "2026-12-12T02:16:00+00:00",
+          "image": "https://www.enr.com/ext/resources/2026/12/11/Thune-Dec-8-gaggle_horizontal-for-web_q72_webp_png-copy.webp?t=1797042354",
+          "summary": "Senate lawmakers rejected a broader funding package favored by Majority Leader John Thune (R-S.D.), who had included the National Defense Authorization Bill and five-year farm…"
+        },
+        {
           "title": "Turner, Hochtief Sign Nuclear Energy Pact with Hyundai Engineering & Construction",
           "link": "https://www.enr.com/articles/64531-turner-hochtief-sign-nuclear-energy-pact-with-hyundai-engineering-and-construction",
           "date": "2026-12-11T22:43:00+00:00",
@@ -2696,14 +2703,14 @@
           "title": "Congress Sends Building Codes Bill to President’s Desk",
           "link": "https://www.enr.com/articles/64530-congress-sends-building-codes-bill-to-presidents-desk",
           "date": "2026-12-11T20:38:16+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/11/elevated-home_building-codes-story.webp?t=1797018152",
+          "image": "https://www.enr.com/ext/resources/2026/12/11/elevated-home_building-codes-story.webp?t=1797086441",
           "summary": "Legislation providing communities with more flexibility in adopting building code requirements for homes and buildings at risk of damage from natural disasters is headed to the…"
         },
         {
           "title": "Miami-Dade Approves $791M OHLA PortMiami Bulkhead Contract",
           "link": "https://www.enr.com/articles/64528-miami-dade-approves-791m-ohla-portmiami-bulkhead-contract",
           "date": "2026-12-11T19:42:53+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/11/PortMiami_OHL-PortMiami-Berth-Award.webp?t=1797020105",
+          "image": "https://www.enr.com/ext/resources/2026/12/11/PortMiami_OHL-PortMiami-Berth-Award.webp?t=1797094134",
           "summary": "Project calls for reconstruction and realignment of 7,168 linear ft of existing sheet-pile structure, which serves six cruise berths that accommodate many of the world's largest…"
         },
         {
@@ -2747,13 +2754,6 @@
           "date": "2026-12-11T13:00:00+00:00",
           "image": "https://www.enr.com/ext/resources/2026/12/10/October_ENRready.webp?t=1796936303",
           "summary": "Designed for scalability and operational resilience, this wastewater treatment plant expansion secures a long-term water supply for one of Egypt’s fastest-growing urban regions."
-        },
-        {
-          "title": "Award of Merit, Road/Highway: Cambodia NR10 (1551) Highway Reconstruction",
-          "link": "https://www.enr.com/articles/64517-award-of-merit-road-highway-cambodia-nr10-1551-highway-reconstruction",
-          "date": "2026-12-11T13:00:00+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/10/1_ENRready.webp?t=1796931397",
-          "summary": "Spanning plateaus, mountains, river valleys and tropical rainforests, the highway presented the project team with complex geological conditions including soft and expansive soils…"
         }
       ],
       "ok": true,
