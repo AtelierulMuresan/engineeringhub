@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:16:44.005940+00:00",
+  "updated": "2026-12-18T07:51:21.707935+00:00",
   "feeds": [
     {
       "name": "BMW Group PressClub",
@@ -417,6 +417,20 @@
       "cat": "automotive",
       "items": [
         {
+          "title": "Ring-Shaped Laser Lets Metal 3D Printer Change Direction Without Turning the Wire Feeder",
+          "link": "https://3dprintingindustry.com/news/ring-shaped-laser-lets-metal-3d-printer-change-direction-without-turning-the-wire-feeder-290464/",
+          "date": "2026-12-18T06:01:18+00:00",
+          "image": null,
+          "summary": "Researchers at University West and Cailabs have demonstrated a metal additive manufacturing (AM) setup that feeds wire through the center of a ring-shaped laser beam. Complex…"
+        },
+        {
+          "title": "Nebraska Innovation Studio Receives $3.8M NASA Grant for Tactile Solar System Models",
+          "link": "https://3dprintingindustry.com/news/nebraska-innovation-studio-receives-3-8m-nasa-grant-for-tactile-solar-system-models-290470/",
+          "date": "2026-12-18T05:52:21+00:00",
+          "image": null,
+          "summary": "Nebraska Innovation Studio, the makerspace at the University of Nebraska–Lincoln, has received a five-year, $3.8 million grant from the NASA Science Activation program to develop…"
+        },
+        {
           "title": "3D printed airless tires win Popular Science award",
           "link": "https://3dprintingindustry.com/news/3d-printed-airless-tires-win-popular-science-award-290458/",
           "date": "2026-12-17T10:56:26+00:00",
@@ -471,20 +485,6 @@
           "date": "2026-12-15T17:04:04+00:00",
           "image": null,
           "summary": "Most manufacturers don’t start thinking about industrial 3D printing because they read a white paper. It usually begins with a specific headache: a legacy part that’s out of…"
-        },
-        {
-          "title": "3D Printed Chimney Could Improve Passive Cooling for LED Heat Sinks",
-          "link": "https://3dprintingindustry.com/news/3d-printed-chimney-could-improve-passive-cooling-for-led-heat-sinks-290310/",
-          "date": "2026-12-15T13:45:00+00:00",
-          "image": null,
-          "summary": "Researchers at Seoul National University of Science and Technology (SEOULTECH) in South Korea have tested whether a detachable, 3D printed chimney mounted above an LED heat sink…"
-        },
-        {
-          "title": "How Much Thermal History Does a Metal Need to Remember? Ti-6Al-4V Study Proposes a Test",
-          "link": "https://3dprintingindustry.com/news/how-much-thermal-history-does-a-metal-need-to-remember-ti-6al-4v-study-proposes-a-test-290316/",
-          "date": "2026-12-15T13:40:00+00:00",
-          "image": null,
-          "summary": "In metal additive manufacturing (metal AM), every new layer reheats material laid down before it, so a part&#8217;s final microstructure depends on a long, uneven sequence of…"
         }
       ],
       "ok": true,
@@ -580,6 +580,27 @@
       "cat": "space",
       "items": [
         {
+          "title": "Perseverance Update: The Martian Graffiti Artist",
+          "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+          "date": "2026-12-18T06:12:30+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280&#038;h=1086&#038;fit=clip",
+          "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock…"
+        },
+        {
+          "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+          "date": "2026-12-18T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&#038;h=1800&#038;fit=clip",
+          "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
+        },
+        {
+          "title": "A Gold View of the Blue Planet",
+          "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+          "date": "2026-12-18T05:01:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&#038;h=1998&#038;fit=clip",
+          "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet."
+        },
+        {
           "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
           "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
           "date": "2026-12-17T23:11:51+00:00",
@@ -627,27 +648,6 @@
           "date": "2026-12-16T23:03:19+00:00",
           "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&#038;h=2048&#038;fit=clip",
           "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But…"
-        },
-        {
-          "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-          "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-          "date": "2026-12-16T21:08:26+00:00",
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&#038;h=1246&#038;fit=clip",
-          "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking,…"
-        },
-        {
-          "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-          "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-          "date": "2026-12-16T18:53:01+00:00",
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&#038;h=150&#038;fit=clip",
-          "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first…"
-        },
-        {
-          "title": "OSIRIS-APEX Sees Earth from a Distance",
-          "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-          "date": "2026-12-16T16:45:01+00:00",
-          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048",
-          "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at…"
         }
       ],
       "ok": true,
@@ -1048,11 +1048,18 @@
       "cat": "space",
       "items": [
         {
-          "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+          "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+          "link": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+          "date": "2026-12-18T02:17:01+00:00",
+          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
+          "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has…"
+        },
+        {
+          "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
           "link": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
           "date": "2026-12-17T22:42:01+00:00",
           "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
-          "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036…"
+          "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is delayed to an undetermined date and time."
         },
         {
           "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
@@ -1109,13 +1116,6 @@
           "date": "2026-12-07T22:45:02+00:00",
           "image": "https://live.staticflickr.com/65535/55695938833_95ebad448c_k.jpg",
           "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field…"
-        },
-        {
-          "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-          "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-          "date": "2026-12-07T15:08:07+00:00",
-          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261207_OneWeb_Launch_21-1.jpeg",
-          "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50…"
         }
       ],
       "ok": true,
@@ -1403,6 +1403,20 @@
       "cat": "space",
       "items": [
         {
+          "title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
+          "link": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
+          "date": "2026-12-18T02:20:04+00:00",
+          "image": null,
+          "summary": "Researchers from the Shanghai Astronomical Observatory (SHAO) of the Chinese Academy of Sciences (CAS), in collaboration with Jinan University, have made new progress in…"
+        },
+        {
+          "title": "Could hungry Martian microbes be breathing in the Red Planet's thin air?",
+          "link": "https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html",
+          "date": "2026-12-18T01:40:04+00:00",
+          "image": null,
+          "summary": "Follow the water. That has been the mantra of NASA's search for life on Mars for decades. Rovers have driven through dried-up lakebeds and river deltas, looking for signs of life.…"
+        },
+        {
           "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
           "link": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
           "date": "2026-12-18T00:40:06+00:00",
@@ -1457,20 +1471,6 @@
           "date": "2026-12-17T13:40:04+00:00",
           "image": null,
           "summary": "Astronomers have uncovered a promising solution to a confounding mystery surrounding observations taken by the James Webb Space Telescope (JWST), which appeared to show the…"
-        },
-        {
-          "title": "Heaviest known 'sleeping' black hole may be a relic of the young Milky Way",
-          "link": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html",
-          "date": "2026-12-17T12:40:04+00:00",
-          "image": null,
-          "summary": "Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems. They are primarily spotted because of their X-ray…"
-        },
-        {
-          "title": "Before you wish on a star, check out December's supermoon",
-          "link": "https://phys.org/news/2026-12-star-december-supermoon.html",
-          "date": "2026-12-17T00:40:06+00:00",
-          "image": null,
-          "summary": "There's an extra reason to look up at the night sky this month. December's full moon will also be a supermoon, appearing slightly larger and brighter than an average full moon…"
         }
       ],
       "ok": true,
@@ -1722,6 +1722,13 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It",
+          "link": "https://kotaku.com/avengers-doomsday-spoilers-deaths-doctor-doom-tony-stark-iron-man-variant-2001010457",
+          "date": "2026-12-18T02:14:44+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/07/doomsday-1280x744.jpg",
+          "summary": "For those who haven’t watched since Endgame but are curious"
+        },
+        {
           "title": "Avengers: Doomsday Post-Credits Scenes, Explained",
           "link": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455",
           "date": "2026-12-18T01:14:25+00:00",
@@ -1783,13 +1790,6 @@
           "date": "2026-12-17T19:20:56+00:00",
           "image": "https://kotaku.com/app/uploads/2026/12/injustice3.jpg",
           "summary": "NetherRealm is heading back to the DC universe next year"
-        },
-        {
-          "title": "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us",
-          "link": "https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367",
-          "date": "2026-12-17T18:07:26+00:00",
-          "image": "https://kotaku.com/app/uploads/2024/11/hbk29wjanytbaokwre7x-1280x720.jpg",
-          "summary": "That's decidedly not rad"
         }
       ],
       "ok": true,
@@ -2346,9 +2346,44 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "3D-printed artificial muscles let soft robots bend and move like living creatures",
+          "link": "https://interestingengineering.com/ai-robotics/3d-printed-liquid-filled-artificial-muscles-soft-robots",
+          "date": "2026-12-18T03:58:01+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/3d-printed-artificial-muscles.jpg",
+          "summary": "Researchers at Northwestern University have developed 3D-printed artificial muscles made from transparent, liquid-filled silicone fibers..."
+        },
+        {
+          "title": "Machine-learning model finds new superconductor among 185,000 crystal structures",
+          "link": "https://interestingengineering.com/science/new-superconductor-family-predicted-transition-temperature",
+          "date": "2026-12-18T03:10:10+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/machine-learning-model-predicts-new-superconductor.jpg",
+          "summary": "Researchers have developed a machine-learning model that predicted the superconducting transition temperature of a previously..."
+        },
+        {
+          "title": "China’s BYD Denza Z Racing dethrones Porsche with record-setting Nürburgring EV lap",
+          "link": "https://interestingengineering.com/transportation/byd-denza-z-racing-nurburgring-ev-lap-record",
+          "date": "2026-12-18T02:45:26+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/byd-denza-z-racing-nurburgring-ev-lap-record.jpg",
+          "summary": "BYD&#8217;s premium electric supercar has taken the production electric vehicle (EV) lap record at Germany&#8217;s..."
+        },
+        {
+          "title": "World first: 35-year-old chimpanzee gets pacemaker to treat deadly heart condition",
+          "link": "https://interestingengineering.com/health/chimpanzee-roger-worlds-first-pacemaker-implant",
+          "date": "2026-12-18T02:26:10+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Chimpanzee-pacemaker-implant-roger.jpg",
+          "summary": "Christmas came early for Roger, a 35-year-old chimpanzee who has made medical history. He became..."
+        },
+        {
+          "title": "US startup wins DOE approval to run nuclear reactor powering NVIDIA system off-grid",
+          "link": "https://interestingengineering.com/energy/valar-atomics-doe-ward-250-nuclear-reactor-nvidia",
+          "date": "2026-12-18T01:38:45+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/ihzhem3-0cy.jpg",
+          "summary": "Valar Atomics has received authorization from the US Department of Energy (DOE) to operate its..."
+        },
+        {
           "title": "Pentagon pushes for 1,200 reusable attack drones built to return after strikes",
           "link": "https://interestingengineering.com/military/pentagon-reusable-bomber-drone-prototype-program",
-          "date": "2026-12-18T01:07:38+00:00",
+          "date": "2026-12-18T01:07:40+00:00",
           "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/pentagon-reusable-attack-drone-program.jpg",
           "summary": "The Pentagon has advanced its push to build an arsenal of reusable attack drones. It..."
         },
@@ -2379,41 +2414,6 @@
           "date": "2026-12-17T19:40:38+00:00",
           "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Anthropic-claude-conjectures-biological-discoveries-genomic-research.jpg",
           "summary": "Anthropic says its Claude models have identified tens of thousands of promising biological discoveries. They..."
-        },
-        {
-          "title": "US Army rehearses brigade-wide Arctic air assault with just 4.5 hours of daylight",
-          "link": "https://interestingengineering.com/military/us-army-brigade-level-air-assault-subzero-temperature",
-          "date": "2026-12-17T19:39:13+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/army-soldier.jpg",
-          "summary": "The U.S. Army’s 11th Airborne Division has rehearsed a brigade-level air assault in subzero temperatures...."
-        },
-        {
-          "title": "Modular floating bridges could stretch 1,640 feet using reusable pontoon sections",
-          "link": "https://interestingengineering.com/transportation/nibulon-floating-bridge-system-rapid-deployment",
-          "date": "2026-12-17T19:07:05+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-43.jpg",
-          "summary": "Ukrainian firm NIBULON has developed a system of modular pontoons that can be assembled to..."
-        },
-        {
-          "title": "Smart biomass stove aims to replace smoky cooking across Africa, eyes 100,000-home rollout",
-          "link": "https://interestingengineering.com/energy/solar-powered-smart-biomass-stove-replace-smoky-cooking",
-          "date": "2026-12-17T18:28:37+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/The-Smart-Home-Energy-System-with-a-PV-module-a-battery-powered-data-logger-green-and-a-cooker.jpg",
-          "summary": "A smart biomass cooking stove that meets the World Health Organization&#8217;s highest indoor air quality..."
-        },
-        {
-          "title": "Infrared heating targets 50% faster lithium-ion battery drying, 20% lower energy use",
-          "link": "https://interestingengineering.com/innovation/infrared-technology-lithium-ion-battery-electrodes",
-          "date": "2026-12-17T18:15:18+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-41.jpg",
-          "summary": "Up to 47% of the electricity used in making lithium-ion batteries is used for drying..."
-        },
-        {
-          "title": "MIT robot spins 10.7-foot seaweed dome using 175 times less material than foil",
-          "link": "https://interestingengineering.com/ai-robotics/mit-robot-seaweed-dome-aluminum-frame",
-          "date": "2026-12-17T16:36:11+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/MIT.jpg",
-          "summary": "Researchers at the MIT Media Lab have used a robotic arm to spin seaweed-derived fibers..."
         }
       ],
       "ok": true,
