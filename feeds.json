@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:51:59.731197+00:00",
+  "updated": "2026-12-18T01:16:44.005940+00:00",
   "feeds": [
     {
       "name": "BMW Group PressClub",
@@ -580,6 +580,20 @@
       "cat": "space",
       "items": [
         {
+          "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+          "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+          "date": "2026-12-17T23:11:51+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg?w=1936",
+          "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson…"
+        },
+        {
+          "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+          "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+          "date": "2026-12-17T22:05:52+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&#038;h=1024&#038;fit=clip",
+          "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s…"
+        },
+        {
           "title": "Northern Coalsack Nebula",
           "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
           "date": "2026-12-17T17:13:58+00:00",
@@ -634,20 +648,6 @@
           "date": "2026-12-16T16:45:01+00:00",
           "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048",
           "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at…"
-        },
-        {
-          "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-          "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-          "date": "2026-12-16T16:00:54+00:00",
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=2048&#038;h=1944&#038;fit=clip",
-          "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers…"
-        },
-        {
-          "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-          "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-          "date": "2026-12-16T13:16:11+00:00",
-          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg?w=2048",
-          "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s…"
         }
       ],
       "ok": true,
@@ -835,13 +835,6 @@
           "summary": "Meeting in Rome on 15 December, ESA Member States have taken important steps towards developing a European capability to transport astronauts into space, strengthening Europe’s…"
         },
         {
-          "title": "Dimorphos asteroid casts shade on its Didymos parent",
-          "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
-          "date": "2026-12-14T14:13:53+00:00",
-          "image": "https://media.esa.int/global/public/common/misc/2026/12/shadowdimorphos.gif",
-          "summary": "Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images…"
-        },
-        {
           "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
           "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
           "date": "2026-12-14T09:45:00+00:00",
@@ -882,6 +875,13 @@
           "date": "2026-12-04T08:05:56+00:00",
           "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
           "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space…"
+        },
+        {
+          "title": "Hera’s asteroid shows its crater face",
+          "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
+          "date": "2026-12-03T14:02:49+00:00",
+          "image": "https://media.esa.int/global/public/common/misc/2026/12/402940/image-thumb__402940__fit_large/shadow-dimorphos.a072388f.webp",
+          "summary": "The outsized asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission. The entire side of the smaller…"
         }
       ],
       "ok": true,
@@ -891,6 +891,20 @@
       "name": "Space.com",
       "cat": "space",
       "items": [
+        {
+          "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+          "link": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+          "date": "2026-12-18T00:04:09+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/FptayWxBpNdu4CXmEpiCL7-1920-80.jpg",
+          "summary": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space…"
+        },
+        {
+          "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
+          "link": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
+          "date": "2026-12-17T21:57:09+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/cHFkDSpwcRCrKRwdtzXfEE-1920-80.jpg",
+          "summary": "On Dec. 17, 2012, NASA's twin GRAIL spacecraft crashed into the moon after running out of fuel. Here's why it mattered."
+        },
         {
           "title": "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
           "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
@@ -946,20 +960,6 @@
           "date": "2026-12-17T06:38:48+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/dJCWCjo4xxkFGLR9bjwoV3-1920-80.jpg",
           "summary": "SpaceX launched the classified USSF-491 mission for the U.S. Space Force early this morning (Dec. 17), sending mystery payloads to orbit from California's central coast."
-        },
-        {
-          "title": "'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series",
-          "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series",
-          "date": "2026-12-16T23:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/XwDLxqouJ4urZXAwd3MKb9-1920-80.jpg",
-          "summary": "\"His impact extends well beyond the vibrant worlds he’s helped build, to the countless writers, producers and directors he has championed and mentored along the way\""
-        },
-        {
-          "title": "'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold?",
-          "link": "https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold",
-          "date": "2026-12-16T21:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/QTbcVEfwZWVX5UUEyxozoK-1920-80.jpg",
-          "summary": "The 'how we stole the Death Star plans' movie may just be the boldest movie in the franchise's history."
         }
       ],
       "ok": true,
@@ -1048,6 +1048,13 @@
       "cat": "space",
       "items": [
         {
+          "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+          "link": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+          "date": "2026-12-17T22:42:01+00:00",
+          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+          "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036…"
+        },
+        {
           "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
           "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
           "date": "2026-12-16T00:39:49+00:00",
@@ -1109,13 +1116,6 @@
           "date": "2026-12-07T15:08:07+00:00",
           "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261207_OneWeb_Launch_21-1.jpeg",
           "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50…"
-        },
-        {
-          "title": "SpaceX launches intelligence-gathering satellites for the NRO",
-          "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-          "date": "2026-12-05T18:44:12+00:00",
-          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL-132_liftoff.jpeg",
-          "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m.…"
         }
       ],
       "ok": true,
@@ -1204,6 +1204,20 @@
       "cat": "space",
       "items": [
         {
+          "title": "The Latest Signatory to the Artemis Accords is Kazakhstan",
+          "link": "https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
+          "date": "2026-12-17T22:45:19+00:00",
+          "image": "https://www.universetoday.com/article_images/hls-eva-steps-apr2020_20261217_223654.webp",
+          "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords, expanding the coalition of nations working alongside the U.S. to advance the goal of lunar exploration…"
+        },
+        {
+          "title": "Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search",
+          "link": "https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
+          "date": "2026-12-17T22:08:52+00:00",
+          "image": "https://www.universetoday.com/article_images/1280px-Pacific_Ocean_as_viewed_from_GOES-18_on_September_23_2023_20261217_212039.jpg",
+          "summary": "When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to. NASA's OSIRIS-APEX mission, an extension of its…"
+        },
+        {
           "title": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
           "link": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
           "date": "2026-12-17T20:39:47+00:00",
@@ -1258,20 +1272,6 @@
           "date": "2026-12-15T21:07:53+00:00",
           "image": "https://www.universetoday.com/article_images/20210415_image1_med_20261215_205957.jpg",
           "summary": "When we think of hellish places in the solar system, the planet Venus comes to mind (along with the moon Io). It's often been called Earth's \"evil twin\" because it extremely high…"
-        },
-        {
-          "title": "Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor",
-          "link": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor",
-          "date": "2026-12-15T19:51:38+00:00",
-          "image": "https://www.universetoday.com/article_images/enceladus-ocean-floor-vents-to-plumes.jpg_20261215_195135.webp",
-          "summary": "Enceladus has been a focal point of astrobiological research for years. Its liquid subsurface ocean is one of the most likely spots for life off of Earth in the solar system. But…"
-        },
-        {
-          "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
-          "link": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
-          "date": "2026-12-15T19:42:00+00:00",
-          "image": "https://www.universetoday.com/article_images/55551213373_ea63ddcf09_c_20261215_190915.jpg",
-          "summary": "Nothing seems to spur on astronomical interest more than an out-sized ‘supermoon’ rising. The good news is, we’re currently in the second act of a triple cycle of Full Moons…"
         }
       ],
       "ok": true,
@@ -1403,6 +1403,34 @@
       "cat": "space",
       "items": [
         {
+          "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
+          "link": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+          "date": "2026-12-18T00:40:06+00:00",
+          "image": null,
+          "summary": "In December 2026, astronomers claimed the detection of three exomoons—moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If…"
+        },
+        {
+          "title": "A black hole with a smooth center can still be unstable inside at its inner horizon",
+          "link": "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html",
+          "date": "2026-12-17T23:00:01+00:00",
+          "image": null,
+          "summary": "Can a black hole have a smooth center and still fall apart inside? In Einstein's general relativity, a black hole hides a singularity where curvature runs to infinity and the…"
+        },
+        {
+          "title": "Let that zinc in: How the moon may have lost its light elements without a giant impact",
+          "link": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
+          "date": "2026-12-17T22:20:03+00:00",
+          "image": null,
+          "summary": "At some point in its history, our moon appears to have lost something: its volatiles. These light elements—like nitrogen, sulfur or zinc—vaporize or evaporate easily. They're…"
+        },
+        {
+          "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+          "link": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+          "date": "2026-12-17T22:10:01+00:00",
+          "image": null,
+          "summary": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as…"
+        },
+        {
           "title": "The Star of Bethlehem may not have been a real star",
           "link": "https://phys.org/news/2026-12-star-bethlehem-real.html",
           "date": "2026-12-17T21:00:10+00:00",
@@ -1443,34 +1471,6 @@
           "date": "2026-12-17T00:40:06+00:00",
           "image": null,
           "summary": "There's an extra reason to look up at the night sky this month. December's full moon will also be a supermoon, appearing slightly larger and brighter than an average full moon…"
-        },
-        {
-          "title": "Semiconductor technology heads into space aboard new European weather satellite",
-          "link": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html",
-          "date": "2026-12-16T23:10:02+00:00",
-          "image": null,
-          "summary": "The European weather satellite Metop-SGB1 is set to launch in the coming days, carrying advanced semiconductor components developed and manufactured at Chalmers University of…"
-        },
-        {
-          "title": "Global experts publish roadmap to strengthen resilience against space weather",
-          "link": "https://phys.org/news/2026-12-global-experts-publish-roadmap-resilience.html",
-          "date": "2026-12-16T22:10:06+00:00",
-          "image": null,
-          "summary": "More than 300 experts from six continents have contributed to a new international roadmap that sets key priorities for strengthening society's resilience to space weather and…"
-        },
-        {
-          "title": "NASA's Hubble catches an exploding star",
-          "link": "https://phys.org/news/2026-12-nasa-hubble-star.html",
-          "date": "2026-12-16T21:00:07+00:00",
-          "image": null,
-          "summary": "This new image from NASA's Hubble Space Telescope builds on one of the mission's defining scientific legacies: measuring the expansion rate of the universe, or the Hubble constant."
-        },
-        {
-          "title": "An unexpected radio signal from one of our nearest planet-hosting stars",
-          "link": "https://phys.org/news/2026-12-unexpected-radio-nearest-planet-hosting.html",
-          "date": "2026-12-16T17:20:04+00:00",
-          "image": null,
-          "summary": "Astronomers have detected an unexpected radio signal from a nearby planet-hosting star, GJ 725A, just 11.5 light-years from Earth. The international team, led by the Dutch radio…"
         }
       ],
       "ok": true,
@@ -1566,6 +1566,13 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "Jurassic World Director Officially Tackles Attack on Titan Movie",
+          "link": "https://www.polygon.com/attack-on-titan-movie-news-jurassic-world-director/",
+          "date": "2026-12-17T22:21:34+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/attack-on-titan-epic-collage.jpg",
+          "summary": "Jurassic World: Fallen Kingdom and Society of the Snow director is helming a live-action Attack on Titan movie for Warner Bros."
+        },
+        {
           "title": "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
           "link": "https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/",
           "date": "2026-12-17T21:33:14+00:00",
@@ -1627,13 +1634,6 @@
           "date": "2026-12-17T18:36:32+00:00",
           "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-take-steroids-decline-decision-1.jpg",
           "summary": "Here's what will happen if you accept or refuse steroids in GTA 6's 'Making Gainz' mission"
-        },
-        {
-          "title": "Life Is Strange’s Spiritual Successor Officially Lands a TV Show",
-          "link": "https://www.polygon.com/lost-records-bloom-and-rage-tv-show-announced-life-is-strange-dont-nod/",
-          "date": "2026-12-17T18:25:35+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/lost-records-four-characters.jpg",
-          "summary": "Warner Bros. is developing a TV series based on Life Is Strange dev Don’t Nod’s Lost Records: Bloom & Rage"
         }
       ],
       "ok": true,
@@ -1722,6 +1722,34 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "Avengers: Doomsday Post-Credits Scenes, Explained",
+          "link": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455",
+          "date": "2026-12-18T01:14:25+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/08/doomsday-1280x720.jpg",
+          "summary": "We’ll break down the ‘exclusive’ one for those who couldn’t see it"
+        },
+        {
+          "title": "Steam’s Big Holiday Winter Sale Features A Ton Of Great Games Under $20",
+          "link": "https://kotaku.com/steams-big-holiday-winter-sale-features-a-ton-of-great-games-under-20-2001010420",
+          "date": "2026-12-18T00:00:16+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/steam26-wintsale-1280x720.jpg",
+          "summary": "You don't have to spend much on Steam to play games like Halo , Witcher 3 , Mass Effect , Esoteric Ebb , Blue Prince , and GTA"
+        },
+        {
+          "title": "The State Of Nintendo Switch 2 (And 1, I Guess) In 2026",
+          "link": "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009",
+          "date": "2026-12-17T23:30:10+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/switch-2-2026-1280x720.jpg",
+          "summary": ""
+        },
+        {
+          "title": "Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over",
+          "link": "https://kotaku.com/i-think-i-have-to-start-fire-emblem-fortunes-weave-over-2001010411",
+          "date": "2026-12-17T22:15:46+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/09/Fortunesweavegun-1280x720.jpg",
+          "summary": "It's too much game"
+        },
+        {
           "title": "Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6",
           "link": "https://kotaku.com/sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressively-push-a-generational-transition-ahead-of-ps6-2001010413",
           "date": "2026-12-17T21:49:12+00:00",
@@ -1762,34 +1790,6 @@
           "date": "2026-12-17T18:07:26+00:00",
           "image": "https://kotaku.com/app/uploads/2024/11/hbk29wjanytbaokwre7x-1280x720.jpg",
           "summary": "That's decidedly not rad"
-        },
-        {
-          "title": "Hurray! Even More Trails RPG Remakes Are On The Way",
-          "link": "https://kotaku.com/falcom-rpg-trails-remakes-3rd-beyond-horizon-2001010357",
-          "date": "2026-12-17T18:00:58+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/trails-3.jpg",
-          "summary": "Falcom revealed its upcoming roadmap for the sprawling series"
-        },
-        {
-          "title": "Clutch Devs Say No Generative AI Was Used To Make The Game: ‘I Think That The Human-Made Stuff Is Better’",
-          "link": "https://kotaku.com/clutch-devs-no-generative-ai-2001009970",
-          "date": "2026-12-17T17:30:12+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/CLUTCH_TGA_6-1280x720.jpg",
-          "summary": "'[AI]'s also, honestly, not that much cheaper'"
-        },
-        {
-          "title": "Clutch Is Trying To Break The Mold Of Forza Horizon By Focusing On Story And Giving You A Sick Hookshot",
-          "link": "https://kotaku.com/clutch-forza-horizon-story-hookshot-2001010019",
-          "date": "2026-12-17T17:00:16+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/CLUTCH_TGA_5-1280x720.jpg",
-          "summary": ""
-        },
-        {
-          "title": "It’s The Perfect Time To Watch The Green Knight, An Excellent Christmas Film",
-          "link": "https://kotaku.com/its-the-perfect-time-to-watch-the-green-knight-an-excellent-christmas-film-2001010045",
-          "date": "2026-12-17T16:30:29+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/the-knight-1280x720.jpg",
-          "summary": "i preye Pere Noël"
         }
       ],
       "ok": true,
@@ -1878,6 +1878,13 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "6 underappreciated games to buy in the Steam Winter Sale",
+          "link": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
+          "date": "2026-12-18T00:27:20+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/BYLFKQfhVB22RhhqGpDTYL-1920-80.jpg",
+          "summary": "It's that time of year again! Here are some of our less obvious suggestions for your Steam Sale shopping cart."
+        },
+        {
           "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
           "link": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
           "date": "2026-12-17T21:04:26+00:00",
@@ -1899,7 +1906,7 @@
           "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch."
         },
         {
-          "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+          "title": "A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
           "link": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
           "date": "2026-12-17T18:14:30+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/hdSiuYBDAzk6Bo3VDpxYLD-1920-80.jpg",
@@ -1939,13 +1946,6 @@
           "date": "2026-12-17T16:02:45+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/UZCzR9Jjj3aY2bSV34gieb-1920-80.jpg",
           "summary": "Any dip for all those chips?"
-        },
-        {
-          "title": "Thief VR developer entered administration after making £100,000 instead of the £2 million it expected",
-          "link": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
-          "date": "2026-12-17T15:29:46+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/DEtwXBC52NCfatbvHrc2RG-1920-80.jpg",
-          "summary": "Maze Theory Limited sold its business and assets for just £40,000 …. to another company called Maze Theory."
         }
       ],
       "ok": true,
@@ -2346,6 +2346,20 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "Pentagon pushes for 1,200 reusable attack drones built to return after strikes",
+          "link": "https://interestingengineering.com/military/pentagon-reusable-bomber-drone-prototype-program",
+          "date": "2026-12-18T01:07:38+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/pentagon-reusable-attack-drone-program.jpg",
+          "summary": "The Pentagon has advanced its push to build an arsenal of reusable attack drones. It..."
+        },
+        {
+          "title": "New seeker test advances PAC-3 Edge missile for high-altitude hypersonic defense",
+          "link": "https://interestingengineering.com/military/lockheed-martin-pac-3-edge-missile-seeker-test",
+          "date": "2026-12-17T22:31:28+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/pac-3-edge-missile-seeker-test.jpg",
+          "summary": "Lockheed Martin has advanced its PAC-3 Edge interceptor with a successful seeker test. The defense..."
+        },
+        {
           "title": "New plastic made from captured CO₂ withstands 284°F and stiffens 6x on impact",
           "link": "https://interestingengineering.com/innovation/japan-captured-co2-plastic-impact-stiffness",
           "date": "2026-12-17T21:17:37+00:00",
@@ -2400,20 +2414,6 @@
           "date": "2026-12-17T16:36:11+00:00",
           "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/MIT.jpg",
           "summary": "Researchers at the MIT Media Lab have used a robotic arm to spin seaweed-derived fibers..."
-        },
-        {
-          "title": "China: Hybrid robot climbs 25-cm steps and carries 154 pounds across challenging terrain",
-          "link": "https://interestingengineering.com/ai-robotics/china-robot-climbs-steps-carries-weight",
-          "date": "2026-12-17T16:29:03+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/unnamed-file-13.jpg",
-          "summary": "Chinese-based DEEP Robotics has launched a new top-of-the-range robot that uses both wheels and legs..."
-        },
-        {
-          "title": "China’s 66,000-ton Liaoning carrier breaks deployment record with over two months at sea",
-          "link": "https://interestingengineering.com/military/liaoning-carrier-group-sets-record",
-          "date": "2026-12-17T16:23:36+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/New-Chinese-aircraft-carrier-endurance-record.jpg",
-          "summary": "China&#8217;s first aircraft carrier, Liaoning, has spent more than two months at sea on far-sea..."
         }
       ],
       "ok": true,
@@ -2686,6 +2686,13 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "Last-Ditch Effort Underway in India to Rescue Survivors of Deadly Coal-Mine Blast",
+          "link": "https://www.enr.com/articles/64561-last-ditch-effort-underway-in-india-to-rescue-survivors-of-deadly-coal-mine-blast",
+          "date": "2026-12-17T22:47:00+00:00",
+          "image": "https://www.enr.com/ext/resources/2026/12/17/web_credit-indian-air-force.-bringin-in-rescuers-in-C130J-%28002%29.webp?t=1797546290",
+          "summary": "Rescue teams grapple with toxic gases, debris-choked passages and damaged ventilation systems to reach miners trapped nearly 1,115 ft underground after Dec 13 explosion in India's…"
+        },
+        {
           "title": "Panama Canal Moves Forward on Ports, Water Supply Projects as Pipeline Plan Stalls",
           "link": "https://www.enr.com/articles/64559-panama-canal-moves-forward-on-ports-water-supply-projects-as-pipeline-plan-stalls",
           "date": "2026-12-17T18:59:55+00:00",
@@ -2747,13 +2754,6 @@
           "date": "2026-12-16T21:41:43+00:00",
           "image": "https://www.enr.com/ext/resources/2026/12/16/ABC-Economic-Forecast.webp?t=1797516035",
           "summary": "Federal data show industrial building activity contracting sharply, but renewed domestic investment and growing demand for power infrastructure could reshape contractors’…"
-        },
-        {
-          "title": "Skanska to Excavate More Than 5 Miles of Tunnels for Norway Hydropower Plant",
-          "link": "https://www.enr.com/articles/64548-skanska-to-excavate-more-than-5-miles-of-tunnels-for-norway-hydropower-plant",
-          "date": "2026-12-16T15:08:48+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/16/Norway-1.webp?t=1797438631",
-          "summary": "The new 118-MW facility will increase Norway's electricity generation while requiring excavation of 400,000 cubic meters of rock and extensive environmental protections during…"
         }
       ],
       "ok": true,
