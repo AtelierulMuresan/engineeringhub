@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:48:23.559654+00:00",
+  "updated": "2026-12-23T23:59:13.830433+00:00",
   "feeds": [
     {
       "name": "BMW Group PressClub",
@@ -247,6 +247,13 @@
       "cat": "automotive",
       "items": [
         {
+          "title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
+          "link": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/",
+          "date": "2026-12-23T23:04:06+00:00",
+          "image": "https://cdn.motor1.com/images/mgl/y21LrG/s3/tesla-cybercab-first-delivery.jpg",
+          "summary": "The Tesla Cybercab's first buyer said the automaker offered to charge it for him at Superchargers."
+        },
+        {
           "title": "Geely Shipped Its First Batch Of Electric Crossovers To Canada",
           "link": "https://insideevs.com/news/819961/geely-e5-canada-import-boat/",
           "date": "2026-12-23T19:01:24+00:00",
@@ -254,11 +261,11 @@
           "summary": "Geely says it expects to have 1,000 E5 crossovers imported into Canada before the end of this year."
         },
         {
-          "title": "Tesla Just Delivered Its First Self-Driving Cybercab To A Customer",
+          "title": "Tesla Just Sold Someone A Car With No Steering Wheel",
           "link": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
           "date": "2026-12-23T17:21:56+00:00",
-          "image": "https://cdn.motor1.com/images/mgl/NG6bYG/s3/tesla-cybercabs-in-austin.jpg",
-          "summary": "A buyer in Texas took delivery of the steering wheel-free two-seater on Wednesday."
+          "image": "https://cdn.motor1.com/images/mgl/3WBb3A/s3/tesla-customer-takes-delivery-of-cybercab.jpg",
+          "summary": "A buyer in Texas took delivery of the two-seat Cybercab on Wednesday, a first for the company."
         },
         {
           "title": "China’s $32,000 Electric Sports Car Is Far More Expensive In Europe",
@@ -308,13 +315,6 @@
           "date": "2026-12-22T18:42:17+00:00",
           "image": "https://cdn.motor1.com/images/mgl/JO6RRE/s3/gm-onstar-ai-assistant-in-the-2027-cadillac-lyriq.jpg",
           "summary": "The Onstar AI Assistant comes first to the 2027 Cadillac Lyriq, followed by the 2027 Chevrolet Silverado and GMC Sierra trucks."
-        },
-        {
-          "title": "The New BMW i3 Made The i4 Obsolete. Now It's Dead",
-          "link": "https://insideevs.com/news/819719/bmw-i4-dead-i3-replacement/",
-          "date": "2026-12-22T11:55:37+00:00",
-          "image": "https://cdn.motor1.com/images/mgl/NGgBVl/s3/2025-bmw-i4-m50.jpg",
-          "summary": "The i4 was a great EV in its own right but it biggest problem was just how good BMW made the new i3."
         }
       ],
       "ok": true,
@@ -906,18 +906,18 @@
           "summary": "NASA’s X-59 quiet supersonic research aircraft took to the air for the 50th time on Dec. 15, 2026, lifting off from NASA’s Armstrong Flight Research Center in Edwards, California."
         },
         {
-          "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-          "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-          "date": "2026-12-23T16:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
-          "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain."
-        },
-        {
           "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
           "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
           "date": "2026-12-23T16:00:00+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png",
           "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes."
+        },
+        {
+          "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+          "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+          "date": "2026-12-23T16:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
+          "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain."
         },
         {
           "title": "On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini",
@@ -1126,6 +1126,13 @@
       "cat": "space",
       "items": [
         {
+          "title": "S&T's Finland Adventure Had All the Trimmings — Auroras, New Friends . . . even Santa Claus!",
+          "link": "https://skyandtelescope.org/astronomy-news/sts-finland-adventure-had-all-the-trimmings-auroras-new-friends-even-santa-claus/",
+          "date": "2026-12-23T21:01:06+00:00",
+          "image": "http://skyandtelescope.org/wp-content/uploads/powerpress/SkyTourPodcastCover.png",
+          "summary": "We had a wonderful time. I share experiences of our recent Sky &#038; Telescope visit to Finnish Lapland to view the northern lights. The post S&amp;T&#039;s Finland Adventure Had…"
+        },
+        {
           "title": "Have We Found the Earliest Little Red Dot?",
           "link": "https://skyandtelescope.org/astronomy-news/have-we-found-the-earliest-little-red-dot/",
           "date": "2026-12-22T14:00:00+00:00",
@@ -1187,13 +1194,6 @@
           "date": "2026-12-11T18:05:09+00:00",
           "image": "http://skyandtelescope.org/wp-content/uploads/powerpress/SkyTourPodcastCover.png",
           "summary": "After peering deep into the star-forming region of Orion, astronomers have found three potential moons orbiting another world. The post Did Astronomers Just Find Three Exomoons?…"
-        },
-        {
-          "title": "This Week's Sky at a Glance, December 11 – 20",
-          "link": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/",
-          "date": "2026-12-11T09:59:00+00:00",
-          "image": "http://skyandtelescope.org/wp-content/uploads/powerpress/SkyTourPodcastCover.png",
-          "summary": "It's Geminid meteor weekend. The Summer Triangle and wintry Sirius are visible at the same time on opposite sides of the sky. . . if your timing is right. Jupiter and Mars rise in…"
         }
       ],
       "ok": true,
@@ -1203,6 +1203,13 @@
       "name": "Universe Today",
       "cat": "space",
       "items": [
+        {
+          "title": "Could Life Have Ever Existed on Venus?",
+          "link": "https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus",
+          "date": "2026-12-23T22:22:50+00:00",
+          "image": "https://www.universetoday.com/article_images/PIA00271large_20261223_221409.jpg",
+          "summary": "The three most likely places in the inner solar system for life to have formed are Venus, Earth, and Mars. Of the three, only Earth won the life sweepstakes (that we know of).…"
+        },
         {
           "title": "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
           "link": "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry",
@@ -1265,13 +1272,6 @@
           "date": "2026-12-21T22:31:53+00:00",
           "image": "https://www.universetoday.com/article_images/noirlab2322a-scaled_20261221_215211.jpg",
           "summary": "Researchers with the Galileo Project at Harvard University have found unusually large isotopic anomalies in sub-millimeter spherules recovered from the Pacific Ocean near the site…"
-        },
-        {
-          "title": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
-          "link": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
-          "date": "2026-12-21T22:30:00+00:00",
-          "image": "https://www.universetoday.com/article_images/starship3_20261221_214418.jpg",
-          "summary": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage."
         }
       ],
       "ok": true,
@@ -1403,6 +1403,13 @@
       "cat": "space",
       "items": [
         {
+          "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
+          "link": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
+          "date": "2026-12-23T20:20:08+00:00",
+          "image": null,
+          "summary": "Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole…"
+        },
+        {
           "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
           "link": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
           "date": "2026-12-23T18:30:01+00:00",
@@ -1464,13 +1471,6 @@
           "date": "2026-12-22T21:50:03+00:00",
           "image": null,
           "summary": "A radio astronomy instrument originally developed for the Arecibo Observatory in Puerto Rico has found a new home at the SETI Institute's Hat Creek Radio Observatory (HCRO) in…"
-        },
-        {
-          "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
-          "link": "https://phys.org/news/2026-12-samples-meteorite-im1-interstellar.html",
-          "date": "2026-12-22T21:40:06+00:00",
-          "image": null,
-          "summary": "The Galileo Project, an international scientific initiative co-founded by Professor Avi Loeb and Frank H. Laukien in 2021, has announced new results from the study of meteorite…"
         }
       ],
       "ok": true,
@@ -1566,6 +1566,41 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "5 Beloved Pop Culture Characters Who Wouldn’t Exist Without Clint Eastwood",
+          "link": "https://www.polygon.com/clint-eastwood-inspired-pop-culture-characters/",
+          "date": "2026-12-23T21:30:29+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/screen-shot-2026-09-11-at-10-20-44-am.jpg",
+          "summary": "From Boba Fett to Judge Dredd, these five iconic pop culture characters drew inspiration from Clint Eastwood."
+        },
+        {
+          "title": "5 Huge Marvel Moments ‘Avengers: Doomsday’ Never Bothered to Show Us",
+          "link": "https://www.polygon.com/avengers-doomsday-offscreen-moments/",
+          "date": "2026-12-23T21:01:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-8-54-54-am.jpg",
+          "summary": "Avengers: Doomsday featured many offscreen developments that we should have seen in the movie. These are the top five"
+        },
+        {
+          "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
+          "link": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
+          "date": "2026-12-23T20:47:27+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/manni.JPG",
+          "summary": "Manni Perez assumes the role of GTA 6's Lucia for the ‘Burn This Shit Down’ MV"
+        },
+        {
+          "title": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
+          "link": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+          "date": "2026-12-23T20:39:12+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22149022/two_towers_4k_eye_of_sauron.jpg",
+          "summary": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown."
+        },
+        {
+          "title": "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
+          "link": "https://www.polygon.com/cairn-original-prototype/",
+          "date": "2026-12-23T20:30:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5_rucksack_blogpost_rappel-1-1024x576.png",
+          "summary": "The Game Bakers know how lucky they are to have made Cairn on their own terms."
+        },
+        {
           "title": "Four horses mystery walkthrough in GTA 6",
           "link": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/",
           "date": "2026-12-23T19:23:08+00:00",
@@ -1599,41 +1634,6 @@
           "date": "2026-12-23T17:41:03+00:00",
           "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/three-body-problem-s2-official-screenshot-1.jpg",
           "summary": "3 Body Problem got its first full trailer for season 2, teasing the scope of the Netflix series."
-        },
-        {
-          "title": "Which VIP guests should you pick during 'Headliners' in GTA 6?",
-          "link": "https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick/",
-          "date": "2026-12-23T17:05:16+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-headliners-1.jpg",
-          "summary": "Here's a breakdown on which VIPs are the best choices in the GTA 6 \"Headliners\" mission."
-        },
-        {
-          "title": "13 Biggest Canceled Live-Service Games in 2026",
-          "link": "https://www.polygon.com/live-service-games-canceled-in-2026/",
-          "date": "2026-12-23T17:00:19+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/highguard-atticus.png",
-          "summary": "Publishers pulled the plug on dozens of live-service games in 2026, like Highguard and Anthem."
-        },
-        {
-          "title": "Avengers: Doomsday Directors Officially Address Rumors of Director’s Cut",
-          "link": "https://www.polygon.com/avengers-doomdsay-directors-cut-russo-brothers-marvel/",
-          "date": "2026-12-23T16:52:39+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-gambit.jpg",
-          "summary": "Avengers: Doomsday directors reveal there won’t be a director’s cut ahead of Secret Wars"
-        },
-        {
-          "title": "How to breed flowers in Petit Planet",
-          "link": "https://www.polygon.com/petit-planet-flower-layout-crossbreeding-combinations/",
-          "date": "2026-12-23T16:29:32+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petitplanet_2026-12-21_16-47-44.jpg",
-          "summary": "Here's everything you need to know about crossbreeding flowers in Petit Planet, including the breeding combinations and ideal layout."
-        },
-        {
-          "title": "What free games are on Epic Games Store today (Dec. 23)?",
-          "link": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
-          "date": "2026-12-23T16:15:38+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/polygon-graphic-free-game-sale-banner-epic-games.jpg",
-          "summary": "The Epic Games Store is giving away a new free PC game each day until the end of the year."
         }
       ],
       "ok": true,
@@ -1643,6 +1643,13 @@
       "name": "Eurogamer",
       "cat": "gaming",
       "items": [
+        {
+          "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+          "link": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+          "date": "2026-12-23T20:58:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/chadley-ff7.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7…"
+        },
         {
           "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
           "link": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
@@ -1705,13 +1712,6 @@
           "date": "2026-12-22T14:37:40+00:00",
           "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-22-143452.png?width=690&quality=85&format=jpg&auto=webp",
           "summary": "Good news Zelda fans! A proper trailer for The Legend of Zelda film has been shown during today's Nintendo Direct, alongside more cast reveals and a touching tribute for late…"
-        },
-        {
-          "title": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
-          "link": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
-          "date": "2026-12-22T14:26:50+00:00",
-          "image": "https://assetsio.gnwcdn.com/marathon-shells-header.png?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Marathon recently entered into a new era, and Bungie appears to have made the right call. The release of the game's massive Symbiosis update marked a new beginning for the…"
         }
       ],
       "ok": true,
@@ -1721,6 +1721,48 @@
       "name": "Kotaku",
       "cat": "gaming",
       "items": [
+        {
+          "title": "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode",
+          "link": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
+          "date": "2026-12-23T23:30:52+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/the-broker-1280x720.jpg",
+          "summary": "Merry asbestos-induced Christmas to everybody (except ranked players)"
+        },
+        {
+          "title": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
+          "link": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+          "date": "2026-12-23T22:30:16+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/terminator-a.jpg",
+          "summary": "A new OpenAI tool is testing the limits of what AI game companies will tolerate"
+        },
+        {
+          "title": "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
+          "link": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+          "date": "2026-12-23T21:50:23+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/gta-6-lucia-1280x720.jpg",
+          "summary": "Turns out the real Lucia is just as cool and awesome as the one you hung out with in Vice City"
+        },
+        {
+          "title": "Love And Deepspace Studio Bans The Word ‘Valko,’ Fuels Dumpster Fire",
+          "link": "https://kotaku.com/love-and-deepspace-studio-bans-the-word-valko-fuels-dumpster-fire-2001013020",
+          "date": "2026-12-23T21:45:54+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/lads-chibis-1280x720.jpg",
+          "summary": "Ahead of the game's third anniversary, Infold Games shared new announcements before tossing a grenade at the fan communities"
+        },
+        {
+          "title": "Valve Forced To Take Beloved Indie Roguelike’s Steam Workshop Offline After It’s Flooded With AI-Generated Malware Mods",
+          "link": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
+          "date": "2026-12-23T20:52:07+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/rbotato.jpg",
+          "summary": "Steam's slop problem, which now apparently includes malware, is only getting worse"
+        },
+        {
+          "title": "World Of Warcraft Just Had An Amazing Year And A Terrible One",
+          "link": "https://kotaku.com/the-state-of-world-of-warcraft-in-2026-2001012353",
+          "date": "2026-12-23T20:00:09+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/WOW-year-in-review-1280x720.jpg",
+          "summary": ""
+        },
         {
           "title": "Avengers: Doomsday Director Says Relax, The Movie Is Meant For 10-Year-Olds, Pisses Everyone Off Even More",
           "link": "https://kotaku.com/avengers-doomsday-director-says-relax-the-movie-is-meant-for-10-year-olds-pisses-everyone-off-even-more-2001012991",
@@ -1748,48 +1790,6 @@
           "date": "2026-12-23T16:00:51+00:00",
           "image": "https://kotaku.com/app/uploads/2026/12/doomsday-poseter-1280x720.jpg",
           "summary": "Here's a list of who's alive, dead, missing, and just forgotten as of the events of Doomsday"
-        },
-        {
-          "title": "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack",
-          "link": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
-          "date": "2026-12-23T15:30:08+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/Vimms-lair.jpg",
-          "summary": "Vimm's Lair is telling users to reinstall Windows and change their passwords"
-        },
-        {
-          "title": "AI Is Ruining Fanfiction And Pangram Is Ruining It Right Back",
-          "link": "https://kotaku.com/ai-is-ruining-fanfiction-and-pangram-is-ruining-it-right-back-2001012311",
-          "date": "2026-12-23T15:09:27+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/10/ao3broken-1280x720.jpg",
-          "summary": "The AI detection software has opened up a new vector for harassment while there are doubts that it's as accurate as its creators claim"
-        },
-        {
-          "title": "2026 Was An Abysmal Year For Cozy Gaming",
-          "link": "https://kotaku.com/2026-was-an-abysmal-year-for-cozy-gaming-2001012324",
-          "date": "2026-12-23T14:37:56+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/year-in-review-1280x719.jpg",
-          "summary": ""
-        },
-        {
-          "title": "Hey Kotaku Readers, Tell Us Your Game Of The Year!",
-          "link": "https://kotaku.com/hey-kotaku-readers-tell-us-your-game-of-the-year-2001012359",
-          "date": "2026-12-23T13:30:51+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/readers-choice-1280x720.jpg",
-          "summary": "What games did Kotaku readers love in 2026? We want to know!"
-        },
-        {
-          "title": "One Piece And Jujutsu Kaisen Director Politely Asks People Stop Using AI To Animate Anime, Or He’ll Quit",
-          "link": "https://kotaku.com/one-piece-man-jujutsu-kaisen-director-stop-using-ai-animate-anime-quit-2001012910",
-          "date": "2026-12-23T13:00:03+00:00",
-          "image": "https://kotaku.com/app/uploads/2022/11/84f43ae9e2137c26b8e73f83221da4ae-1280x720.jpg",
-          "summary": "Director and artist Yûji Tokuno has also helped bring the likes of Fire Force and Black Clover to our screens"
-        },
-        {
-          "title": "Steel Yourself: Hollow Knight: Silksong’s Next Free DLC Announced For 2027",
-          "link": "https://kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911",
-          "date": "2026-12-23T12:15:13+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/steelslayer-1280x720.jpg",
-          "summary": "Steelslayer features the long-awaited Steel Assassin, teased since 2017"
         }
       ],
       "ok": true,
@@ -1878,6 +1878,13 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+          "link": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+          "date": "2026-12-23T19:48:39+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg",
+          "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public."
+        },
+        {
           "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
           "link": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
           "date": "2026-12-23T18:29:09+00:00",
@@ -1939,13 +1946,6 @@
           "date": "2026-12-23T11:00:59+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/kGjecZB4uMvRo35vYdUDRa-1920-80.jpg",
           "summary": "Don't underestimate how much more immersive a good headset can make your games."
-        },
-        {
-          "title": "After Ace Combat 8, all I want is more time in the cockpit",
-          "link": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
-          "date": "2026-12-23T11:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/UhELVxjR8vBTzz2CKL6zzm-1920-80.jpg",
-          "summary": "It's better up there."
         }
       ],
       "ok": true,
@@ -2346,9 +2346,23 @@
       "cat": "engineering",
       "items": [
         {
-          "title": "US researchers could boost green hydrogen production, slash material loss by 60%",
+          "title": "Germany opens roads to Tesla’s Assisted Driving after months of regulatory hurdles",
+          "link": "https://interestingengineering.com/transportation/germany-opens-roads-to-teslas-assisted-driving-after-months-of-regulatory-hurdles",
+          "date": "2026-12-23T22:45:01+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Tesla-Model-3.jpg",
+          "summary": "After months of European Union scrutiny, the streets of Berlin are finally open to Tesla..."
+        },
+        {
+          "title": "94 billion DNA letters: Mistletoe wins Guinness World Record for largest sequenced genome",
+          "link": "https://interestingengineering.com/culture/mistletoe-guinness-world-records",
+          "date": "2026-12-23T20:30:34+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/european-mistletoe.jpg",
+          "summary": "Mistletoe is probably best known because of its connection to Christmas. And now, just before..."
+        },
+        {
+          "title": "MIT engineers tackle green hydrogen equipment wear with 60% less degradation",
           "link": "https://interestingengineering.com/energy/us-researchers-boost-green-hydrogen",
-          "date": "2026-12-23T19:18:13+00:00",
+          "date": "2026-12-23T19:18:17+00:00",
           "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Green-hydrogen-plant-China.jpg",
           "summary": "Engineers at the Massachusetts Institute of Technology (MIT) have tackled a longstanding challenge faced in..."
         },
@@ -2400,20 +2414,6 @@
           "date": "2026-12-23T15:52:25+00:00",
           "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-6-2.jpg",
           "summary": "Australia is also expanding the range of maintenance and modification support it provides for its..."
-        },
-        {
-          "title": "UK completes world-first dismantling of nuclear submarine reactor compartment for recycling",
-          "link": "https://interestingengineering.com/military/uk-completes-dismantling-of-nuclear-submarine",
-          "date": "2026-12-23T15:35:35+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Swiftsure.jpg",
-          "summary": "The Royal Navy has completed the structural dismantling of its first nuclear-powered submarine for recycling,..."
-        },
-        {
-          "title": "At 1292°F, waste tires could be turned into raw material for cleaner steelmaking",
-          "link": "https://interestingengineering.com/energy/waste-tires-turned-carbon-cleaner-steelmaking",
-          "date": "2026-12-23T15:04:21+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Stock-photo-of-an-electric-arc-furnace-are-at-iron-foundry-in-a-steel-mill-workshop.jpg",
-          "summary": "Researchers from Sweden have devised a novel approach to turn waste tires into a carbon-rich..."
         }
       ],
       "ok": true,
@@ -2594,6 +2594,20 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "In Memoriam: Clint Eastwood",
+          "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "date": "2026-12-23T23:10:59+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-500x500-1798053299.jpg",
+          "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies."
+        },
+        {
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+          "date": "2026-12-23T21:00:50+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-500x500-1763068267.jpg",
+          "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications."
+        },
+        {
           "title": "One of the most intricate planetary missions ever stung by its own complexity",
           "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
           "date": "2026-12-23T19:00:10+00:00",
@@ -2648,20 +2662,6 @@
           "date": "2026-12-23T15:30:14+00:00",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-500x500.jpg",
           "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts."
-        },
-        {
-          "title": "Slate starts truck production, says deliveries will start in 2026",
-          "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-          "date": "2026-12-23T14:41:35+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-500x500-1798035747.jpg",
-          "summary": "Now it’s time to see how many of those preorders turn into real orders."
-        },
-        {
-          "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-          "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-          "date": "2026-12-23T12:00:55+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-500x500.jpg",
-          "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands."
         }
       ],
       "ok": true,
@@ -2686,74 +2686,74 @@
       "cat": "engineering",
       "items": [
         {
-          "title": "Judges Laud Safety, Innovation Among 20 Best of the Best Projects Winners",
-          "link": "https://www.enr.com/blogs/13-critical-path/post/64600-judges-laude-safety-innovation-among-20-best-of-the-best-projects-winners",
-          "date": "2026-12-23T18:38:06+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/22/PIT_Terminal_3.webp?t=1798048037",
-          "summary": "Industry judges have arrived at the 20 winners of ENR’s Best of the Best Projects competition."
+          "title": "Three Dead, Two Hospitalized in Warehouse Collapse Near Texas Border",
+          "link": "https://www.enr.com/articles/64622-three-dead-two-injured-in-warehouse-collapse-near-texas-border",
+          "date": "2026-12-23T22:54:35+00:00",
+          "image": "https://www.enr.com/ext/resources/2026/12/23/Texas-Relief-Map-with-Laredo-Marker.webp?t=1798065018",
+          "summary": "Authorities are investigating the fatal collapse of a 40,000-sq-ft warehouse under construction north of Laredo, Texas, that left three workers dead and two hospitalized."
         },
         {
-          "title": "North Carolina Coastal Restoration Projects Deploy AI Assistance to Track Erosion",
-          "link": "https://www.enr.com/articles/64607-north-carolina-coastal-restoration-projects-deploy-ai-assistance-to-track-erosion",
-          "date": "2026-12-23T17:34:04+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/23/WEB_Natrx_CarrotIsland.webp?t=1798046498",
-          "summary": "New analysis of aerial imagery data of 2,500 miles of North Carolina’s coastline identified erosion “hot spots” that are eroding faster than other areas."
+          "title": "AI Construction Payment Startup Miter Raises $40M",
+          "link": "https://www.enr.com/articles/64620-ai-construction-payment-startup-miter-raises-40m",
+          "date": "2026-12-23T21:15:00+00:00",
+          "image": "https://www.enr.com/ext/resources/2026/12/23/03-Miter-AI---rate-sheet-to-pay-rate-group_ENRready.webp?t=1798060661",
+          "summary": "As contractors continue to test out how artificial intelligence can help their businesses, back-end systems for accounting and payments are emerging as a promising use case."
         },
         {
-          "title": "2026 Global Review +: AI Boom Drives Global Market",
-          "link": "https://www.enr.com/articles/64598-2026-global-review-ai-boom-drives-global-market",
-          "date": "2026-12-23T17:01:00+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/22/BESIX_Antwerp-Oosterweel-Link-COTU-immersion-TE4_ENRready.webp?t=1797975490",
-          "summary": "Internal tech investments underpin intensifying market demands."
+          "title": "Congress Approves Legislation Allowing Colorado’s Long-delayed Arkansas Valley Conduit to Move Forward",
+          "link": "https://www.enr.com/articles/64615-congress-approves-repayment-terms-allowing-colorados-long-delayed-arkansas-valley-conduit-to-move-forward",
+          "date": "2026-12-23T21:07:37+00:00",
+          "image": "https://www.enr.com/ext/resources/2026/avc_map%5B15%5D.webp?t=1798058403",
+          "summary": ""
         },
         {
-          "title": "2026 Global Review +: Semiconductor Plant Design Begins in Italy",
-          "link": "https://www.enr.com/articles/64608-2026-global-review-semiconductor-plant-design-begins-in-italy",
-          "date": "2026-12-23T17:00:00+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/23/silicon_box1_ENRready.webp?t=1798042380",
-          "summary": "Silicon Box plans to build a $3.6-billion semiconductor assembly and test facility in Italy—its first manufacturing site outside Singapore and the first of its kind in Europe."
+          "title": "From the Archives: August 17, 1972",
+          "link": "https://www.enr.com/articles/64619-from-the-archives-august-17-1972",
+          "date": "2026-12-23T20:50:00+00:00",
+          "image": "https://www.enr.com/ext/resources/2026/12/23/ENRAugust171972Cover.webp?t=1798059296",
+          "summary": "This 1972 cover image depicts the Sho Hondo Buddhist temple at the foot of Mount Fujiyama in Japan, built by the Soka Gakkai sect."
         },
         {
-          "title": "2026 Global Review +: Saudi, Iraq Gas Projects Get New Boosts",
-          "link": "https://www.enr.com/articles/64606-2026-global-review-saudi-iraq-gas-projects-get-new-boosts",
-          "date": "2026-12-23T17:00:00+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/23/OILGASShedgumplantSaudiCHEKIFAramco_ENRready.webp?t=1798041295",
-          "summary": "Saudi Aramco said it expects to have bids submitted in January for an engineering, procurement and construction services contract related to expansion of its Shedgum gas…"
+          "title": "Industrial Leads for the Week of December 28, 2026",
+          "link": "https://www.enr.com/articles/64618-industrial-leads-for-the-week-of-december-28-2026",
+          "date": "2026-12-23T20:30:00+00:00",
+          "image": "https://www.enr.com/ext/resources/custom-content/Default-Images/National/ENR-900x550-IndustryLeads.webp?t=1750344057",
+          "summary": "Information derived from Industrial Reports, a market intelligence firm specializing in industrial construction and equipment leads."
         },
         {
-          "title": "2026 Global Review +: France Advances Build of 14 Nuclear Reactors",
-          "link": "https://www.enr.com/articles/64605-2026-global-review-france-advances-build-of-14-nuclear-reactors",
-          "date": "2026-12-23T17:00:00+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/23/_REVISEPOWEREPR2_EiffagePenlyNUKEFrance-copy_ENRready.webp?t=1798040559",
-          "summary": "A major expansion of nuclear energy in France is moving forward as directors of government-owned utility EDF approved on Dec. 10 an estimated $100 billion for the first six EPR2…"
+          "title": "Records Must Be Truthful: The Role of Quality Data in the Use of AI",
+          "link": "https://www.enr.com/articles/64617-records-must-be-truthful-the-role-of-quality-data-in-the-use-of-ai",
+          "date": "2026-12-23T20:30:00+00:00",
+          "image": "https://www.enr.com/ext/resources/custom-content/Default-Images/National/ENR-900x550-Viewpoint.webp?t=1758826048",
+          "summary": "What varies is what gets written down: whether the inspector logs it as a non-conformance against the spec, or just calls it a verbal field correction that never makes it into the…"
         },
         {
-          "title": "2026 Global Review +: Mexico Ramps Up High-speed Rail Work",
-          "link": "https://www.enr.com/articles/64604-2026-global-review-mexico-ramps-up-high-speed-rail-work",
-          "date": "2026-12-23T17:00:00+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/23/QI4_ENRready.webp?t=1798039334",
-          "summary": "High-speed passenger rail is on the fast track in Mexico, thanks to a nearly $38-billion government investment to build or upgrade roughly 2,400 km over the next four years."
+          "title": "ENR 2026 Fourth Quarterly Cost Report",
+          "link": "https://www.enr.com/articles/64613-enr-2026-fourth-quarterly-cost-report",
+          "date": "2026-12-23T20:01:00+00:00",
+          "image": "https://www.enr.com/ext/resources/2026/12/23/30422941-Q22-Confidential_Water_Project_Engineered_Structures_Inc_ENRready.webp?t=1798051755",
+          "summary": "Growth remains irregular across sectors as the market for data center and power holds strong."
         },
         {
-          "title": "2026 Global Review +: Green Research Facility Will Rise in Zurich",
-          "link": "https://www.enr.com/articles/64603-2026-global-review-green-research-facility-will-rise-in-zurich",
-          "date": "2026-12-23T17:00:00+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/23/ETH-ZurichLosinger-Marazzi-AG.webp?t=1798037464",
-          "summary": "Losinger Marazzi, a Swiss subsidiary of Bouygues Construction, will design and construct a $360-million teaching and research building at ETH Zurich’s Hönggerberg campus in…"
+          "title": "Uneven Demand Shapes Global Construction Costs in 2027",
+          "link": "https://www.enr.com/articles/64612-uneven-demand-shapes-global-construction-costs-in-2027",
+          "date": "2026-12-23T20:00:00+00:00",
+          "image": "https://www.enr.com/ext/resources/custom-content/Default-Images/CostReport/4QCR_International_780x439-%282%29.webp?t=1767370174",
+          "summary": "Construction enters 2027 with continued momentum, despite a year of geopolitical disruption and economic uncertainty."
         },
         {
-          "title": "2026 Global Review +: Construction Begins on Lock in Germany",
-          "link": "https://www.enr.com/articles/64599-2026-global-review-construction-begins-on-lock-in-germany",
-          "date": "2026-12-23T17:00:00+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/22/Schleuse_Erlangen_Luftaufnahme_%282019%29.webp?t=1797976377",
-          "summary": "An Oct. 26 groundbreaking ceremony heralded the start of construction on the Erlangen lock on the Main-Danube Canal in Germany."
+          "title": "Steady Pricing for Used Equipment Signals No Major Fleet Refreshes Due in 2027",
+          "link": "https://www.enr.com/articles/64611-steady-pricing-for-used-equipment-signals-no-major-fleet-refreshes-due-in-2027",
+          "date": "2026-12-23T20:00:00+00:00",
+          "image": "https://www.enr.com/ext/resources/2026/12/23/EquipmentWatch.webp?t=1798050581",
+          "summary": "With the data center buildout in full swing and signals it will continue into 2027, construction equipment channels have been absorbing the demand without much complaint."
         },
         {
-          "title": "The Cost of Federal Infrastructure Funding Reversals in 2026",
-          "link": "https://www.enr.com/articles/64590-the-cost-of-federal-infrastructure-funding-reversals-in-2026",
-          "date": "2026-12-23T15:16:42+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/22/Cost-of-Meddling.webp?t=1798029080",
-          "summary": "Court records, federal audits and ENR reporting reveal how funding freezes, grant cancellations and subsequent reversals disrupted construction, increased costs and complicated…"
+          "title": "Confidence Index: Construction Execs Wait for Project Dam to Break in Assessing 2027 Markets",
+          "link": "https://www.enr.com/articles/64610-confidence-index-construction-execs-wait-for-project-dam-to-break-in-assessing-2027-markets",
+          "date": "2026-12-23T20:00:00+00:00",
+          "image": "https://www.enr.com/ext/resources/Issues/National_Issues/2026/28-Dec/1228_QCR_Conf_A.webp?t=1798049587",
+          "summary": "For the seventh consecutive quarter, the word that best describes ENR’s Construction Industry Confidence Index is “stable.”"
         }
       ],
       "ok": true,
