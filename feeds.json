@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:49:34.820531+00:00",
+  "updated": "2026-12-24T23:57:16.986485+00:00",
   "feeds": [
     {
       "name": "BMW Group PressClub",
@@ -169,6 +169,13 @@
       "cat": "automotive",
       "items": [
         {
+          "title": "Ford expands warning over exhaust fume leaks tied to Bronco Sport, Escape recall",
+          "link": "https://www.autonews.com/ford/an-ford-expands-exhaust-leak-warnings/",
+          "date": "2026-12-24T23:02:42+00:00",
+          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/bK5W9nf-SvMWnm62iDuRBTMh34s=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/2Z3EO6MA2FFG5O4DZPX4HL5HYI.jpg",
+          "summary": "The automaker notified owners of certain Bronco Sport and Escape crossovers that a cracked component may allow carbon monoxide and other gases to enter the cabin “while the…"
+        },
+        {
           "title": "How Europe’s auto industry fuels humanoid robot growth",
           "link": "https://www.autonews.com/technology/ane-european-humanoid-robots-auto-supplier-partnerships-1224/",
           "date": "2026-12-24T10:50:45+00:00",
@@ -230,13 +237,6 @@
           "date": "2026-12-23T13:28:57+00:00",
           "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/GG4WF7wCl0PyLtbYhg9yXFqDt7I=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/EWTCCPWVDJHVRLR3MSTJWMPZWQ.JPG",
           "summary": "The plant, announced in 2022 as one of the first links in Canada’s electric vehicle battery supply chain, was originally slated to begin production in the first half of 2025. That…"
-        },
-        {
-          "title": "The business case for repairing plastic auto parts, rather than replacing them",
-          "link": "https://www.autonews.com/manufacturing/suppliers/pn-automotive-plastics-repair/",
-          "date": "2026-12-23T13:08:23+00:00",
-          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/AZCLB63W9J-hKS7NMg-WBl_wXVQ=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/OMBBJZG3INEULBYJCF3RV6F7NQ.png",
-          "summary": "Automotive plastics repair veteran Mario Dimovski is expanding his business in North America, opening a Texas research and training center and encouraging automakers to design…"
         }
       ],
       "ok": true,
@@ -1154,13 +1154,6 @@
           "summary": "The stark difference between the near and far sides of the Moon could be due to a bad case of Earthburn. The post Earthshine May Have Given the Moon Its Mottled Face appeared…"
         },
         {
-          "title": "This Week's Sky at a Glance, December 18 – 27",
-          "link": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/",
-          "date": "2026-12-18T10:07:00+00:00",
-          "image": "http://skyandtelescope.org/wp-content/uploads/powerpress/SkyTourPodcastCover.png",
-          "summary": "The first-quarter Moon passes Saturn in the evening sky. Orion climbs; Sirius flashes. And in coming days the Moon, Jupiter, Mars, and Regulus will line up late at night. The post…"
-        },
-        {
           "title": "Solar Telescope Reveals Tiny Whirlpools on the Sun",
           "link": "https://skyandtelescope.org/astronomy-news/solar-telescope-reveals-tiny-whirlpools-on-the-sun/",
           "date": "2026-12-16T16:15:46+00:00",
@@ -1194,6 +1187,13 @@
           "date": "2026-12-11T18:05:09+00:00",
           "image": "http://skyandtelescope.org/wp-content/uploads/powerpress/SkyTourPodcastCover.png",
           "summary": "After peering deep into the star-forming region of Orion, astronomers have found three potential moons orbiting another world. The post Did Astronomers Just Find Three Exomoons?…"
+        },
+        {
+          "title": "This Week's Sky at a Glance, December 11 – 20",
+          "link": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/",
+          "date": "2026-12-11T09:59:00+00:00",
+          "image": "http://skyandtelescope.org/wp-content/uploads/powerpress/SkyTourPodcastCover.png",
+          "summary": "It's Geminid meteor weekend. The Summer Triangle and wintry Sirius are visible at the same time on opposite sides of the sky. . . if your timing is right. Jupiter and Mars rise in…"
         }
       ],
       "ok": true,
@@ -1403,6 +1403,13 @@
       "cat": "space",
       "items": [
         {
+          "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+          "link": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+          "date": "2026-12-24T20:20:05+00:00",
+          "image": null,
+          "summary": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling…"
+        },
+        {
           "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
           "link": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
           "date": "2026-12-24T17:12:28+00:00",
@@ -1464,13 +1471,6 @@
           "date": "2026-12-23T13:00:01+00:00",
           "image": null,
           "summary": "The James Webb Space Telescope (JWST) has been discovering many bright galaxies that appear to be forming stars vigorously just a few hundred million years after the Big Bang. On…"
-        },
-        {
-          "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
-          "link": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
-          "date": "2026-12-23T06:07:50+00:00",
-          "image": null,
-          "summary": "SpaceX's Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability."
         }
       ],
       "ok": true,
@@ -1566,6 +1566,34 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "Marvel Showrunner Wants to Give Death Note the Prestige TV Treatment",
+          "link": "https://www.polygon.com/terry-matalas-death-note-prestige-tv-adaptation/",
+          "date": "2026-12-24T23:50:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/6031177/death-note.0.jpg",
+          "summary": "In an interview with Polygon, VisionQuest creator Terry Matalas said that he’d like to make his own Death Note TV series."
+        },
+        {
+          "title": "How to get the cursed knife from the ghost ship Easter egg in GTA 6",
+          "link": "https://www.polygon.com/gta-6-ghost-ship-cursed-knife-location-easter-egg/",
+          "date": "2026-12-24T21:43:46+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-ship-cursed-knife.jpg",
+          "summary": "The ghost ship Easter egg in GTA 6 takes you on a short trip into the sea, and you'll earn the cursed knife as a reward."
+        },
+        {
+          "title": "10 Must-Play Co-Op Games for People With Real-Life Schedules",
+          "link": "https://www.polygon.com/low-commitment-co-op-games/",
+          "date": "2026-12-24T20:45:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22389863/snow__2_.png",
+          "summary": "Short on time but ready to game? These 10 co-op games range from one-level sessions to month-long campaigns, from Overcooked! to Gears of War: E-Day."
+        },
+        {
+          "title": "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development",
+          "link": "https://www.polygon.com/final-fantasy-resonance-recurring-character-gilgamesh/",
+          "date": "2026-12-24T20:00:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/final-fantasy-resonance-future-of-final-fantasy.jpg",
+          "summary": "In retrospect, one character seems like a natural fit for Final Fantasy Resonance, but he only made the cut late in the process."
+        },
+        {
           "title": "What time are the Infinite Hours in Fortnite Infinite Season 1?",
           "link": "https://www.polygon.com/fortnite-infinite-season-1-hours-start-time/",
           "date": "2026-12-24T19:25:13+00:00",
@@ -1606,34 +1634,6 @@
           "date": "2026-12-24T16:28:09+00:00",
           "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_20-1-1.jpg",
           "summary": "What are the best PlayStation 5 games? From GTA 6 to Star Wars: Galactic Racer, here are our favorite games to play on the Sony PS5."
-        },
-        {
-          "title": "26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice",
-          "link": "https://www.polygon.com/avengers-doomsday-james-marsden-cyclops/",
-          "date": "2026-12-24T15:00:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/intro-1580306818.jpg",
-          "summary": "Avengers: Doomsday finally gives James Marsden the Cyclops he was always meant to play — a true leader, decades after the X-Men movies sidelined him"
-        },
-        {
-          "title": "Where to find the Sotoyama Ski Resort in Forza Horizon 6",
-          "link": "https://www.polygon.com/forza-horizon-6-fh6-sotoyama-ski-resort-location-where-to-find/",
-          "date": "2026-12-24T14:48:59+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/sotoyama-ski-resort_fh6.jpg",
-          "summary": "Here's where to find the Sotoyama Ski Resort in Forza Horizon 6 to earn credit in your Discovery journal and complete the #SkiHoliday photo challenge."
-        },
-        {
-          "title": "This is why Saros matters",
-          "link": "https://www.polygon.com/video/this-is-why-saros-matters/",
-          "date": "2026-12-24T14:25:18+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/this-is-why-saros-matters.png",
-          "summary": "Rahul Kohli talks about the complexity of POC antiheroes in games like Saros."
-        },
-        {
-          "title": "Jumanji 3 star Alex Wolff is taking one of the oldest games of all time very seriously",
-          "link": "https://www.polygon.com/i-challenged-jumanjis-alex-wolff-to-chess/",
-          "date": "2026-12-24T14:00:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alex_wolff_chess.jpg",
-          "summary": "Jumanji Open World is all about video games, but the Naked Brothers Band star really wanted to play and talk chess. So we did."
         }
       ],
       "ok": true,
@@ -1878,6 +1878,27 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+          "link": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+          "date": "2026-12-24T22:17:16+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/qprKfUiH7Z4kCRzH9MV8tT-1920-80.jpg",
+          "summary": "What could possibly go wrong?"
+        },
+        {
+          "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+          "link": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+          "date": "2026-12-24T22:02:10+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/YSjyPZL7dv2CCF7otEJNSQ-1920-80.jpg",
+          "summary": "That sounds like a challenge."
+        },
+        {
+          "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+          "link": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+          "date": "2026-12-24T21:55:31+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
+          "summary": "The ambitious remake of the classic RPG might now actually come out within our lifetimes."
+        },
+        {
           "title": "Fortnite players get another $48 million in refunds from the US government",
           "link": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
           "date": "2026-12-24T19:33:04+00:00",
@@ -1925,27 +1946,6 @@
           "date": "2026-12-24T14:00:00+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/zobmKNssCkztUXoX4gbGyC-1920-80.jpg",
           "summary": "With the software and hardware sewn up it looked like a done deal, but the only pieces of Valve tech you can buy today are the ones you really shouldn't."
-        },
-        {
-          "title": "Valve is terrorising its own MOBA with game-breaking items",
-          "link": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
-          "date": "2026-12-24T10:39:11+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/nmAGnfrTRf5HVE3CpfLu6C-1920-80.jpg",
-          "summary": "The naughty elves have run amok in Deadlock."
-        },
-        {
-          "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
-          "link": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
-          "date": "2026-12-24T01:58:48+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/e3yvzTeUPzKt7mLYa2G5DE-1920-80.jpg",
-          "summary": "This is my boomstick. No, trust me."
-        },
-        {
-          "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-          "link": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-          "date": "2026-12-23T23:59:30+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg",
-          "summary": "It had 87% positive user reviews, so it was probably one of the good ones."
         }
       ],
       "ok": true,
@@ -2034,6 +2034,13 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
+          "link": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/",
+          "date": "2026-12-24T21:00:00+00:00",
+          "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/02-4ffaf222dbaf81a95cdf.jpg",
+          "summary": "What sparks will fly when mages from another world arrive in Starward? Find out when the Starward × Magical Girl Lyrical Nanoha Exceeds collaboration begins now! Four…"
+        },
+        {
           "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
           "link": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
           "date": "2026-12-22T18:30:00+00:00",
@@ -2095,13 +2102,6 @@
           "date": "2026-12-18T20:00:00+00:00",
           "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Street_PC_1_17_0_1920x1080_screen_01-50587a6d1c5cc02206b2-1024x576.jpg",
           "summary": "Today, CarX Street is getting a major update, Beyond the Limits, brings new ways to compete, explore, and customize your cars in Sunset City. Let’s take a closer look at one of…"
-        },
-        {
-          "title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
-          "link": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
-          "date": "2026-12-18T17:00:00+00:00",
-          "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Famly-Render-fcfbc5735e8835fe0bd5-1024x576.png",
-          "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. It&#8217;s not every day that the…"
         }
       ],
       "ok": true,
@@ -2346,6 +2346,34 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "China advances laser weapons built to disrupt and destroy drones in coordinated attacks",
+          "link": "https://interestingengineering.com/military/china-laser-weapons-counter-drone-swarms",
+          "date": "2026-12-24T22:54:54+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/AeroVironment-locust-x3.jpg",
+          "summary": "China is developing a new way to tackle drone attacks using electronic warfare and high-power..."
+        },
+        {
+          "title": "Boeing completes South Korea’s first CH-47F Chinook with 26,000-lb lift capacity",
+          "link": "https://interestingengineering.com/military/south-koreas-first-ch-47f-chinook-ready",
+          "date": "2026-12-24T21:36:22+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Boeing-ch-47c-chinook-helicopter.jpg",
+          "summary": "South Korea inches closer to replacing its aging transport fleet with Boeing&#8217;s latest twin-rotor aircraft,..."
+        },
+        {
+          "title": "China’s BYD unveils 1,000-volt electric truck that reaches 97% charge in 15 minutes",
+          "link": "https://interestingengineering.com/transportation/byd-eight-minute-flash-charging-t5-electric-truck",
+          "date": "2026-12-24T20:31:25+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/t5-truck.jpg",
+          "summary": "The freight operators who spend a large part of the day on delivery routes will..."
+        },
+        {
+          "title": "Pentagon is turning cyber warfare into a frontline tool against military threats",
+          "link": "https://interestingengineering.com/ai-robotics/pentagon-new-offensive-cyber-strategy",
+          "date": "2026-12-24T20:19:46+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/aerial-view-pentagon.jpg",
+          "summary": "High-profile and critical infrastructure cyberattacks increased sharply in 2026. The U.S. Department of War is..."
+        },
+        {
           "title": "Chinese team develops hydrogel that supports 50,000× its weight, mimics human tissues",
           "link": "https://interestingengineering.com/innovation/chinese-team-develops-ultrastrong-hydrogel",
           "date": "2026-12-24T19:27:07+00:00",
@@ -2386,34 +2414,6 @@
           "date": "2026-12-24T16:51:31+00:00",
           "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Entangled-photons.jpg",
           "summary": "Scientists at Griffith University in Australia have found a low-cost yet highly reliable way to..."
-        },
-        {
-          "title": "Wind-driven solar tracker claims 35% more electricity, up to 50% higher farm revenue",
-          "link": "https://interestingengineering.com/energy/sweden-vajatrack-solar-technology-sun-wind",
-          "date": "2026-12-24T16:16:18+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-10-2.jpg",
-          "summary": "A Swedish firm has developed a new type of solar system which it claims boosts..."
-        },
-        {
-          "title": "F-18 scores Finland’s first air-to-air kill in 82 years, mystery target hits estimated 391 mph",
-          "link": "https://interestingengineering.com/military/finland-f18-first-air-to-air-kill-wwii",
-          "date": "2026-12-24T16:14:23+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/45irfszk-9k.jpg",
-          "summary": "Finland has reportedly shot down a Russian drone, representing the first air-to-air kill for them..."
-        },
-        {
-          "title": "400 MWh battery storage plant to deliver 100 MW of continuous power for four hours",
-          "link": "https://interestingengineering.com/energy/400-mwh-battery-storage-plant",
-          "date": "2026-12-24T15:28:46+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Battery-2.jpg",
-          "summary": "Wind and solar farms in southern Italy often produce more electricity than the local grid..."
-        },
-        {
-          "title": "New 42-passenger electric hydrofoil ferry is designed to cruise at 29 mph over 46 miles",
-          "link": "https://interestingengineering.com/transportation/electric-hydrofoil-ferry-vessev-vs-12",
-          "date": "2026-12-24T14:21:56+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/vessev-v12.jpg",
-          "summary": "Marine technology company Vessev has unveiled the VS-12, a 42-passenger electric hydrofoil ferry designed to..."
         }
       ],
       "ok": true,
@@ -2686,6 +2686,13 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "OSHA Visits Site of Fatal Texas Warehouse Collapse",
+          "link": "https://www.enr.com/articles/64623-osha-visits-site-of-fatal-texas-warehouse-collapse",
+          "date": "2026-12-24T19:00:00+00:00",
+          "image": "https://www.enr.com/ext/resources/2026/12/24/1280px-Department_of_Labor_sign_Washington_DC_2025-02-04_12-38-46.webp?t=1798142016",
+          "summary": "OSHA personnel visited the site of a fatal South Texas warehouse collapse as local authorities investigate possible criminal activity and work to determine the cause."
+        },
+        {
           "title": "Three Dead, Two Hospitalized in Warehouse Collapse Near Texas Border",
           "link": "https://www.enr.com/articles/64622-three-dead-two-injured-in-warehouse-collapse-near-texas-border",
           "date": "2026-12-23T22:54:35+00:00",
@@ -2747,13 +2754,6 @@
           "date": "2026-12-23T20:00:00+00:00",
           "image": "https://www.enr.com/ext/resources/2026/12/23/EquipmentWatch.webp?t=1798050581",
           "summary": "With the data center buildout in full swing and signals it will continue into 2027, construction equipment channels have been absorbing the demand without much complaint."
-        },
-        {
-          "title": "Confidence Index: Construction Execs Wait for Project Dam to Break in Assessing 2027 Markets",
-          "link": "https://www.enr.com/articles/64610-confidence-index-construction-execs-wait-for-project-dam-to-break-in-assessing-2027-markets",
-          "date": "2026-12-23T20:00:00+00:00",
-          "image": "https://www.enr.com/ext/resources/Issues/National_Issues/2026/28-Dec/1228_QCR_Conf_A.webp?t=1798049587",
-          "summary": "For the seventh consecutive quarter, the word that best describes ENR’s Construction Industry Confidence Index is “stable.”"
         }
       ],
       "ok": true,
