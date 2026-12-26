@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T04:57:36.236008+00:00",
+  "updated": "2026-12-26T11:32:05.022826+00:00",
   "feeds": [
     {
       "name": "BMW Group PressClub",
@@ -578,23 +578,236 @@
     {
       "name": "NASA News",
       "cat": "space",
-      "items": [],
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.nasa.gov/news-release/feed/"
+      "items": [
+        {
+          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "date": "2026-12-26T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&#038;h=1542&#038;fit=clip",
+          "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
+        },
+        {
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "date": "2026-12-25T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&#038;h=627&#038;fit=clip",
+          "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
+        },
+        {
+          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "date": "2026-12-24T10:00:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&#038;h=2048&#038;fit=clip",
+          "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field."
+        },
+        {
+          "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+          "date": "2026-12-24T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&#038;h=1282&#038;fit=clip",
+          "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
+        },
+        {
+          "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+          "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+          "date": "2026-12-23T22:42:08+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&#038;h=1024&#038;fit=clip",
+          "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog…"
+        },
+        {
+          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+          "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+          "date": "2026-12-23T17:00:09+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+          "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole…"
+        },
+        {
+          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "date": "2026-12-23T16:02:41+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+          "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since…"
+        },
+        {
+          "title": "Christmas in Low Earth Orbit",
+          "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+          "date": "2026-12-23T15:53:02+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
+          "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption &#8221; It&#8217;s beginning to look a lot like Christmas in low Earth orbit&#8230;.&#8221;…"
+        },
+        {
+          "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+          "date": "2026-12-23T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&#038;h=1737&#038;fit=clip",
+          "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each…"
+        },
+        {
+          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+          "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+          "date": "2026-12-22T22:28:49+00:00",
+          "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+          "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy…"
+        }
+      ],
+      "ok": true,
+      "from_cache": false
     },
     {
       "name": "NASA JPL",
       "cat": "space",
-      "items": [],
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.nasa.gov/centers-and-facilities/jpl/feed/"
+      "items": [
+        {
+          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+          "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+          "date": "2026-12-23T17:00:09+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+          "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole…"
+        },
+        {
+          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "date": "2026-12-23T16:02:41+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+          "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since…"
+        },
+        {
+          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+          "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+          "date": "2026-12-22T20:29:55+00:00",
+          "image": "https://images-assets.nasa.gov/image/NHQ20260401_admin_0013/NHQ20260401_admin_0013~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+          "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just…"
+        },
+        {
+          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+          "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+          "date": "2026-12-21T16:36:57+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
+          "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when…"
+        },
+        {
+          "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+          "link": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+          "date": "2026-12-09T18:14:54+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-fy25-eir-brochure-cb3-cover-12-9-26.jpg?w=2048",
+          "summary": "NASA&#8217;s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25),…"
+        },
+        {
+          "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+          "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+          "date": "2026-12-09T17:33:54+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg?w=1600",
+          "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft…"
+        },
+        {
+          "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+          "link": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+          "date": "2026-12-08T16:58:13+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
+          "summary": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical…"
+        },
+        {
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "date": "2026-12-07T20:37:09+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
+          "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately…"
+        },
+        {
+          "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+          "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+          "date": "2026-12-07T20:31:28+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/beta-carinae/Roman-Coronagraph-YT-Thumb-1080.jpg?w=150&#038;h=150&#038;fit=clip",
+          "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the…"
+        },
+        {
+          "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+          "link": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+          "date": "2026-12-02T17:55:37+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/swot-el-nino-kelvin-wave-animation-thumbnail.jpg",
+          "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12…"
+        }
+      ],
+      "ok": true,
+      "from_cache": false
     },
     {
       "name": "NASA Aeronautics",
       "cat": "space",
-      "items": [],
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.nasa.gov/aeronautics/feed/"
+      "items": [
+        {
+          "title": "NASA Takes Quantum Communications to Skies",
+          "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+          "date": "2026-12-18T19:22:10+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048",
+          "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of…"
+        },
+        {
+          "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+          "link": "https://www.nasa.gov/aeronautics/first-portion-nasa-hybrid-jet-engine-project/",
+          "date": "2026-12-03T18:00:00+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg?w=2048",
+          "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the…"
+        },
+        {
+          "title": "NASA to Conduct Low-Altitude Flights Over Texas Farmland",
+          "link": "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
+          "date": "2026-11-17T17:12:20+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/09/a200-king-air-da.jpg?w=960",
+          "summary": "Editor’s Note: This article was originally published on Oct. 15, 2026, and has been updated to correct the location and update the duration of the flight deployment. A NASA…"
+        },
+        {
+          "title": "Through NASA’s Lens: Capturing Space Shuttle Endeavour’s Move to LA",
+          "link": "https://www.nasa.gov/centers-and-facilities/armstrong/through-nasas-lens-capturing-space-shuttle-endeavours-move-to-la/",
+          "date": "2026-11-12T13:00:00+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2023/03/690852main_ED12-0317-012_full.jpg",
+          "summary": "As a new exhibit opens showcasing NASA’s space shuttle Endeavour, NASA photographers look back at the final mission. These photographers documented the iconic images shared around…"
+        },
+        {
+          "title": "MAX POWER: NASA’s Inaugural Aerospace Expo Ignites America’s Future",
+          "link": "https://www.nasa.gov/general/max-power-nasas-inaugural-aerospace-expo-ignites-americas-future/",
+          "date": "2026-11-09T16:07:10+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261107-ph-jls01-0269.jpg?w=2048",
+          "summary": "Thousands gathered over several days in early November to experience MAX POWER – NASA’s first exhibition of America’s superiority in space, aeronautics, and technology on and…"
+        },
+        {
+          "title": "NASA Announces X-70 Experimental Aircraft to Advance Flight Research",
+          "link": "https://www.nasa.gov/news-release/nasa-announces-x-70-experimental-aircraft-to-advance-flight-research/",
+          "date": "2026-11-05T01:43:21+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/11/nasa-x-70-image.png?w=1672",
+          "summary": "On Wednesday, NASA unveiled its newest experimental aircraft, the X-70 Fractal, during the UP.Summit at the agency’s Kennedy Space Center in Florida. This high-performance, highly…"
+        },
+        {
+          "title": "NASA Navigation Experiment Shows Promise for Planetary Landings",
+          "link": "https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings/",
+          "date": "2026-11-04T16:52:43+00:00",
+          "image": "https://images-assets.nasa.gov/image/AFRC2026-0152-30/AFRC2026-0152-30~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+          "summary": "NASA successfully demonstrated technology designed to help spacecraft autonomously navigate to safe landing sites on the Moon and on other planets. An Alta-X drone equipped with…"
+        },
+        {
+          "title": "NASA Releases MAX POWER Key Events for Media, Participants",
+          "link": "https://www.nasa.gov/news-release/nasa-releases-max-power-key-events-for-media-participants/",
+          "date": "2026-10-30T19:31:02+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/10/grc-2026-c-06389large.jpg?w=1920",
+          "summary": "America’s newest aerospace expo and air show – MAX POWER – is fast approaching, and NASA has announced key events beginning Friday, Nov. 6, and running through Sunday, Nov. 8,…"
+        },
+        {
+          "title": "NASA University Challenge Ignites Trajectory of Drone Entrepreneur",
+          "link": "https://www.nasa.gov/aeronautics/nasa-challenge-drone-entrepreneur/",
+          "date": "2026-10-28T18:00:28+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/10/usrc-gardner-ag3-team.jpg?w=2048",
+          "summary": "Five years ago, Gavin Gardner was a Michigan State University engineering student researching next-generation drone technology as part of a NASA grant. Garder expected the…"
+        },
+        {
+          "title": "NASA’s X-59 Aircraft and Test Pilot",
+          "link": "https://www.nasa.gov/image-article/nasas-x-59-aircraft-and-test-pilot/",
+          "date": "2026-10-26T15:25:47+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/10/afrc2026-0227-51.jpg?w=2048",
+          "summary": "NASA test pilot Mike Lippert poses for a photo ahead of his first time flying the agency&#8217;s X-59 quiet supersonic research aircraft on Oct. 21, 2026. The X-59 has flown…"
+        }
+      ],
+      "ok": true,
+      "from_cache": false
     },
     {
       "name": "ESA Top News",
@@ -679,6 +892,13 @@
       "cat": "space",
       "items": [
         {
+          "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+          "link": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+          "date": "2026-12-26T11:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/NGURWotKCeUsvReVB3mX2N-1920-80.jpg",
+          "summary": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it."
+        },
+        {
           "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
           "link": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
           "date": "2026-12-25T17:00:00+00:00",
@@ -740,13 +960,6 @@
           "date": "2026-12-24T18:00:00+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/Nra4qwp3Z2RAAcAbSpYtd7-1920-80.jpg",
           "summary": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank."
-        },
-        {
-          "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
-          "link": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue",
-          "date": "2026-12-24T16:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/fmoGA6mRZMGa5H4Y4UVL7a-1920-80.jpg",
-          "summary": "Sirius, the brightest star in the night sky, puts on a scintillating show at this time of year. Here's why."
         }
       ],
       "ok": true,
@@ -1353,6 +1566,27 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "10 Classic Books That Are Page-Turners From Start to Finish",
+          "link": "https://www.polygon.com/classic-books-page-turners-start-to-finish/",
+          "date": "2026-12-26T10:57:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pageturner-classic-covers.jpg",
+          "summary": "Classic books like Rebecca by Daphne du Maurier and The Hobbit by J.R.R Tolkien are still page-turners from start to finish."
+        },
+        {
+          "title": "Brandon Sanderson’s 10 Best Books, Ranked",
+          "link": "https://www.polygon.com/brandon-sanderson-best-books-ranked-goodreads/",
+          "date": "2026-12-26T09:05:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/way-of-kings-clean-cover.jpeg",
+          "summary": "From sprawling Cosmere epics to high-flying young adult sci-fi, here are the highest-rated Brandon Sanderson novels according to Goodreads readers."
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
+          "link": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
+          "date": "2026-12-26T09:00:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/thor-odinforce.jpeg",
+          "summary": "Who is Rune King Thor? Marvel Comics’ most powerful version of Thor could offer clues to his future in Avengers: Secret Wars."
+        },
+        {
           "title": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
           "link": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
           "date": "2026-12-26T01:35:17+00:00",
@@ -1400,27 +1634,6 @@
           "date": "2026-12-25T22:00:17+00:00",
           "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/her-private-hell-1.jpg",
           "summary": "In this week's streaming column, we have the new Nicolas Winding Refn, Quentin Tarantino's new story, and more."
-        },
-        {
-          "title": "Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release",
-          "link": "https://www.polygon.com/christopher-nolan-interstellar-lego-set-ideas-build/",
-          "date": "2026-12-25T21:30:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/2433440/interstellar.0.jpg",
-          "summary": "Interstellar, Christopher Nolan's sci-fi space epic, is getting an official Lego set, thanks to the fan-fueled Lego Ideas program."
-        },
-        {
-          "title": "8 New TV Shows to Watch this Weekend on Netflix, HBO and AMC (December 25 – 27)",
-          "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-25-27/",
-          "date": "2026-12-25T21:00:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/dominic-mclaughlin_0.jpg",
-          "summary": "In this week's TV column, there's the release of one of the most discussed TV shows of the year, the ending of a Netflix hit, and more."
-        },
-        {
-          "title": "Disney Plus just gave Marvel fans the best Christmas present: a break",
-          "link": "https://www.polygon.com/disney-plus-marvel-television-break-avengers-secret-wars/",
-          "date": "2026-12-25T20:00:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/avengers-doomsday-final-trailer-screenshot.jpg",
-          "summary": "There's only so many heroes one can handle"
         }
       ],
       "ok": true,
@@ -1430,6 +1643,13 @@
       "name": "Eurogamer",
       "cat": "gaming",
       "items": [
+        {
+          "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+          "link": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
+          "date": "2026-12-26T10:00:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/best-of-2026-header-ocarina.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from across the last 12 months. Today,…"
+        },
         {
           "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
           "link": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
@@ -1492,13 +1712,6 @@
           "date": "2026-12-23T18:09:30+00:00",
           "image": "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-2.webp?width=690&quality=85&format=jpg&auto=webp",
           "summary": "After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking,…"
-        },
-        {
-          "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
-          "link": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-          "date": "2026-12-23T14:10:20+00:00",
-          "image": "https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "F&eacute;lix \"xQc\" Lengyel, the former Overwatch pro turned general streamer, is facing backlash after AI-cloning an indie game live on camera to his large audience. Read more"
         }
       ],
       "ok": true,
@@ -1587,6 +1800,20 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "The second RPS Christmas Cracker 2026",
+          "link": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
+          "date": "2026-12-26T10:00:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up…"
+        },
+        {
+          "title": "What are we all playing this weekend?",
+          "link": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
+          "date": "2026-12-26T08:00:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/weekend-ice-lake.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor…"
+        },
+        {
           "title": "James' most anticipated PC games for 2027",
           "link": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
           "date": "2026-12-25T17:00:00+00:00",
@@ -1641,20 +1868,6 @@
           "date": "2026-12-22T22:51:00+00:00",
           "image": "https://assetsio.gnwcdn.com/ryn-and-the-thread-of-life.jpg?width=690&quality=85&format=jpg&auto=webp",
           "summary": "There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs…"
-        },
-        {
-          "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
-          "link": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
-          "date": "2026-12-22T21:29:00+00:00",
-          "image": "https://assetsio.gnwcdn.com/schnudergoof.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that…"
-        },
-        {
-          "title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
-          "link": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
-          "date": "2026-12-22T18:39:50+00:00",
-          "image": "https://assetsio.gnwcdn.com/star-citizen-alpha-5.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a…"
         }
       ],
       "ok": true,
@@ -1693,18 +1906,18 @@
           "summary": "Big Walk would not have hit the same if it went all-in on replay value."
         },
         {
-          "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-          "link": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-          "date": "2026-12-25T16:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/9dodV2e5ccUenR7vaGRtN5-1920-80.jpg",
-          "summary": "Trying to avoid it has become almost impossible, but I ain't giving up."
-        },
-        {
           "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
           "link": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
           "date": "2026-12-25T16:00:00+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/QA4epyuPktsc6amdAK7uEX-1920-80.png",
           "summary": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro."
+        },
+        {
+          "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+          "link": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+          "date": "2026-12-25T16:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/9dodV2e5ccUenR7vaGRtN5-1920-80.jpg",
+          "summary": "Trying to avoid it has become almost impossible, but I ain't giving up."
         },
         {
           "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
@@ -1741,9 +1954,80 @@
     {
       "name": "PlayStation Blog",
       "cat": "gaming",
-      "items": [],
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='blog.playstation.com', port=443): Read timed out. (read timeout=12)"
+      "items": [
+        {
+          "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
+          "link": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
+          "date": "2026-12-23T00:00:00+00:00",
+          "image": "https://live.staticflickr.com/65535/55722384702_77ea064be7_4k.jpg",
+          "summary": "Hi everyone! I’m Karim Chaoui, Senior Manager, Brand Marketing at Capcom. I recently sat down with Masato Kumazawa, producer of Resident Evil Requiem, to discuss the upcoming…"
+        },
+        {
+          "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
+          "link": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
+          "date": "2026-12-22T16:00:12+00:00",
+          "image": "https://blog.playstation.com/tachyon/2019/03/cropped-pslogo.png?fit=32%2C32",
+          "summary": "The PlayStation Plus Classics Catalog is brimming with big names, hidden gems, and timeless classics – and 2026&#8217;s inclusions have only added to that growing number. As we…"
+        },
+        {
+          "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
+          "link": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+          "date": "2026-12-21T17:00:40+00:00",
+          "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg",
+          "summary": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5! Meet Tagah Tagah makes his fighting game debut after his…"
+        },
+        {
+          "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+          "link": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
+          "date": "2026-12-21T15:00:28+00:00",
+          "image": "https://live.staticflickr.com/65535/55712475526_1704fd79e4_k.jpg",
+          "summary": "Today, we&#8217;re launching official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl on PS5 through the in-game Mod Browser. You can expect: Plus, a first look at…"
+        },
+        {
+          "title": "PlayStation Store’s Holiday Sale promotion starts December 21",
+          "link": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
+          "date": "2026-12-21T13:00:13+00:00",
+          "image": "https://blog.playstation.com/tachyon/2026/11/c7c534e1e9b24ccf7ff11c429948f31494ccce402b452647.jpg?fit=300%2C300",
+          "summary": "Plan out your gaming holiday early with PlayStation Store’s latest promotion. For a limited time*, enjoy a wide range of discounts across multiple games, from blockbuster…"
+        },
+        {
+          "title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
+          "link": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
+          "date": "2026-12-18T19:32:21+00:00",
+          "image": "https://blog.playstation.com/tachyon/2026/09/1c3481bf10fb1f00372ad48b52fcb3e181dfb759.jpg",
+          "summary": "Email us at PSPodcast@sony.com! Subscribe via Apple Podcasts, Spotify, or download here Hey, y’all! Sid, Brett, Tim, and I are back this week for the last show of 2026 to talk…"
+        },
+        {
+          "title": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
+          "link": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/",
+          "date": "2026-12-18T18:00:35+00:00",
+          "image": "https://live.staticflickr.com/65535/55714086446_955b20a980_k.jpg",
+          "summary": "Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:…"
+        },
+        {
+          "title": "Fate/Extra Record demo launches on PS5 today",
+          "link": "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/",
+          "date": "2026-12-18T15:01:06+00:00",
+          "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg",
+          "summary": "Today your quest to emerge victorious in the Moon Holy Grail War begins. Available now at PlayStation Store, the Fate/Extra Record demo is an expansive introduction to the full…"
+        },
+        {
+          "title": "Final Fantasy X: 25th Anniversary Interview",
+          "link": "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview/",
+          "date": "2026-12-18T14:01:40+00:00",
+          "image": "https://blog.playstation.com/tachyon/2086/12/eeb5692eb0e1260fa1f83ba0fb727b6bc14b4678.jpg",
+          "summary": "Twenty-five years after its release on the PlayStation 2, Final Fantasy X remains a standout entry in the storied RPG series. After three titles on the PlayStation that had helped…"
+        },
+        {
+          "title": "PS Blog Game of the Year 2026: The Winners",
+          "link": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
+          "date": "2026-12-18T13:01:49+00:00",
+          "image": "https://blog.playstation.com/tachyon/2026/12/f6ff0d87efac0c1b9fc54b684f0fe915525a00e7.jpg",
+          "summary": "The PlayStation Blog Game of the Year awards celebrate the PlayStation titles and creatives that helped define our collective gaming year. When polls opened December 1 and the…"
+        }
+      ],
+      "ok": true,
+      "from_cache": false
     },
     {
       "name": "Xbox Wire",
@@ -2062,6 +2346,20 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "BYD opens 3,000th highway flash-charging station in one of China’s coldest provinces",
+          "link": "https://interestingengineering.com/transportation/byd-launch-3000th-flash-charging-station",
+          "date": "2026-12-26T10:59:06+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/A-concept-image-of-BYDs-charging-station-in-snowy-mountains-ahead-of-Jilin-station-opening.jpg",
+          "summary": "The world&#8217;s largest electric vehicle (EV) maker, BYD, opened its 3,000th highway flash-charging station in..."
+        },
+        {
+          "title": "Taiwan’s 2,800-ton submarine begins first deep-dive trial to boost naval deterrence",
+          "link": "https://interestingengineering.com/military/taiwans-diesel-electric-submarine",
+          "date": "2026-12-26T10:55:06+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/w-t3ej-wnk8.jpg",
+          "summary": "Taiwan has started deep-water trials of its first domestically built submarine, taking a significant step..."
+        },
+        {
           "title": "SpaceX granted US patent for laser links that transfer phone data between satellites",
           "link": "https://interestingengineering.com/innovation/spacex-us-patent-laser-phone-data-transfer",
           "date": "2026-12-26T04:34:59+00:00",
@@ -2116,20 +2414,6 @@
           "date": "2026-12-25T18:02:28+00:00",
           "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/3lytbjnyss4.jpg",
           "summary": "Brazil has reportedly successfully tested its newest attack submarine, the Almirante Karam, underwater under its..."
-        },
-        {
-          "title": "China’s 1,000-hour pilot uses water to make nylon ingredient while producing pure hydrogen",
-          "link": "https://interestingengineering.com/energy/chinas-pilot-yields-green-adipic-acid",
-          "date": "2026-12-25T17:48:48+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/A-stock-image-of-nylon-fibers-stocked-in-a-factory.jpg",
-          "summary": "Chinese researchers have developed a new manufacturing process for adipic acid that could significantly reduce..."
-        },
-        {
-          "title": "5 lost cities of the world whose engineering was centuries ahead of its time",
-          "link": "https://interestingengineering.com/culture/5-lost-cities-of-the-world",
-          "date": "2026-12-25T16:27:29+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Ancient-lost-cities.jpg",
-          "summary": "Across centuries, thriving metropolises have vanished beneath volcanic ash, dense rainforests, desert sand, and river..."
         }
       ],
       "ok": true,
