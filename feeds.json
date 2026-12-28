@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:27:01.536219+00:00",
+  "updated": "2026-12-28T00:42:05.320662+00:00",
   "feeds": [
     {
       "name": "BMW Group PressClub",
@@ -169,6 +169,20 @@
       "cat": "automotive",
       "items": [
         {
+          "title": "Lexus wants luxury to always smell good, too",
+          "link": "https://www.autonews.com/toyota/lexus/an-lexus-luxury-smell-1227/",
+          "date": "2026-12-27T23:07:57+00:00",
+          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/p7rKVHnL7jpHUm6kfkwa2_B2qOU=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/IJ7DVMPKNBG4TCANOUE7AUUNZI.jpg",
+          "summary": "That new-car smell may fade over time, but luxury brands are offering a range of perfumed scents to give vehicles a fresh whiff long after they’ve left the showroom."
+        },
+        {
+          "title": "2026: A year that tested us, and a team that delivered",
+          "link": "https://www.autonews.com/sponsored/publishing-partners/an-2026-year-that-tested-us-team-that-delivered/",
+          "date": "2026-12-27T23:00:00+00:00",
+          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/MUA4swlyQFlKyKCBXuKlfHvgRaI=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/IVZ2756YGJGBRIY2ZITOLH7RPY.jpg",
+          "summary": "As Hyundai Motor Co. CEO Jose Munoz looks back on 2026, he sees a year of resilience and momentum that can propel the automaker to greater heights in 2027."
+        },
+        {
           "title": "Column: Why expected first U.S. annual sales decline since 2022 isn’t a big deal",
           "link": "https://www.autonews.com/opinion/columns/an-intercolumn-year-end-sales-1227/",
           "date": "2026-12-27T12:00:00+00:00",
@@ -223,20 +237,6 @@
           "date": "2026-12-23T17:31:18+00:00",
           "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/zhciqLkMrQoCj0CbYe-m0O9qt98=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/BLGMODIZEVDSZNRCD4FWJM5RBM.jpg",
           "summary": "The industry can debate tariffs and margins all it wants, but without the right product, nothing else matters."
-        },
-        {
-          "title": "First Shift: NHTSA weighs low-speed pedestrian contact",
-          "link": "https://www.autonews.com/video/first-shift-nhtsa-weighs-low-speed-pedestrian-contact/",
-          "date": "2026-12-23T15:52:34+00:00",
-          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/evHtbr211d5tIlAtFp2H6adS82g=/0x800/d3qtc8km8dvw1x.cloudfront.net/12-23-2026/t_1531f582cfea4a3ebd4647b50cf23e2a_name_file_960x540_1600_v4_.jpg",
-          "summary": "Dealership buyers grow selective | Trump’s 50 percent tariff threat looms over Canada | Scout sues Tennessee over dealer license deal"
-        },
-        {
-          "title": "How dealers borrow from Carvana, EV makers to compete on speed and transparency",
-          "link": "https://www.autonews.com/retail/an-carvana-direct-to-consumer-dealership-competition-1223/",
-          "date": "2026-12-23T15:40:02+00:00",
-          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/0HYbcQKxf_LN-E9qp-O_YMnPWlA=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/PLUVYABUFBGB3NZGSC3CPLPWH4.jpg",
-          "summary": "Local advertising and showroom traffic may no longer be enough to keep up with rivals that have scaled digital sales and nationwide deliveries."
         }
       ],
       "ok": true,
@@ -500,106 +500,255 @@
     {
       "name": "CATI 3DEXPERIENCE",
       "cat": "automotive",
+      "items": [],
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='cati.com', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "name": "NASA News",
+      "cat": "space",
       "items": [
         {
-          "title": "Final Blog Post – Computer Aided Technology",
-          "link": "https://www.cati.com/blog/cati-blog-update/",
-          "date": "2022-12-06T21:29:23+00:00",
-          "image": null,
-          "summary": "As I&#8217;m sure you know, Computer Aided Technology joined the GoEngineer family. This comes with a lot of excitement about our continued goal to be a trusted partner for our…"
+          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "date": "2026-12-27T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&#038;h=3840&#038;fit=clip",
+          "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!…"
         },
         {
-          "title": "Tips for Efficiently Creating and Navigating Drawings in SOLIDWORKS",
-          "link": "https://www.cati.com/blog/creating-and-navigating-drawings-solidworks/",
-          "date": "2022-12-02T20:43:01+00:00",
-          "image": "https://appgoengcab4ab8d0951.blob.core.windows.net/blobappgoengcab4ab8d0951/wp-content/uploads/2022/12/word-image-193585-1.gif",
-          "summary": "Creating and navigating drawings can feel like a daunting task, especially the larger and more detailed they are. In this blog, we are going to look at a few tips to make creating…"
+          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "date": "2026-12-26T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&#038;h=1542&#038;fit=clip",
+          "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
         },
         {
-          "title": "3DEXPERIENCE 2023x – What You Need to Know",
-          "link": "https://www.cati.com/blog/3dexperience-2023x-what-you-need-to-know/",
-          "date": "2022-11-22T19:51:13+00:00",
-          "image": "https://appgoengcab4ab8d0951.blob.core.windows.net/blobappgoengcab4ab8d0951/wp-content/uploads/2022/11/MicrosoftTeams-image-12-1024x435.jpg",
-          "summary": "This past weekend, Dassault Systemes upgraded the 3DEXPERIENCE Platform for all users to the 2023x version. Here, I want to talk about some of the newest features you should be…"
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "date": "2026-12-25T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&#038;h=627&#038;fit=clip",
+          "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
         },
         {
-          "title": "SOLIDWORKS Failed to Obtain a Computer Identifier",
-          "link": "https://www.cati.com/blog/solidworks-failed-to-obtain-a-computer-identifier/",
-          "date": "2022-11-16T22:09:01+00:00",
-          "image": "https://appgoengcab4ab8d0951.blob.core.windows.net/blobappgoengcab4ab8d0951/wp-content/uploads/2022/11/graphical-user-interface-text-application-email-22.png",
-          "summary": "I had a customer receive an error that SOLIDWORKS failed to obtain a computer identifier when launching the tool. This message will appear because SOLIDWORKS License Service…"
+          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "date": "2026-12-24T10:00:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&#038;h=2048&#038;fit=clip",
+          "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field."
         },
         {
-          "title": "How To Install SOLIDWORKS Electrical 2023",
-          "link": "https://www.cati.com/blog/how-to-install-solidworks-electrical-2023/",
-          "date": "2022-11-29T16:35:06+00:00",
-          "image": "https://appgoengcab4ab8d0951.blob.core.windows.net/blobappgoengcab4ab8d0951/wp-content/uploads/2022/11/diagram-description-automatically-generated.png",
-          "summary": "You can install SOLIDWORKS Electrical for individuals or on a network. The setup you choose depends on your needs. Below is a brief description of each setup and how to install…"
+          "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+          "date": "2026-12-24T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&#038;h=1282&#038;fit=clip",
+          "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
         },
         {
-          "title": "How To Install SOLIDWORKS 2023 – Individual Installation",
-          "link": "https://www.cati.com/blog/how-to-install-solidworks-2023/",
-          "date": "2022-11-08T21:24:39+00:00",
-          "image": "https://appgoengcab4ab8d0951.blob.core.windows.net/blobappgoengcab4ab8d0951/wp-content/uploads/2022/11/graphical-user-interface-website-description-aut.png",
-          "summary": "Installing a new product can seem like a daunting task. With each new release of SOLIDWORKS, the process has become faster, simpler, and better. In Technical Support, we still…"
+          "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+          "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+          "date": "2026-12-23T22:42:08+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&#038;h=1024&#038;fit=clip",
+          "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog…"
         },
         {
-          "title": "Installing or Upgrading the SolidNetWork License Manager for SOLIDWORKS 2023",
-          "link": "https://www.cati.com/blog/solidnetwork-license-manager-for-solidworks-2023/",
-          "date": "2022-11-10T17:00:50+00:00",
-          "image": "https://appgoengcab4ab8d0951.blob.core.windows.net/blobappgoengcab4ab8d0951/wp-content/uploads/2022/11/https-www-cati-com-wp-content-uploads-solidworks.png",
-          "summary": "If you are running the network version of SOLIDWORKS, every new version requires you to upgrade the SolidNetWork license manager. In fact, the latest version of SOLIDWORKS your…"
+          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+          "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+          "date": "2026-12-23T17:00:09+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+          "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole…"
         },
         {
-          "title": "How To Install SOLIDWORKS CAM 2023",
-          "link": "https://www.cati.com/blog/how-to-install-solidworks-cam-2023/",
-          "date": "2022-11-14T15:00:01+00:00",
-          "image": "https://appgoengcab4ab8d0951.blob.core.windows.net/blobappgoengcab4ab8d0951/wp-content/uploads/2022/11/graphical-user-interface-text-application-descr.png",
-          "summary": "We talked all about What&#8217;s New in SOLIDWORKS CAM last month. So now that you know what&#8217;s new, let&#8217;s talk about how to install SOLIDWORKS CAM 2023. The SOLIDWORKS…"
+          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "date": "2026-12-23T16:02:41+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+          "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since…"
         },
         {
-          "title": "SOLIDWORKS 2023 Blog Series – What’s New Review",
-          "link": "https://www.cati.com/blog/solidworks-2023-blog-series-whats-new-review/",
-          "date": "2022-11-03T16:10:19+00:00",
-          "image": null,
-          "summary": "The release of SOLIDWORKS 2023 is almost here and we&#8217;re excited about this release and all of its new features. In October, we started a blog series documenting the top…"
+          "title": "Christmas in Low Earth Orbit",
+          "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+          "date": "2026-12-23T15:53:02+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
+          "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption &#8221; It&#8217;s beginning to look a lot like Christmas in low Earth orbit&#8230;.&#8221;…"
         },
         {
-          "title": "HandySCAN 3D Scanner – Intuitive | Powerful | Accessible",
-          "link": "https://www.cati.com/blog/handyscan-3d-scanner-introduction/",
-          "date": "2022-11-09T15:00:00+00:00",
-          "image": "https://appgoengcab4ab8d0951.blob.core.windows.net/blobappgoengcab4ab8d0951/wp-content/uploads/2022/10/creaform-launches-the-handyscan-silver-series-3d-s.png",
-          "summary": "As scanning technology becomes more commonly used in today’s manufacturing industries, I am more than excited to dive into the new 2023 Creaform 3D scanner portfolio. Please take…"
+          "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+          "date": "2026-12-23T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&#038;h=1737&#038;fit=clip",
+          "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each…"
         }
       ],
       "ok": true,
       "from_cache": false
     },
     {
-      "name": "NASA News",
-      "cat": "space",
-      "items": [],
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.nasa.gov/news-release/feed/"
-    },
-    {
       "name": "NASA JPL",
       "cat": "space",
-      "items": [],
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.nasa.gov/centers-and-facilities/jpl/feed/"
+      "items": [
+        {
+          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+          "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+          "date": "2026-12-23T17:00:09+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+          "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole…"
+        },
+        {
+          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "date": "2026-12-23T16:02:41+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+          "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since…"
+        },
+        {
+          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+          "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+          "date": "2026-12-22T20:29:55+00:00",
+          "image": "https://images-assets.nasa.gov/image/NHQ20260401_admin_0013/NHQ20260401_admin_0013~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+          "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just…"
+        },
+        {
+          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+          "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+          "date": "2026-12-21T16:36:57+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
+          "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when…"
+        },
+        {
+          "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+          "link": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+          "date": "2026-12-09T18:14:54+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-fy25-eir-brochure-cb3-cover-12-9-26.jpg?w=2048",
+          "summary": "NASA&#8217;s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25),…"
+        },
+        {
+          "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+          "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+          "date": "2026-12-09T17:33:54+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg?w=1600",
+          "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft…"
+        },
+        {
+          "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+          "link": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+          "date": "2026-12-08T16:58:13+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
+          "summary": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical…"
+        },
+        {
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "date": "2026-12-07T20:37:09+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
+          "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately…"
+        },
+        {
+          "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+          "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+          "date": "2026-12-07T20:31:28+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/beta-carinae/Roman-Coronagraph-YT-Thumb-1080.jpg?w=150&#038;h=150&#038;fit=clip",
+          "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the…"
+        },
+        {
+          "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+          "link": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+          "date": "2026-12-02T17:55:37+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/swot-el-nino-kelvin-wave-animation-thumbnail.jpg",
+          "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12…"
+        }
+      ],
+      "ok": true,
+      "from_cache": false
     },
     {
       "name": "NASA Aeronautics",
       "cat": "space",
-      "items": [],
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.nasa.gov/aeronautics/feed/"
+      "items": [
+        {
+          "title": "NASA Takes Quantum Communications to Skies",
+          "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+          "date": "2026-12-18T19:22:10+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048",
+          "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of…"
+        },
+        {
+          "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+          "link": "https://www.nasa.gov/aeronautics/first-portion-nasa-hybrid-jet-engine-project/",
+          "date": "2026-12-03T18:00:00+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg?w=2048",
+          "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the…"
+        },
+        {
+          "title": "NASA to Conduct Low-Altitude Flights Over Texas Farmland",
+          "link": "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
+          "date": "2026-11-17T17:12:20+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/09/a200-king-air-da.jpg?w=960",
+          "summary": "Editor’s Note: This article was originally published on Oct. 15, 2026, and has been updated to correct the location and update the duration of the flight deployment. A NASA…"
+        },
+        {
+          "title": "Through NASA’s Lens: Capturing Space Shuttle Endeavour’s Move to LA",
+          "link": "https://www.nasa.gov/centers-and-facilities/armstrong/through-nasas-lens-capturing-space-shuttle-endeavours-move-to-la/",
+          "date": "2026-11-12T13:00:00+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2023/03/690852main_ED12-0317-012_full.jpg",
+          "summary": "As a new exhibit opens showcasing NASA’s space shuttle Endeavour, NASA photographers look back at the final mission. These photographers documented the iconic images shared around…"
+        },
+        {
+          "title": "MAX POWER: NASA’s Inaugural Aerospace Expo Ignites America’s Future",
+          "link": "https://www.nasa.gov/general/max-power-nasas-inaugural-aerospace-expo-ignites-americas-future/",
+          "date": "2026-11-09T16:07:10+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261107-ph-jls01-0269.jpg?w=2048",
+          "summary": "Thousands gathered over several days in early November to experience MAX POWER – NASA’s first exhibition of America’s superiority in space, aeronautics, and technology on and…"
+        },
+        {
+          "title": "NASA Announces X-70 Experimental Aircraft to Advance Flight Research",
+          "link": "https://www.nasa.gov/news-release/nasa-announces-x-70-experimental-aircraft-to-advance-flight-research/",
+          "date": "2026-11-05T01:43:21+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/11/nasa-x-70-image.png?w=1672",
+          "summary": "On Wednesday, NASA unveiled its newest experimental aircraft, the X-70 Fractal, during the UP.Summit at the agency’s Kennedy Space Center in Florida. This high-performance, highly…"
+        },
+        {
+          "title": "NASA Navigation Experiment Shows Promise for Planetary Landings",
+          "link": "https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings/",
+          "date": "2026-11-04T16:52:43+00:00",
+          "image": "https://images-assets.nasa.gov/image/AFRC2026-0152-30/AFRC2026-0152-30~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+          "summary": "NASA successfully demonstrated technology designed to help spacecraft autonomously navigate to safe landing sites on the Moon and on other planets. An Alta-X drone equipped with…"
+        },
+        {
+          "title": "NASA Releases MAX POWER Key Events for Media, Participants",
+          "link": "https://www.nasa.gov/news-release/nasa-releases-max-power-key-events-for-media-participants/",
+          "date": "2026-10-30T19:31:02+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/10/grc-2026-c-06389large.jpg?w=1920",
+          "summary": "America’s newest aerospace expo and air show – MAX POWER – is fast approaching, and NASA has announced key events beginning Friday, Nov. 6, and running through Sunday, Nov. 8,…"
+        },
+        {
+          "title": "NASA University Challenge Ignites Trajectory of Drone Entrepreneur",
+          "link": "https://www.nasa.gov/aeronautics/nasa-challenge-drone-entrepreneur/",
+          "date": "2026-10-28T18:00:28+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/10/usrc-gardner-ag3-team.jpg?w=2048",
+          "summary": "Five years ago, Gavin Gardner was a Michigan State University engineering student researching next-generation drone technology as part of a NASA grant. Garder expected the…"
+        },
+        {
+          "title": "NASA’s X-59 Aircraft and Test Pilot",
+          "link": "https://www.nasa.gov/image-article/nasas-x-59-aircraft-and-test-pilot/",
+          "date": "2026-10-26T15:25:47+00:00",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/10/afrc2026-0227-51.jpg?w=2048",
+          "summary": "NASA test pilot Mike Lippert poses for a photo ahead of his first time flying the agency&#8217;s X-59 quiet supersonic research aircraft on Oct. 21, 2026. The X-59 has flown…"
+        }
+      ],
+      "ok": true,
+      "from_cache": false
     },
     {
       "name": "ESA Top News",
       "cat": "space",
       "items": [
+        {
+          "title": "Watch live: Italy expands IRIDE constellation",
+          "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+          "date": "2026-12-23T15:15:00+00:00",
+          "image": "https://media.esa.int/global/public/common/image/2026/11/402585/image-thumb__402585__fit_large/nimbus-sar-iride.9fc8d363.webp",
+          "summary": "The next six satellites in the IRIDE constellation will be launched on board a Vega-C rocket on 28 December at 10:44 CET. Watch live coverage from 10:25 CET."
+        },
         {
           "title": "Hera’s asteroids spotlit in sunlight",
           "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight",
@@ -662,13 +811,6 @@
           "date": "2026-12-15T16:00:00+00:00",
           "image": "https://media.esa.int/global/public/common/image/2026/12/403126/image-thumb__403126__fit_large/103171.f1d359a6.webp",
           "summary": "Meeting in Rome on 15 December, ESA Member States have taken important steps towards developing a European capability to transport astronauts into space, strengthening Europe’s…"
-        },
-        {
-          "title": "Hera’s asteroids glimpsed in alignment",
-          "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
-          "date": "2026-12-11T14:00:37+00:00",
-          "image": "https://media.esa.int/global/public/common/misc/2026/12/403063/image-thumb__403063__fit_large/b.0d9a0a8d.webp",
-          "summary": "Two asteroids seem to become one in these latest images from the European Space Agency’s Hera mission for planetary defence. The 151-m-diameter Dimorphos moonlet appears like a…"
         }
       ],
       "ok": true,
@@ -835,6 +977,20 @@
       "cat": "space",
       "items": [
         {
+          "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+          "link": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+          "date": "2026-12-27T21:16:14+00:00",
+          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Menon-Arm.jpg",
+          "summary": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to…"
+        },
+        {
+          "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+          "link": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+          "date": "2026-12-27T20:55:45+00:00",
+          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Kutryk-SAFER.jpg",
+          "summary": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed…"
+        },
+        {
           "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
           "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
           "date": "2026-12-26T16:07:23+00:00",
@@ -889,20 +1045,6 @@
           "date": "2026-12-18T02:17:01+00:00",
           "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
           "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has…"
-        },
-        {
-          "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
-          "link": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
-          "date": "2026-12-17T22:42:01+00:00",
-          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
-          "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is delayed to an undetermined date and time."
-        },
-        {
-          "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
-          "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-          "date": "2026-12-16T00:39:49+00:00",
-          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261216_USSF-491_streak.jpeg",
-          "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base…"
         }
       ],
       "ok": true,
@@ -991,6 +1133,13 @@
       "cat": "space",
       "items": [
         {
+          "title": "Young Star System PDS 70 Mirrors Our Early Solar System",
+          "link": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
+          "date": "2026-12-27T22:49:33+00:00",
+          "image": "https://www.universetoday.com/article_images/protoplanetary-system-pds-70.png_750_20261227_224528.png",
+          "summary": "Our solar system features a somewhat uniform architecture of smaller, rocky (terrestrial) planets orbiting close to our Sun and larger, gas giant planets orbiting farther out.…"
+        },
+        {
           "title": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
           "link": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
           "date": "2026-12-27T13:11:16+00:00",
@@ -1052,13 +1201,6 @@
           "date": "2026-12-22T21:30:00+00:00",
           "image": "https://www.universetoday.com/article_images/261222-starship3_20261222_204139.jpg",
           "summary": "SpaceX claimed the \"holy grail of rocketry\" after capturing a Starship upper stage as well as a Super Heavy booster. The successful catch of the upper stage by mechanical arms at…"
-        },
-        {
-          "title": "Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission",
-          "link": "https://www.universetoday.com/articles/scientists-release-first-3d-images-of-solar-wind",
-          "date": "2026-12-22T20:58:00+00:00",
-          "image": "https://www.universetoday.com/article_images/2026-12-15_punch_news_polarized-images-of-solar-wind_1200w_20261222_204305.jpg",
-          "summary": "New visuals from NASA’s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission are making the solar wind visible through novel, three-dimensional imaging produced by the…"
         }
       ],
       "ok": true,
@@ -1353,6 +1495,34 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "Sylvester Stallone’s Rocky Biopic Just Vanished From Most Theaters — Here’s Where to Watch It At Home",
+          "link": "https://www.polygon.com/sylvester-stallones-rocky-biopic-just-vanished-from-most-theaters-heres-where-to-watch-it-at-home/",
+          "date": "2026-12-27T23:00:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/i-play-rocky5.jpg",
+          "summary": "The Amazon MGM movie stars Anthony Ippolito as Sylvester Stallone. It is set during the writing and production of 'Rocky.'"
+        },
+        {
+          "title": "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
+          "link": "https://www.polygon.com/spring-breakers-gta-6-a24-free-pluto-tv/",
+          "date": "2026-12-27T23:00:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/springbreakers.jpg",
+          "summary": "Now free on Pluto TV, Harmony Korine’s Spring Breakers feels like a cinematic precursor to GTA 6’s neon-soaked Florida crime saga."
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Is Marvel’s Most Devastating Movie if You’re a Parent",
+          "link": "https://www.polygon.com/avengers-doomsday-sad-dad-cinema/",
+          "date": "2026-12-27T22:00:17+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-steve-baby.avif",
+          "summary": "Avengers: Doomsday finds surprising emotional depth in the stories of Steve Rogers, Thor, and Ant-Man as fathers."
+        },
+        {
+          "title": "Turns Out People Really Did Want a Sexier Wuthering Heights — It’s Officially One of the Biggest Movies of 2026",
+          "link": "https://www.polygon.com/wuthering-heights-margot-robbie-jacob-elordi-imdb-most-popular-movies-2026/",
+          "date": "2026-12-27T21:00:18+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/wuthering-heights.jpeg",
+          "summary": "Margot Robbie and Jacob Elordi starred in Emerald Fennell's adaptation of 'Wuthering Heights'. And it was one of 2026's biggest films."
+        },
+        {
           "title": "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
           "link": "https://www.polygon.com/fortnite-final-fantasy-7-ff7-remake-collab-january-2027/",
           "date": "2026-12-27T20:13:12+00:00",
@@ -1371,7 +1541,7 @@
           "link": "https://www.polygon.com/vindictus-defying-fate-global-approach/",
           "date": "2026-12-27T19:00:17+00:00",
           "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vindictus-defying-fate-new-trailer-screenshots-5.png",
-          "summary": "The new ARPG goes into open beta in January, and is optimized for global appeal."
+          "summary": "The new ARPG Vindictus: Defying Fate goes into open beta in January, and is optimized for global appeal."
         },
         {
           "title": "The Wait for the Next Dungeon Crawler Carl Book Was Too Long, So Fans Took Matters Into Their Own Hands",
@@ -1393,34 +1563,6 @@
           "date": "2026-12-27T17:30:17+00:00",
           "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/hermit-and-pig-review-4.jpg",
           "summary": "Hermit and Pig's developers break down exactly how Earthbound and Mother 3 inspired one of the year's best RPG hidden gems"
-        },
-        {
-          "title": "Jumanji And Angry Birds Can't Dethrone Avengers: Doomsday At The Christmas Weekend Box Office",
-          "link": "https://www.polygon.com/avengers-doomsday-jumanji-angry-birds-christmas-box-office/",
-          "date": "2026-12-27T17:06:26+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-gambit.jpg",
-          "summary": "Avengers held strong at the box office despite strong openings from Jumanji: Open World and other new movies"
-        },
-        {
-          "title": "Batgirl’s Canceled Movie Villain Is Getting a Second Chance — And It’s Not Where You’d Expect",
-          "link": "https://www.polygon.com/batgirl-firefly-comic-return/",
-          "date": "2026-12-27T17:00:18+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23920273/FJG6kZAXoAEFyRA.jpg",
-          "summary": "After the shelved 'Batgirl' movie, fans wondered where we'd see her villain again. And he's back (with a twist)."
-        },
-        {
-          "title": "5 Animated Sci-Fi Thrillers That Are 10/10 Masterpieces",
-          "link": "https://www.polygon.com/best-animated-sci-fi-thrillers-anime-masterpieces/",
-          "date": "2026-12-27T16:01:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/end-of-evangelion.jpg",
-          "summary": "These five animated sci-fi thrillers showcase the incredible storytelling and visual imagination that make animation perfect for science fiction."
-        },
-        {
-          "title": "8 Most Entertaining Sci-Fi Books of the 21st Century That Are Impossible to Put Down",
-          "link": "https://www.polygon.com/most-fun-best-sci-fi-books-21st-century-so-far/",
-          "date": "2026-12-27T15:47:17+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/projecthailmary.jpg",
-          "summary": "Get some laughs with psychic cats, friendly aliens, and snarky cyborgs"
         }
       ],
       "ok": true,
@@ -1509,6 +1651,27 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+          "link": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+          "date": "2026-12-27T23:16:29+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/gta-downgrade-1280x720.jpg",
+          "summary": "Currently exclusive to consoles, one hacker is opening his mind to alternative, urine-proof devices to run Rockstar's latest masterpiece on"
+        },
+        {
+          "title": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’",
+          "link": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949",
+          "date": "2026-12-27T22:01:21+00:00",
+          "image": "https://kotaku.com/app/uploads/2025/05/acc59a69c9d5818b6c6b98f265a22492-1280x720.jpg",
+          "summary": "Grand Theft Auto VI's lengthy development fortified a wall of secrecy, which extends well into the selfies taken by its star performers"
+        },
+        {
+          "title": "Yuji Naka Responds To Alleged Sonic The Hedgehog Source Code Leak: ‘So Embarrassing’",
+          "link": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+          "date": "2026-12-27T21:02:35+00:00",
+          "image": "https://kotaku.com/app/uploads/2026/12/sonicthehedgehogband.jpg",
+          "summary": "Seemingly confirming the validity of the files, fans have been given their first look at what could have been Sonic's own rock and roll animal band"
+        },
+        {
           "title": "Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’",
           "link": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
           "date": "2026-12-27T18:48:38+00:00",
@@ -1556,27 +1719,6 @@
           "date": "2026-12-26T18:00:26+00:00",
           "image": "https://kotaku.com/app/uploads/2026/12/scarlet-witch-1280x720.jpg",
           "summary": "The biggest showdown in the movie happens almost entirely offscreen"
-        },
-        {
-          "title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
-          "link": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
-          "date": "2026-12-26T17:00:56+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/danganleaks-1280x858.jpg",
-          "summary": "Footage of the upcoming Danganronpa began circulating online a month ahead of the game's release, threatening to spoil the high-stakes thriller for fans"
-        },
-        {
-          "title": "Roblox Pays $75 Million To Settle ‘Pixel Predator’ Lawsuit As The Backlash Over Child Safety Intensifies",
-          "link": "https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671",
-          "date": "2026-12-26T16:01:32+00:00",
-          "image": "https://kotaku.com/app/uploads/2026/12/pixel-friends.jpg",
-          "summary": "Roblox's CEO recently told the FTC to stop trying to push kids off its platform"
-        },
-        {
-          "title": "Final Fantasy 7 Revelation’s Director Waxes Nostalgic About Working On Final Fantasy 13: ‘I Look At It And Think How Good The Real-Time Visuals Are’",
-          "link": "https://kotaku.com/final-fantasy-7-revelations-director-waxes-nostalgic-about-working-on-final-fantasy-13-i-look-at-it-and-think-how-good-the-real-time-visuals-are-2001013006",
-          "date": "2026-12-26T15:19:01+00:00",
-          "image": "https://kotaku.com/app/uploads/2021/06/b37aab25d1904a9112059350a592dac6-1280x720.jpg",
-          "summary": "Naoki Hamaguchi talks about how things have changed since the PS3 era"
         }
       ],
       "ok": true,
@@ -2133,9 +2275,16 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "Voliro robot glides across ice rink without skates or wheels after three days of training",
+          "link": "https://interestingengineering.com/ai-robotics/voliro-t-drone-ice-rink-skating",
+          "date": "2026-12-27T21:43:48+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/xxjhlr6alc8.jpg",
+          "summary": "An inspection drone developed by Swiss company Voliro was recently filmed gliding across an ice..."
+        },
+        {
           "title": "Air hockey robot with four cable motors and infrared vision beats a pro 7-0 in final game",
           "link": "https://interestingengineering.com/ai-robotics/air-hockey-robot-unbeatable-against-professionals",
-          "date": "2026-12-27T20:11:38+00:00",
+          "date": "2026-12-27T20:11:40+00:00",
           "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/aiagzigoxgw.jpg",
           "summary": "An amateur engineer has built an air hockey-playing robot that defeated the reigning professional 7-0..."
         },
@@ -2194,13 +2343,6 @@
           "date": "2026-12-27T14:30:00+00:00",
           "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/holt-air.jpg",
           "summary": "A new technique integrates air pollution data with information on people&#8217;s respiration and movement to..."
-        },
-        {
-          "title": "China’s 100 MW solar plant powered by 19,720 mirrors can store heat for nighttime power",
-          "link": "https://interestingengineering.com/energy/china-molten-salt-solar-plant",
-          "date": "2026-12-27T14:06:17+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/bapyxxp_myc_06e8a9.jpg",
-          "summary": "China has connected a 100 MW molten salt solar thermal power plant to the grid..."
         }
       ],
       "ok": true,
@@ -2473,6 +2615,13 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "Weekly Construction Awards: Military and Water Infrastructure Lead $97M in Project-specific Contracts",
+          "link": "https://www.enr.com/articles/64624-weekly-construction-awards-military-and-water-infrastructure-lead-97m-in-project-specific-contracts",
+          "date": "2026-12-27T22:18:23+00:00",
+          "image": "https://www.enr.com/ext/resources/2026/12/07/Construction_Contract_Awards_ENRwebready.webp?t=1798007939",
+          "summary": "Nine awards span military facility rehabilitation, naval shipyard water infrastructure, reservoir access improvements, dam modernization, pedestrian bridge construction and a…"
+        },
+        {
           "title": "OSHA Visits Site of Fatal Texas Warehouse Collapse",
           "link": "https://www.enr.com/articles/64623-osha-visits-site-of-fatal-texas-warehouse-collapse",
           "date": "2026-12-24T19:00:00+00:00",
@@ -2534,13 +2683,6 @@
           "date": "2026-12-23T20:00:00+00:00",
           "image": "https://www.enr.com/ext/resources/custom-content/Default-Images/CostReport/4QCR_International_780x439-%282%29.webp?t=1767370174",
           "summary": "Construction enters 2027 with continued momentum, despite a year of geopolitical disruption and economic uncertainty."
-        },
-        {
-          "title": "Steady Pricing for Used Equipment Signals No Major Fleet Refreshes Due in 2027",
-          "link": "https://www.enr.com/articles/64611-steady-pricing-for-used-equipment-signals-no-major-fleet-refreshes-due-in-2027",
-          "date": "2026-12-23T20:00:00+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/23/EquipmentWatch.webp?t=1798050581",
-          "summary": "With the data center buildout in full swing and signals it will continue into 2027, construction equipment channels have been absorbing the demand without much complaint."
         }
       ],
       "ok": true,
