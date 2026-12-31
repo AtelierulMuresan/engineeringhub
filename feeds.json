@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:14:49.919845+00:00",
+  "updated": "2026-12-31T10:18:55.412755+00:00",
   "feeds": [
     {
       "name": "BMW Group PressClub",
@@ -169,6 +169,13 @@
       "cat": "automotive",
       "items": [
         {
+          "title": "Trump signs Chinese car ban through at least 2042",
+          "link": "https://www.autonews.com/news/an-trump-signs-chinese-car-ban-1230/",
+          "date": "2026-12-31T04:20:33+00:00",
+          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/Wsxx81NGnQNlpZ4Qtajh1DQrydw=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/YELAL2PSR5HOHO54AZS3RQWL6I.jpg",
+          "summary": "President Donald Trump signed legislation banning Chinese cars through at least 2042. The U.S. Commerce Department can extend the ban indefinitely."
+        },
+        {
           "title": "BMW ordered to pay for engine defect",
           "link": "https://www.autonews.com/retail/anc-bmw-ordered-pay-for-engine-defect-1230/",
           "date": "2026-12-30T17:34:52+00:00",
@@ -230,13 +237,6 @@
           "date": "2026-12-28T12:23:36+00:00",
           "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/5F7uV_pTyS207etKGTEBZX58DF8=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/OCBU3I4PABDLPMABRFHL46UPBQ.jpg",
           "summary": "Toyota vehicles — mostly the bZ and Prius models — accounted for nearly a quarter of all claims."
-        },
-        {
-          "title": "BMW, Mercedes, VW to highlight EV and software advances at CES as Bosch, Valeo pitch AI-defined vehicles",
-          "link": "https://www.autonews.com/events/ces/ane-ces-2027-europe-automaker-supplier-preview-1228/",
-          "date": "2026-12-28T11:03:18+00:00",
-          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/VGGblg4ysmTXOWjZDEiMeJLQGBI=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/G43BWBTFEFHVTK4HSNLFN2QHKY.png",
-          "summary": "BMW will unveil its 850-hp electric M3, while European suppliers will demonstrate advances in artificial intelligence and showcase technologies targeting new revenue streams…"
         }
       ],
       "ok": true,
@@ -246,6 +246,20 @@
       "name": "InsideEVs",
       "cat": "automotive",
       "items": [
+        {
+          "title": "Trump Signs Law Banning Chinese Cars In The U.S. Until At Least 2042",
+          "link": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/",
+          "date": "2026-12-31T09:45:09+00:00",
+          "image": "https://cdn.motor1.com/images/mgl/wlkngL/s3/byd-seal-with-a-chinese-flag.jpg",
+          "summary": "\"The era of selling out American industry for cheap Chinese goods is officially over,\" said Republican ​Senator Bernie Moreno."
+        },
+        {
+          "title": "Tesla Is Now Selling A Track-Optimized Wheel Option For The Refreshed Model 3 Performance",
+          "link": "https://insideevs.com/news/820548/tesla-model-3-highland-track-wheel-pack/",
+          "date": "2026-12-31T07:20:39+00:00",
+          "image": "https://cdn.motor1.com/images/mgl/y2GQAe/s3/2024-tesla-model-3-performance.jpg",
+          "summary": "The tires are custom-ordered from Pirelli, and every delivery takes between two to three months."
+        },
         {
           "title": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
           "link": "https://insideevs.com/news/820517/tesla-cybercab-first-owner-impressions/",
@@ -301,20 +315,6 @@
           "date": "2026-12-30T07:52:21+00:00",
           "image": "https://cdn.motor1.com/images/mgl/lE4yK6/s3/porsche-718-boxster-elettrica-2027-prototipo.jpg",
           "summary": "We’re less than two months away from the launch of Porsche’s entry-level sports car, which will be an EV exclusively."
-        },
-        {
-          "title": "This Huge Cabless Electric Mining Truck Can Swap Its Battery In Six Minutes",
-          "link": "https://insideevs.com/news/820269/cabless-electric-mining-truck-battery-swap-6-minutes/",
-          "date": "2026-12-30T06:15:04+00:00",
-          "image": "https://cdn.motor1.com/images/mgl/6ZOg1E/s3/xcmg-znk95-autonomous-electric-mining-truck.jpg",
-          "summary": "No fewer than 300 of these autonomous dump trucks are carrying coal at the Yimin open-pit mine in Inner Mongolia."
-        },
-        {
-          "title": "BYD's Megawatt EV Charging Network Is Expanding At Breakneck Speed",
-          "link": "https://insideevs.com/news/820364/3000-byd-flash-charging-china/",
-          "date": "2026-12-29T20:31:54+00:00",
-          "image": "https://cdn.motor1.com/images/mgl/wlkxo6/s3/byd-flash-chargers-in-freezing-cold.jpg",
-          "summary": "The company just opened its 3,000th highway Flash Charging station. It can deliver a near-full charge in around 9 minutes."
         }
       ],
       "ok": true,
@@ -417,6 +417,34 @@
       "cat": "automotive",
       "items": [
         {
+          "title": "3D Printed Replica Keeps Transplanted Wisdom Tooth Out of the Mouth for Under 10 Seconds",
+          "link": "https://3dprintingindustry.com/news/3d-printed-replica-keeps-transplanted-wisdom-tooth-out-of-the-mouth-for-under-10-seconds-290844/",
+          "date": "2026-12-31T10:03:03+00:00",
+          "image": null,
+          "summary": "A 30-year-old woman who lost a lower molar to decay has had it replaced with her own wisdom tooth, in a procedure planned around a 3D printed copy of that tooth. The case report,…"
+        },
+        {
+          "title": "Frog Robot Swims Without Motor or Batteries Using 3D Printed Light-Activated Muscles",
+          "link": "https://3dprintingindustry.com/news/frog-robot-swims-without-motor-or-batteries-using-3d-printed-light-activated-muscles-290848/",
+          "date": "2026-12-31T09:47:55+00:00",
+          "image": null,
+          "summary": "Soft robots could eventually assist with environmental monitoring and search and rescue in places that rigid machines struggle to access, but their artificial muscles must first…"
+        },
+        {
+          "title": "Snapmaker Orca 2.5.0 Beta Converts Textured Models into Multicolor 3D Prints",
+          "link": "https://3dprintingindustry.com/news/snapmaker-orca-2-5-0-beta-converts-textured-models-into-multicolor-3d-prints-290852/",
+          "date": "2026-12-31T09:38:21+00:00",
+          "image": null,
+          "summary": "3D printer manufacturer Snapmaker has published the beta of Snapmaker Orca 2.5.0, a test version of the slicing software it adapts for its U1 3D printer. Posted on GitHub on…"
+        },
+        {
+          "title": "UK Launches £120M Scheme to Help Ceramics Manufacturers Cut Energy Use",
+          "link": "https://3dprintingindustry.com/news/uk-launches-120m-scheme-to-help-ceramics-manufacturers-cut-energy-use-290369/",
+          "date": "2026-12-31T07:49:38+00:00",
+          "image": null,
+          "summary": "The UK Department for Business, Innovation, Science and Trade has published applicant guidance for its Ceramics Industry Support Scheme. The £120 million program will co-fund new…"
+        },
+        {
           "title": "AIRION Reworks U-2 Pilot Relief System in Two Weeks with 3D Printing",
           "link": "https://3dprintingindustry.com/news/airion-reworks-u-2-pilot-relief-system-in-two-weeks-with-3d-printing-290772/",
           "date": "2026-12-30T16:27:06+00:00",
@@ -457,34 +485,6 @@
           "date": "2026-12-30T11:30:00+00:00",
           "image": null,
           "summary": "On 19 August 2026, 3D Printing Industry reported that Hadrian had raised $1.37 billion in Series D equity at a valuation of $7.87 billion. Earlier in the month, Hadrian Automation…"
-        },
-        {
-          "title": "Genera Files for Bankruptcy in Vienna, Creditor Claims Due February 4",
-          "link": "https://3dprintingindustry.com/news/genera-files-for-bankruptcy-in-vienna-creditor-claims-due-february-4-290858/",
-          "date": "2026-12-30T09:59:41+00:00",
-          "image": null,
-          "summary": "Genera, an Austrian manufacturer of resin 3D printers, has entered bankruptcy proceedings after filing the application itself. The Vienna Commercial Court opened the case against…"
-        },
-        {
-          "title": "Ruhr University cuts energy use in steel 3D printing by up to 60%",
-          "link": "https://3dprintingindustry.com/news/ruhr-university-cuts-energy-use-in-steel-3d-printing-by-up-to-60-290859/",
-          "date": "2026-12-30T09:39:38+00:00",
-          "image": null,
-          "summary": "Researchers at Germany’s Ruhr University Bochum have reported energy savings of up to 60% and raw material savings of up to 70% compared with conventional manufacturing by…"
-        },
-        {
-          "title": "ThinkMetal secures $723,000 to advance metal 3D printing",
-          "link": "https://3dprintingindustry.com/news/thinkmetal-secures-723000-to-advance-metal-3d-printing-290865/",
-          "date": "2026-12-30T09:35:48+00:00",
-          "image": null,
-          "summary": "Indian metal additive manufacturing company ThinkMetal has secured INR 67 million (US$723,000) in financing from India’s Technology Development Board (TDB), part of the Department…"
-        },
-        {
-          "title": "Penn State model predicts metal 3D printed part failure",
-          "link": "https://3dprintingindustry.com/news/penn-state-model-predicts-metal-3d-printed-part-failure-290871/",
-          "date": "2026-12-30T09:33:09+00:00",
-          "image": null,
-          "summary": "Researchers at Pennsylvania State University (Penn State) have developed a computational model that predicts how internal defects affect the structural performance of complex…"
         }
       ],
       "ok": true,
@@ -580,6 +580,20 @@
       "cat": "space",
       "items": [
         {
+          "title": "APOD: 2026 December 31 – A Year of Launches",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+          "date": "2026-12-31T05:05:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&#038;h=2048&#038;fit=clip",
+          "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
+        },
+        {
+          "title": "Counting Down to 2027: One",
+          "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+          "date": "2026-12-31T05:00:00+00:00",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&#038;h=1600&#038;fit=clip",
+          "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”"
+        },
+        {
           "title": "2026 NASA Engineering & Safety Center Honor Awards",
           "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
           "date": "2026-12-30T20:20:27+00:00",
@@ -634,20 +648,6 @@
           "date": "2026-12-29T15:23:02+00:00",
           "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
           "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the…"
-        },
-        {
-          "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-          "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-          "date": "2026-12-29T05:05:00+00:00",
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&#038;h=925&#038;fit=clip",
-          "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…"
-        },
-        {
-          "title": "Counting Down to 2027: Three",
-          "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-          "date": "2026-12-29T05:00:00+00:00",
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=1440&#038;h=1600&#038;fit=clip",
-          "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015."
         }
       ],
       "ok": true,
@@ -1197,6 +1197,20 @@
       "cat": "space",
       "items": [
         {
+          "title": "A Puzzling Luminous Red Nova Remnant Is Dimming Once Again",
+          "link": "https://www.universetoday.com/articles/a-puzzling-luminous-red-nova-remnant-is-dimming-once-again",
+          "date": "2026-12-31T08:44:00+00:00",
+          "image": "https://www.universetoday.com/article_images/hubble-v838-monocerotis-light-echo-oct2004-stsci-prc05-02.jpg",
+          "summary": "V838 Mon is the product of two stars coalescing into one unstable star, known as a luminous red nova. Such events are rare in our galaxy. But this red nova star's recent,…"
+        },
+        {
+          "title": "UV Light Turns Titan's Icy Clouds into Organic Factories",
+          "link": "https://www.universetoday.com/articles/uv-light-turns-titans-icy-clouds-into-organic-factories",
+          "date": "2026-12-31T02:36:23+00:00",
+          "image": "https://www.universetoday.com/article_images/manoa-chemistry-titan-dragonfly-benzene_20261231_023013.jpg",
+          "summary": "Saturn’s moon, Titan, is almost an enigma, as it’s a moon, but it has a dense atmosphere. Not only that, but its atmosphere is event denser than Earth’s. While other solar system…"
+        },
+        {
           "title": "Hubble Manages to take an Indirect Peek inside Haumea",
           "link": "https://www.universetoday.com/articles/hubble-manages-to-take-an-indirect-peek-inside-haumea",
           "date": "2026-12-30T19:00:00+00:00",
@@ -1251,20 +1265,6 @@
           "date": "2026-12-29T04:28:29+00:00",
           "image": "https://www.universetoday.com/article_images/comet_family_20261229_042758.jpg",
           "summary": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that,…"
-        },
-        {
-          "title": "How White Dwarf Magnetism Could Power Alien Habitability",
-          "link": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability",
-          "date": "2026-12-29T02:55:43+00:00",
-          "image": "https://www.universetoday.com/article_images/TinyWD-A-stars.jpg_750_20261229_025134.jpg",
-          "summary": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet orbiting within a star’s…"
-        },
-        {
-          "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
-          "link": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
-          "date": "2026-12-29T01:59:00+00:00",
-          "image": "https://www.universetoday.com/article_images/cfa-056-exoplanet_exomoons3F_lrg_3_small_20261229_025707.jpg",
-          "summary": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it…"
         }
       ],
       "ok": true,
@@ -1317,6 +1317,13 @@
       "name": "Physics World",
       "cat": "space",
       "items": [
+        {
+          "title": "From sci-fi to spy-fi: the 10 most-read physics stories of 2026",
+          "link": "https://physicsworld.com/a/from-sci-fi-to-spy-fi-the-10-most-read-physics-stories-of-2026/",
+          "date": "2026-12-31T10:00:07+00:00",
+          "image": "https://physicsworld.com/wp-content/uploads/2026/12/10-12-26-fluid-gears.jpg",
+          "summary": "Which new developments in physics grabbed the Internet’s attention this year? Online editor Margaret Harris takes a look The post From sci-fi to spy-fi: the 10 most-read physics…"
+        },
         {
           "title": "The quirkiest stories from the world of physics in 2026",
           "link": "https://physicsworld.com/a/the-quirkiest-stories-from-the-world-of-physics-in-2026/",
@@ -1379,13 +1386,6 @@
           "date": "2026-12-21T15:00:57+00:00",
           "image": "https://physicsworld.com/wp-content/uploads/2026/12/yeongduk-kim-14-12-2026.jpg",
           "summary": "Korea's Center for Underground Physics is opening new frontiers in neutrino physics and the search for dark matter The post Going underground: Korea&#8217;s Yemilab bets on…"
-        },
-        {
-          "title": "Neutron and X-ray imaging reveals new Jurassic reptile species",
-          "link": "https://physicsworld.com/a/neutron-and-x-ray-imaging-reveals-new-jurassic-reptile-species/",
-          "date": "2026-12-21T14:01:01+00:00",
-          "image": "https://physicsworld.com/wp-content/uploads/2026/12/dinosaurs-and-neutrons-team.jpg",
-          "summary": "156-million-year-old fossil initially thought to be a snake is actually an early freshwater animal that lived alongside dinosaurs The post Neutron and X-ray imaging reveals new…"
         }
       ],
       "ok": true,
@@ -1559,6 +1559,27 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "Magic: The Gathering’s Best and Worst Draft Formats of 2026 Expose a Bigger Problem",
+          "link": "https://www.polygon.com/mtg-magic-the-gathering-2026-draft-limited-review/",
+          "date": "2026-12-31T10:00:21+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/687670769_18586343512020388_7538795184835181721_n.jpg",
+          "summary": "2026 had some great MTG sets to draft, like Reality Fracture, but also some total duds like Star Trek, and it all points to one big issue."
+        },
+        {
+          "title": "31 Years Later, One 'Calvin and Hobbes' Line Remains The Greatest Quote In Comic Strip History",
+          "link": "https://www.polygon.com/calvin-and-hobbes-best-quote-ever/",
+          "date": "2026-12-31T09:04:21+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/ch_reading_2.jpeg",
+          "summary": "What's your pick for your favorite Calvin and Hobbes strip? Here's ours"
+        },
+        {
+          "title": "9 Perfect ‘Peanuts’ Comics That Capture the Spirit of New Year’s Eve",
+          "link": "https://www.polygon.com/9-best-peanuts-new-years-eve-comics/",
+          "date": "2026-12-31T09:00:20+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-2-46-20-pm-7d14bc9320bcf9378292da600bd3e0bb.jpg",
+          "summary": "These are some of Charles Schulz’s best Peanuts comics that ran on New Years Eve, showcasing a range of feelings about the holiday."
+        },
+        {
           "title": "Water Temple dungeon walkthrough in Ocarina of Time",
           "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-water-temple-dungeon-walkthrough/",
           "date": "2026-12-30T23:24:37+00:00",
@@ -1606,27 +1627,6 @@
           "date": "2026-12-30T19:00:21+00:00",
           "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/too-human-cover-art-cropped.jpg",
           "summary": "It's never easy to say goodbye to games we never got to play, but like most years, 2026 has required many players to do precisely that."
-        },
-        {
-          "title": "Werwulf's physical transformation is NOT CG",
-          "link": "https://www.polygon.com/video/werwulf-s-physical-transformation-is-not-cg/",
-          "date": "2026-12-30T18:34:24+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-link-between-werwulf-and-nosferatu-c306ee7c6ba5b05624f0c06e3c83f5bc.png",
-          "summary": "It's all Aaron Taylor-Johnson."
-        },
-        {
-          "title": "The 'Pokémon' Card Valentine's Day Situation Is Totally Out Of Control",
-          "link": "https://www.polygon.com/pokemon-valentines-day-tcg-price-release-mew-card-real-fake-holofoil/",
-          "date": "2026-12-30T18:07:48+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/sylveon.jpg",
-          "summary": "Pokémon TCG fans want a Mew card that doesn't exist in the Valentine's Day Box that releases in January 2027"
-        },
-        {
-          "title": "The MCU Is So Complicated That Marvel Officially Needs a Database to Track It",
-          "link": "https://www.polygon.com/marvel-cinematic-universe-complicated-canon-map-database-lore-bible/",
-          "date": "2026-12-30T17:59:12+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-poster.jpg",
-          "summary": "Marvel Studios is developing a lore database to help its writers keep track of the sprawling MCU."
         }
       ],
       "ok": true,
@@ -1636,6 +1636,13 @@
       "name": "Eurogamer",
       "cat": "gaming",
       "items": [
+        {
+          "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+          "link": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+          "date": "2026-12-31T10:00:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault &ndash; although…"
+        },
         {
           "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
           "link": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
@@ -1698,13 +1705,6 @@
           "date": "2026-12-28T12:51:00+00:00",
           "image": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=690&quality=85&format=jpg&auto=webp",
           "summary": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more"
-        },
-        {
-          "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-          "link": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-          "date": "2026-12-28T12:20:10+00:00",
-          "image": "https://assetsio.gnwcdn.com/pokemon-winds-waves-starters.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Game Freak has revealed development on Pok&eacute;mon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window. Read more"
         }
       ],
       "ok": true,
@@ -1793,6 +1793,13 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "The seventh RPS Christmas Cracker 2026",
+          "link": "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026",
+          "date": "2026-12-31T10:00:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up…"
+        },
+        {
           "title": "Mark's most anticipated PC games for 2027",
           "link": "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027",
           "date": "2026-12-30T17:00:00+00:00",
@@ -1854,13 +1861,6 @@
           "date": "2026-12-27T17:00:00+00:00",
           "image": "https://assetsio.gnwcdn.com/most-anticipated-Julian.jpg?width=690&quality=85&format=jpg&auto=webp",
           "summary": "Looking through last year's list of my most anticipated games, I'm beginning to wonder if my spotlight has a cursed withering effect. Of my mainline picks, only Ace Combat 8 was…"
-        },
-        {
-          "title": "The RPS Selection Box: Mark's bonus games of the year 2026",
-          "link": "https://www.rockpapershotgun.com/the-rps-selection-box-marks-bonus-games-of-the-year-2026",
-          "date": "2026-12-27T16:00:00+00:00",
-          "image": "https://assetsio.gnwcdn.com/selection-box-mark.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Being RPS' resident Boring Boris, a lot of my picks made it into this year&rsquo;s Advent Calendar . What can I say, I&rsquo;ve just got impeccable taste and the ability to pick…"
         }
       ],
       "ok": true,
@@ -1870,6 +1870,13 @@
       "name": "PC Gamer",
       "cat": "gaming",
       "items": [
+        {
+          "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+          "link": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+          "date": "2026-12-31T03:06:04+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg",
+          "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users."
+        },
         {
           "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
           "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
@@ -1906,18 +1913,18 @@
           "summary": "It's 9 cozy games and one RPG that may be one of the least cozy things of the entire year."
         },
         {
-          "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
-          "link": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
-          "date": "2026-12-30T14:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/bEEEri25hhNU2u6VgT4a2E-1920-80.png",
-          "summary": "With another year behind us, we're rounding up the biggest news stories of the year—and boy, you sure did read a lot about Fallout."
-        },
-        {
           "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
           "link": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
           "date": "2026-12-30T14:00:00+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/oWZwFUNxnZ83K698A2KX4U-1920-80.png",
           "summary": "A classic reborn and better than ever."
+        },
+        {
+          "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+          "link": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+          "date": "2026-12-30T14:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/bEEEri25hhNU2u6VgT4a2E-1920-80.png",
+          "summary": "With another year behind us, we're rounding up the biggest news stories of the year—and boy, you sure did read a lot about Fallout."
         },
         {
           "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3",
@@ -1932,13 +1939,6 @@
           "date": "2026-12-29T23:07:14+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/DoTAkfcg3KWfvEgNRNGcQS-1920-80.jpg",
           "summary": "Patrick Gibson talks being Bond in videogame form."
-        },
-        {
-          "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
-          "link": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
-          "date": "2026-12-29T20:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/dwUezZmNHw6q3fGa9eTTVb-1920-80.jpg",
-          "summary": "Over 35,000 games released on Steam this year. Where do we go from here?"
         }
       ],
       "ok": true,
@@ -2339,74 +2339,74 @@
       "cat": "engineering",
       "items": [
         {
-          "title": "NSA flags four encryption algorithms for urgent post-quantum security upgrades",
-          "link": "https://interestingengineering.com/ai-robotics/nsa-encryption-algorithms-quantum-threats",
-          "date": "2026-12-31T00:31:28+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/digital-encryption-key.jpg",
-          "summary": "At a time when more and more major technology players are accelerating their post-quantum security..."
+          "title": "Video: Unitree humanoid learns ball-in-cup trick in under 24 hours, makes 100 catches",
+          "link": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick",
+          "date": "2026-12-31T09:56:26+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Unitree-humanoid-robot.jpg",
+          "summary": "A Unitree G1 humanoid robot has learned to swing a ball on a string and..."
         },
         {
-          "title": "Xiaomi robots fold 3,294 boxes in 20-hour factory run powered by new foundation model",
-          "link": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
-          "date": "2026-12-30T22:53:40+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/xiaomi-robotics-2.jpg",
-          "summary": "Chinese tech giant Xiaomi has unveiled Xiaomi-Robotics-2, its new generalist robot foundation model, designed to..."
+          "title": "Silk-based gel helps pig heart beat for 28 days without electronic pacing backup",
+          "link": "https://interestingengineering.com/science/silk-gel-biological-pacemaker-pig-heart",
+          "date": "2026-12-31T09:27:13+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/sow-and-piglets.jpg",
+          "summary": "An injected silk gel paced a pig&#8217;s heart for 28 days with electronic pacing switched..."
         },
         {
-          "title": "Did SpaceX steal Anthropic’s code to train Grok? Elon Musk pushes back on claims",
-          "link": "https://interestingengineering.com/ai-robotics/elon-musk-spacex-anthropic-grok-code-theft",
-          "date": "2026-12-30T21:22:18+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/01/Untitled-design-2026-01-03T001110.516.jpg",
-          "summary": "Elon Musk has acknowledged temporarily restricting SpaceX and Tesla employees from using Anthropic&#8217;s Claude models..."
+          "title": "US researchers build smart glasses that use sound to measure facial paralysis severity",
+          "link": "https://interestingengineering.com/science/smartglasses-sound-facial-paralysis-assessment",
+          "date": "2026-12-31T09:16:48+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/EMOTE-prototype.jpg",
+          "summary": "Researchers at Cornell University have built a prototype smart glasses device called EMOTE that uses..."
         },
         {
-          "title": "China’s 4,409-pound electric aircraft carries 882 pounds of cargo without pilot",
-          "link": "https://interestingengineering.com/transportation/electric-cargo-aircraft-v2000cg",
-          "date": "2026-12-30T21:02:37+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/auto-flight.jpg",
-          "summary": "A two-ton electric aircraft built to carry cargo without a pilot on board completed its..."
+          "title": "Turkey’s 621-mile MIZRAK attack drone completes rocket-assisted launch test",
+          "link": "https://interestingengineering.com/military/turkey-attack-drone-rocket-launch-test",
+          "date": "2026-12-31T08:22:51+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/2bhgf7_xjfg.jpg",
+          "summary": "Turkey is steadily expanding its domestic defense capabilities. The country recently demonstrated drone-launched missile-firing capabilities...."
         },
         {
-          "title": "Cuba vs. US military technology: How their arsenals compare after drone threat claims",
-          "link": "https://interestingengineering.com/military/cuba-vs-us-military-technology-arsenals-comparison",
-          "date": "2026-12-30T19:26:55+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Drone-Havana.jpg",
-          "summary": "The U.S. airstrikes on a military-industrial facility in Havana have reignited debate over Cuba&#8217;s military..."
+          "title": "US Air Force seeks new crashworthy seat kits for C-130J Super Hercules fleet",
+          "link": "https://interestingengineering.com/military/us-air-force-c130j-crashworthy-seat-kits-procurement",
+          "date": "2026-12-31T04:56:39+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Lock-Heed-Martins-C-130J-Super-Hercules-aircraft.jpg",
+          "summary": "The U.S. Air Force is seeking suppliers for crashworthy seat kits for its C-130J Super..."
         },
         {
-          "title": "US Air Force replaces KC-46A refueling boom in 30 hours, saves 90 maintenance hours",
-          "link": "https://interestingengineering.com/military/us-air-force-kc-46a-tanker",
-          "date": "2026-12-30T18:37:50+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-39-1.jpg",
-          "summary": "U.S. Air Force personnel replaced the air refueling boom on a KC-46A Pegasus aircraft in..."
+          "title": "Graphite microscope patterns could improve analysis of next-generation semiconductors",
+          "link": "https://interestingengineering.com/innovation/graphite-patterns-atomic-scale-current-flow-kaist",
+          "date": "2026-12-31T04:55:10+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/GettyImages-1498384818.jpg",
+          "summary": "Researchers at South Korea&#8217;s KAIST have discovered why graphite can show different atomic patterns when..."
         },
         {
-          "title": "Mars’ -238°F cold and intense radiation challenge the survival of microbial life",
-          "link": "https://interestingengineering.com/space/mars-microbes-salt-deposits-lava-tubes",
-          "date": "2026-12-30T18:06:38+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-38-1.jpg",
-          "summary": "Microbes on the surface of Mars would experience extreme conditions. Temperatures can range from minus..."
+          "title": "Vietnam’s first domestically built helicopter takes off for its maiden flight",
+          "link": "https://interestingengineering.com/military/vietnam-domestically-built-helicopter-first-flight",
+          "date": "2026-12-31T04:54:11+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/qvuxhs_rroq.jpg",
+          "summary": "Vietnam&#8217;s defense conglomerate Viettel has successfully flown the country&#8217;s first domestically developed helicopter. The VT-H1..."
         },
         {
-          "title": "US Army taps Teradar for terahertz sensors with 20x radar clarity in drone defense",
-          "link": "https://interestingengineering.com/military/us-army-taps-teradar-for-terahertz-sensors",
-          "date": "2026-12-30T17:38:44+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Drone.jpg",
-          "summary": "Small drones now pose one of the sharpest detection challenges on modern battlefields. They are..."
+          "title": "Anthropic foils hacking attempts as Google investigates Gemini model code theft",
+          "link": "https://interestingengineering.com/ai-robotics/anthropic-foils-hacking-attempts-google-gemini-code-theft",
+          "date": "2026-12-31T04:18:35+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/09/anthropic-ceo.jpg",
+          "summary": "Anthropic detected and thwarted attempts to break into its systems around the same time an..."
         },
         {
-          "title": "China builds massive 25 MW sea wind turbine that can withstand Category 17 typhoons",
-          "link": "https://interestingengineering.com/energy/china-builds-massive-25-mw-sea-wind-turbine",
-          "date": "2026-12-30T17:13:41+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Shanghai-electric.jpg",
-          "summary": "A 25 MW-class offshore turbine and its nacelle are complete at Shanghai Electric Wind Power’s..."
+          "title": "Australia to buy 200+ Tomahawk cruise missiles with a claimed range of 1,553 miles",
+          "link": "https://interestingengineering.com/military/australia-buy-200-tomahawk-cruise-missiles",
+          "date": "2026-12-31T03:47:29+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Australia-tomahawk-firing.jpg",
+          "summary": "Australia will purchase more than 200 Tomahawk cruise missiles from the United States. The country..."
         },
         {
-          "title": "All you need to know about GBU-39 Small Diameter Bomb used in US strikes on Havana",
-          "link": "https://interestingengineering.com/military/gbu-39-small-diameter-bomb-us-strikes-havana",
-          "date": "2026-12-30T17:08:05+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/GBU-39-Small-Diameter-Bomb.jpg",
-          "summary": "The United States’ strike on the facility in Havana Port, Cuba, brought the focus back..."
+          "title": "US firm builds data center in just 60 days as demand for computing power surges",
+          "link": "https://interestingengineering.com/ai-robotics/river-ai-kepler-data-center-60-days-thousands-gpus",
+          "date": "2026-12-31T03:23:24+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2025/05/iStock-1533655147.jpg",
+          "summary": "River AI, a U.S.-based artificial intelligence company, has built its first data center in just..."
         }
       ],
       "ok": true,
@@ -2682,8 +2682,8 @@
           "title": "Transit and Housing Were Hot Topics at ENR's 2026 Infrastructure Forums",
           "link": "https://www.enr.com/articles/64630-transit-and-housing-were-hot-topics-at-enrs-2026-infrastructure-forums",
           "date": "2026-12-30T20:49:29+00:00",
-          "image": "https://www.enr.com/ext/resources/2026/12/30/dow.webp?t=1798672638",
-          "summary": "The first part of a review of the pressing industry issues discussed at New York, Seattle and Los Angeles events this past year."
+          "image": "https://www.enr.com/ext/resources/2026/12/30/dow.webp?t=1798704773",
+          "summary": "The first part of pressing industry infrastructure challenges discussed at ENR New York City, Seattle and Los Angeles events this past year."
         },
         {
           "title": "$2.3B Contract Advances US Natural Gas Export Route Through Mexico",
