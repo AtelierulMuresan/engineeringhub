@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:55:16.289785+00:00",
+  "updated": "2027-01-01T16:27:07.211613+00:00",
   "feeds": [
     {
       "name": "BMW Group PressClub",
@@ -169,6 +169,13 @@
       "cat": "automotive",
       "items": [
         {
+          "title": "The 2027 Inventory Playbook",
+          "link": "https://www.autonews.com/resource_center/Lotlinx/an-2027-inventory-playbook/",
+          "date": "2027-01-01T13:00:00+00:00",
+          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/D_OUTamzI1mFO6LJExVQ18na84Q=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/Z65I5VY2HZHWVMBLF3ZR3N73VQ.png",
+          "summary": "13 data-backed predictions and a quarter-by-quarter plan to help dealers decide what to clear, stock and buy in 2027."
+        },
+        {
           "title": "Trump cuts auto tariff rate for companies that expand U.S. production",
           "link": "https://www.autonews.com/manufacturing/automakers/an-trump-auto-tariff-lower-rate-us-plants-1231/",
           "date": "2027-01-01T00:01:46+00:00",
@@ -230,13 +237,6 @@
           "date": "2026-12-29T12:19:46+00:00",
           "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/vreyyWo8kl3ZwEglMNrFnQncxbU=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/UUBUCFO4TZEOXPAJEEZNL4PMVA.jpg",
           "summary": "BYD's expansion into Europe tests its low-cost EV manufacturing model as EU local-content rules, higher costs and supplier challenges threaten its advantage."
-        },
-        {
-          "title": "Read the Automotive News digital edition for Dec. 28",
-          "link": "https://www.autonews.com/digital-edition/automotive-news/an-digital-edition-12-28-2026/",
-          "date": "2026-12-28T13:28:42+00:00",
-          "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/aS5LJY21LTAZniaR4iNDs9g4ZRk=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/NKZKH5S7NNHHJPHRT2K5ELHRXQ.png",
-          "summary": "Archive of digital edition for 12-28-2026."
         }
       ],
       "ok": true,
@@ -246,6 +246,20 @@
       "name": "InsideEVs",
       "cat": "automotive",
       "items": [
+        {
+          "title": "Ohio Now Allows Direct Sales Of More EV Brands, But There’s a Catch",
+          "link": "https://insideevs.com/news/820588/ohio-direct-sales-ease-2027/",
+          "date": "2027-01-01T15:00:00+00:00",
+          "image": "https://cdn.motor1.com/images/mgl/eoWP88/s3/2027-rivian-r2-insideevs-editors-choice-awards.jpg",
+          "summary": "Since 2014, only Tesla has been allowed to sell directly to consumers. Ohio House Bill 428 allows for more, even if exceptions remain."
+        },
+        {
+          "title": "BMW's iX3 Won This EV Range Test. But The Mercedes GLC  Came Surprisingly Close",
+          "link": "https://insideevs.com/news/820533/glc-epa-ix3-range-test/",
+          "date": "2027-01-01T13:00:00+00:00",
+          "image": "https://cdn.motor1.com/images/mgl/P3Vxjy/s3/oos-gla.jpg",
+          "summary": "Out of Spec took several EVs on a range test. The BMW iX3 won outright, but the GLC got the closest to its rated EPA range."
+        },
         {
           "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
           "link": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
@@ -301,20 +315,6 @@
           "date": "2026-12-30T16:26:18+00:00",
           "image": "https://cdn.motor1.com/images/mgl/zx0y3b/s3/2028-mercedes-amg-gt-suv.jpg",
           "summary": "The Mercedes-AMG GT SUV has a higher charging-power rating than any other non-Chinese EV."
-        },
-        {
-          "title": "Europe Is Finally Fixing One Of The Most Annoying Things About EV Charging",
-          "link": "https://insideevs.com/news/820431/eu-mandatory-fast-charger-card/",
-          "date": "2026-12-30T10:56:40+00:00",
-          "image": "https://cdn.motor1.com/images/mgl/8Apxbo/s3/ionity-s-charging-station-in-affi-at-lake-garda-in-italy-18-stalls-..jpg",
-          "summary": "You’ll soon need fewer apps to charge an EV on a European road trip. But you may still want to keep them."
-        },
-        {
-          "title": "Stellantis Pulls Out Of Two U.S. Battery Plants, Leaving Samsung SDI In Full Control",
-          "link": "https://insideevs.com/news/820425/stellantis-exits-starplus-battery-joint-venture-samsung-sdi-indiana/",
-          "date": "2026-12-30T09:14:42+00:00",
-          "image": "https://cdn.motor1.com/images/mgl/G3y0p1/s3/samsung-sdi-primx-batteries.jpg",
-          "summary": "The automaker is selling its stake in StarPlus Energy, exiting two planned EV battery manufacturing facilities in Indiana."
         }
       ],
       "ok": true,
@@ -417,6 +417,41 @@
       "cat": "automotive",
       "items": [
         {
+          "title": "Titomic to Supply 20 More Cold Spray Systems for Repairs in Ukraine",
+          "link": "https://3dprintingindustry.com/news/titomic-to-supply-20-more-cold-spray-systems-for-repairs-in-ukraine-290700/",
+          "date": "2027-01-01T13:56:47+00:00",
+          "image": null,
+          "summary": "Australia-based provider of technology solutions for industrial-scale metal additive manufacturing Titomic will send another 20 cold spray systems to Ukraine in 2027 under a $2.2…"
+        },
+        {
+          "title": "Northwestern Engineers 3D Print Self-Sensing Artificial Muscles in One Step",
+          "link": "https://3dprintingindustry.com/news/northwestern-engineers-3d-print-self-sensing-artificial-muscles-in-one-step-290758/",
+          "date": "2027-01-01T13:50:00+00:00",
+          "image": null,
+          "summary": "Northwestern University engineers have developed a 3D printing method for artificial muscles that produces the soft shell and liquid electrode of each fiber in a single extrusion…"
+        },
+        {
+          "title": "Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Printable Models",
+          "link": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761/",
+          "date": "2027-01-01T13:40:00+00:00",
+          "image": null,
+          "summary": "AI research company Anthropic launched Claude 3D Builds, a beta tool that turns a written description, photo, sketch or CAD file into a 3D model ready for printing. It is open to…"
+        },
+        {
+          "title": "RIT researchers map hydrogel performance to pave the way for 3D bioprinted skin, prosthetics and organs",
+          "link": "https://3dprintingindustry.com/news/rit-researchers-map-bioink-performance-to-pave-the-way-for-3d-bioprinted-skin-prosthetics-and-organs-290522/",
+          "date": "2027-01-01T13:30:00+00:00",
+          "image": null,
+          "summary": "Researchers at the Rochester Institute of Technology (RIT) are testing how different hydrogel-based materials behave in 3D bioprinting. They want to build a reference dataset that…"
+        },
+        {
+          "title": "3D Printing Industry review of the year: November 2026",
+          "link": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-november-2026-290913/",
+          "date": "2027-01-01T11:30:00+00:00",
+          "image": null,
+          "summary": "VulcanForms already ran 35 EOS M4 ONYX metal printers in Devens, Massachusetts, when it ordered another 200, together with ancillary equipment. Announced on 17 November, it was…"
+        },
+        {
           "title": "ELEGOO to Launch Saturn 5 Ultra Resin 3D Printer at CES 2027",
           "link": "https://3dprintingindustry.com/news/elegoo-to-launch-saturn-5-ultra-resin-3d-printer-at-ces-2027-290696/",
           "date": "2027-01-01T06:28:44+00:00",
@@ -450,41 +485,6 @@
           "date": "2026-12-31T13:50:00+00:00",
           "image": null,
           "summary": "Germany&#8217;s Federal Institute for Materials Research and Testing (BAM) has built a pavilion from 3D printed concrete components to demonstrate a process that can use over 25%…"
-        },
-        {
-          "title": "6K Inc. to Go Public in $550M SPAC Merger to Fund Tennessee Battery Materials Plant",
-          "link": "https://3dprintingindustry.com/news/6k-inc-to-go-public-in-550m-spac-merger-to-fund-tennessee-battery-materials-plant-290659/",
-          "date": "2026-12-31T13:45:00+00:00",
-          "image": null,
-          "summary": "Advanced materials company 6K Inc. has signed a definitive agreement to merge with D. Boral Acquisition I Corp. (DBCA), a Nasdaq-listed special purpose acquisition company (SPAC).…"
-        },
-        {
-          "title": "U.S. Navy 3D Prints Copper-Nickel Fittings Within 48 Hours for USS Gerald R. Ford Repair",
-          "link": "https://3dprintingindustry.com/news/u-s-navy-3d-prints-copper-nickel-fittings-within-48-hours-for-uss-gerald-r-ford-repair-290787/",
-          "date": "2026-12-31T13:30:00+00:00",
-          "image": null,
-          "summary": "The U.S. Navy has used additive manufacturing (AM) to produce 18 copper-nickel (CuNi) fittings for repairs to the chilled water piping system on the aircraft carrier USS Gerald R.…"
-        },
-        {
-          "title": "3D Printing Industry review of the year: October 2026",
-          "link": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-october-2026-290910/",
-          "date": "2026-12-31T11:30:00+00:00",
-          "image": null,
-          "summary": "Farsoon Technologies planned to keep 480 of the 520 standard metal 3D printers it expected to build in the first year at its proposed new factory. As 3D Printing Industry reported…"
-        },
-        {
-          "title": "3D Printed Replica Keeps Transplanted Wisdom Tooth Out of the Mouth for Under 10 Seconds",
-          "link": "https://3dprintingindustry.com/news/3d-printed-replica-keeps-transplanted-wisdom-tooth-out-of-the-mouth-for-under-10-seconds-290844/",
-          "date": "2026-12-31T10:03:03+00:00",
-          "image": null,
-          "summary": "A 30-year-old woman who lost a lower molar to decay has had it replaced with her own wisdom tooth, in a procedure planned around a 3D printed copy of that tooth. The case report,…"
-        },
-        {
-          "title": "Frog Robot Swims Without Motor or Batteries Using 3D Printed Light-Activated Muscles",
-          "link": "https://3dprintingindustry.com/news/frog-robot-swims-without-motor-or-batteries-using-3d-printed-light-activated-muscles-290848/",
-          "date": "2026-12-31T09:47:55+00:00",
-          "image": null,
-          "summary": "Soft robots could eventually assist with environmental monitoring and search and rescue in places that rigid machines struggle to access, but their artificial muscles must first…"
         }
       ],
       "ok": true,
@@ -892,6 +892,34 @@
       "cat": "space",
       "items": [
         {
+          "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
+          "link": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+          "date": "2027-01-01T16:07:40+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/h6xdkwFDb7MN6HSzERU9A5-1920-80.jpg",
+          "summary": "Amid the shining night lights from cities across Europe, astronauts on the International Space Station could see the sparkle of fireworks in celebration of the New Year."
+        },
+        {
+          "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+          "link": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+          "date": "2027-01-01T16:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/4feiNjBo8P6V9gG2RPdLqi-1920-80.jpg",
+          "summary": "From a dazzling Venus in the morning sky to Mars and Jupiter brightening ahead of opposition, January is a rewarding month for planet watchers."
+        },
+        {
+          "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+          "link": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+          "date": "2027-01-01T16:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg",
+          "summary": "From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight."
+        },
+        {
+          "title": "Full Moon names for 2027 — When to see them and how they got their names",
+          "link": "https://www.space.com/stargazing/full-moon-names-for-2027-when-to-see-them-and-how-they-got-their-names",
+          "date": "2027-01-01T13:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/GuUbJmoDaLJaqrksiksJCH-1920-80.jpg",
+          "summary": "From the Wolf Moon to the Cold Moon, discover the origins of each full moon's name and when to see them in 2027."
+        },
+        {
           "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
           "link": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
           "date": "2026-12-31T16:00:00+00:00",
@@ -932,34 +960,6 @@
           "date": "2026-12-30T16:44:32+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/5JngwpvBr2Tfjqd39yHL4K-1920-80.jpg",
           "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered."
-        },
-        {
-          "title": "Home of human spaceflight... from space  | Space photo of the day for Dec. 30, 2026",
-          "link": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026",
-          "date": "2026-12-30T16:12:32+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/UrWAMwnugYUNqFgZS6E88c-1920-80.jpg",
-          "summary": "Houston, Texas, home of the U.S. human spaceflight program and Mission Control, is seen in a photo taken during a Dec. 27, 2026 spacewalk outside of the International Space…"
-        },
-        {
-          "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
-          "date": "2026-12-30T16:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/pv75rwN5NGxkasPgwDVAET-1920-80.png",
-          "summary": "As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond."
-        },
-        {
-          "title": "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)",
-          "link": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video",
-          "date": "2026-12-30T14:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/M6HyHigGBTAmverCifLT3m-1920-80.jpg",
-          "summary": "“They’re afraid of what we’re doing, which means we’re doing something right.”"
-        },
-        {
-          "title": "Best space and sci-fi games of 2026: Halo, Star Trek, Star Wars and more",
-          "link": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-of-2026-halo-star-trek-star-wars-and-more",
-          "date": "2026-12-30T13:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/kEwH8YDfCYSq7PGBQ6YgmF-1920-80.jpg",
-          "summary": "Check ignition and prepare for blast-off as we launch into our ranking of the best sci-fi and space video games of 2026."
         }
       ],
       "ok": true,
@@ -1112,6 +1112,13 @@
       "cat": "space",
       "items": [
         {
+          "title": "This Week's Sky at a Glance, January 1– 10",
+          "link": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-january-1-10/",
+          "date": "2027-01-01T10:05:00+00:00",
+          "image": "http://skyandtelescope.org/wp-content/uploads/powerpress/SkyTourPodcastCover.png",
+          "summary": "The waning crescent Moon in the cold dawn hangs with Venus, then almost kisses low Antares. In the evenings, the House in the Hyades awaits your binocular exploration. The post…"
+        },
+        {
           "title": "January Podcast: Pretty Pleiades",
           "link": "https://skyandtelescope.org/stargazing-and-observing/astronomy-podcasts/sky-tour-podcast-january-2027/",
           "date": "2027-01-01T05:27:00+00:00",
@@ -1173,13 +1180,6 @@
           "date": "2026-12-22T14:00:00+00:00",
           "image": "http://skyandtelescope.org/wp-content/uploads/powerpress/SkyTourPodcastCover.png",
           "summary": "Researchers may have found the highest-redshift \"little red dot\" to date — and this little object could have some big implications. The post Have We Found the Earliest Little Red…"
-        },
-        {
-          "title": "Ashes of the First Stars, Hidden in Plain Sight",
-          "link": "https://skyandtelescope.org/uncategorized/ashes-of-the-first-stars-hidden-in-plain-sight/",
-          "date": "2026-12-21T14:00:00+00:00",
-          "image": "http://skyandtelescope.org/wp-content/uploads/powerpress/SkyTourPodcastCover.png",
-          "summary": "In the glare of a distant quasar lurks what may be the most pristine galaxy ever found. If it has any stars, they formed in strange ways. The post Ashes of the First Stars, Hidden…"
         }
       ],
       "ok": true,
@@ -1189,6 +1189,13 @@
       "name": "Universe Today",
       "cat": "space",
       "items": [
+        {
+          "title": "Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It",
+          "link": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
+          "date": "2027-01-01T15:49:15+00:00",
+          "image": "https://www.universetoday.com/article_images/Wow_signal_1_20261231_142414.jpg",
+          "summary": "It’s become a recurring theme in recent years: scientists find something that might indicate that there’s life on another planet. The media goes crazy, other scientists start…"
+        },
         {
           "title": "Voyager 1 Sends Science Data Again After 33-Day Blackout",
           "link": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
@@ -1251,13 +1258,6 @@
           "date": "2026-12-30T13:32:35+00:00",
           "image": "https://www.universetoday.com/article_images/niac-2026-phase2-hinshaw_20261230_133127.webp",
           "summary": "Traveling to Mars is hard on human bodies. Outside of Earth’s protective magnetosphere, astronauts are constantly subjected to solar storms and galactic cosmic rays that can tear…"
-        },
-        {
-          "title": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
-          "link": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
-          "date": "2026-12-30T03:13:58+00:00",
-          "image": "https://www.universetoday.com/article_images/VLT_images_of_two_planets_forming_around_the_young_star_WISPIT_2_eso2604a_20261230_030928.jpg",
-          "summary": "Studying protoplanets, also called planetary embryos or “baby” planets, is essential for understanding how the Earth formed and evolved and how we might search for life beyond…"
         }
       ],
       "ok": true,
@@ -1474,6 +1474,13 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "The Biggest New Game Releases Of January 2027",
+          "link": "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/",
+          "date": "2027-01-01T09:00:00+00:00",
+          "image": "https://www.gamespot.com/wp-content/uploads/2026/12/January-2027-games.jpg?w=300",
+          "summary": "It's the start of a new year, and typically, January is a sparse month when it comes to new releases. With the festive dust settling and a number of big games lined up for…"
+        },
+        {
           "title": "Epic Is Giving Away Payday 3 For Free This Week",
           "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
           "date": "2026-06-18T15:01:00+00:00",
@@ -1535,13 +1542,6 @@
           "date": "2026-12-21T15:41:19+00:00",
           "image": "https://www.gamespot.com/wp-content/uploads/2026/12/judasimage.png?w=300",
           "summary": "Game developer Ken Levine has shared his thoughts on the hot-button issue of artificial intelligence in game development. In an interview, Levine said he is using AI for mundane,…"
-        },
-        {
-          "title": "SoulCalibur Turns 30, And All Fans Got Was A Reminder That “The Legend Will Never Die”",
-          "link": "https://www.gamespot.com/articles/soulcalibur-turns-30-and-all-fans-got-was-a-reminder-that-the-legend-will-never-die/",
-          "date": "2026-12-21T15:21:29+00:00",
-          "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Soul-Calibur-6.jpg?w=300",
-          "summary": "December 21 marks the 30th anniversary of SoulCalibur--first released in Japan as Soul Edge--Bandai Namco's beloved fighting game franchise, which has been missing in action for…"
         }
       ],
       "ok": true,
@@ -1551,6 +1551,48 @@
       "name": "Polygon",
       "cat": "gaming",
       "items": [
+        {
+          "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
+          "link": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
+          "date": "2027-01-01T16:00:21+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/peter-claffey-dexter-sol-ansell-1.jpg",
+          "summary": "From epic fantasy adventures to ambitious sci-fi dramas, these are the 10 best science fiction and fantasy TV shows of 2026, ranked."
+        },
+        {
+          "title": "2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max",
+          "link": "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/",
+          "date": "2027-01-01T15:00:21+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/onslaught-4.jpg",
+          "summary": "Director Adam Wingard's most recent horror-thriller may still find its footing."
+        },
+        {
+          "title": "How to Join the Vindictus: Defying Fate Open Beta Test",
+          "link": "https://www.polygon.com/vindictus-defying-fate-open-beta-details/",
+          "date": "2027-01-01T14:30:21+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2027/01/untitled-design---2027-01-01t125655-077-97704529765738f8c43708ab9c2e03c3.jpg",
+          "summary": "PC and PS5 players can dive into Vindictus: Defying Fate via its open beta test, starting on January 6, 2027."
+        },
+        {
+          "title": "BG3's Romances Finally Get a Fan-Demanded Update After 3 Years",
+          "link": "https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/",
+          "date": "2027-01-01T14:00:21+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/bg3-love.jpg",
+          "summary": "Romantic Pursuits lets you share a bedroll with your Baldur’s Gate 3 partner during long rests, with approval checks and new companion lines."
+        },
+        {
+          "title": "The 50 Most Anticipated Games of 2027",
+          "link": "https://www.polygon.com/most-anticipated-games-2027/",
+          "date": "2027-01-01T11:00:21+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fable-key-art-79ae275c0bbdd48876f07a89c69ee792.jpg",
+          "summary": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies."
+        },
+        {
+          "title": "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions",
+          "link": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/",
+          "date": "2027-01-01T09:00:20+00:00",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/calvin-and-hobbes.jpg",
+          "summary": "Two classic Calvin and Hobbes comics from 1989 reveal Bill Watterson’s hilariously cynical take on New Year’s resolutions."
+        },
         {
           "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
           "link": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
@@ -1578,48 +1620,6 @@
           "date": "2026-12-31T20:30:21+00:00",
           "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24285183/Witcher_3_Ciri.png",
           "summary": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3."
-        },
-        {
-          "title": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
-          "link": "https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/",
-          "date": "2026-12-31T19:30:22+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9374271/tribbles.jpg",
-          "summary": "Star Trek’s “The Trouble with Tribbles” turns 59 this year, and William Shatner’s comedic performance as Captain Kirk remains as entertaining as ever."
-        },
-        {
-          "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
-          "link": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
-          "date": "2026-12-31T19:25:18+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg",
-          "summary": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port."
-        },
-        {
-          "title": "They KEEP asking him to say this...",
-          "link": "https://www.polygon.com/video/they-keep-asking-him-to-say-this/",
-          "date": "2026-12-31T18:41:18+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/they-keep-asking-him-to-say-this-7ad18d9a990d64f883ec3ab8647c377c.png",
-          "summary": "It's a good line."
-        },
-        {
-          "title": "The Next Evolution in Laptop Tech Starts With Your Screen",
-          "link": "https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen/",
-          "date": "2026-12-31T18:30:21+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/asus-rog-4-9b9031eeb651ffa60dd75845d1e7555f.jpg",
-          "summary": "ASUS ROG’s evolving Nebula display technology and Zephyrus G14 and G16 make the case for a more complete kind of performance."
-        },
-        {
-          "title": "10 Worst Movies of 2026, According to Metacritic",
-          "link": "https://www.polygon.com/worst-movies-2026-metacritic/",
-          "date": "2026-12-31T18:00:21+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/runner_3_3000.jpg",
-          "summary": "Too many of us are invested in ending the year with a bang. Let's try a whimper instead: the worst movies of 2026, according to Metacritic."
-        },
-        {
-          "title": "What Can We Learn From the State of Video Games in 2026? Nothing!",
-          "link": "https://www.polygon.com/video-game-industry-2026-analysis/",
-          "date": "2026-12-31T17:30:20+00:00",
-          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/highguard-review-header.jpg",
-          "summary": "A complicated year for video games made it hard to figure out what's working and what's not in a troubled industry."
         }
       ],
       "ok": true,
@@ -1629,6 +1629,13 @@
       "name": "Eurogamer",
       "cat": "gaming",
       "items": [
+        {
+          "title": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
+          "link": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
+          "date": "2027-01-01T10:00:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/eurogamer-readers-top-50-games-of-2026-GOTY.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "That's it, the year is done, and another new one begins. Happy New Year! May 2027 bring you many pleasant surprises and the time you need to clear your gaming backlogs. Read more"
+        },
         {
           "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
           "link": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
@@ -1691,13 +1698,6 @@
           "date": "2026-12-30T16:14:20+00:00",
           "image": "https://assetsio.gnwcdn.com/PS5_on-blue-background.png?width=690&quality=85&format=jpg&auto=webp",
           "summary": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out. Read more"
-        },
-        {
-          "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-          "link": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-          "date": "2026-12-30T15:01:40+00:00",
-          "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-30-at-14.44.12.png?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more"
         }
       ],
       "ok": true,
@@ -1786,6 +1786,13 @@
       "cat": "gaming",
       "items": [
         {
+          "title": "The final RPS Christmas Cracker 2026",
+          "link": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
+          "date": "2027-01-01T10:00:00+00:00",
+          "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up…"
+        },
+        {
           "title": "Jeremy's most anticipated PC games for 2027",
           "link": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
           "date": "2026-12-31T17:00:00+00:00",
@@ -1847,13 +1854,6 @@
           "date": "2026-12-29T10:00:00+00:00",
           "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
           "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up…"
-        },
-        {
-          "title": "Callum's most anticipated PC games for 2027",
-          "link": "https://www.rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027",
-          "date": "2026-12-28T17:00:00+00:00",
-          "image": "https://assetsio.gnwcdn.com/most-anticipated-callum.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "summary": "2027 feels like a big year. Mainly because I turn 30 and will finally be able to relate to that one Bo Burnham song where he's terrified that no one will say \"Ah, you're in your…"
         }
       ],
       "ok": true,
@@ -1863,6 +1863,34 @@
       "name": "PC Gamer",
       "cat": "gaming",
       "items": [
+        {
+          "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
+          "link": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
+          "date": "2027-01-01T15:57:33+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/aCn6GEeP9i6YWCxnXTRRcG-1920-80.jpg",
+          "summary": "Number six will ASTONISH you. Just kidding, it's Bloodborne."
+        },
+        {
+          "title": "The cozy game launches in January are bringing all the flavors of simulation from godly prophecies to animal villages",
+          "link": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+          "date": "2027-01-01T15:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/D9EWzuXeFckn2c45DkaLpW-1920-80.jpg",
+          "summary": "Run a restaurant, become a priestess, and restore ships from the bottom of the sea. It's sims all the way down this month."
+        },
+        {
+          "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+          "link": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+          "date": "2027-01-01T14:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/CNzRgn74H9QnrYLSYCKvyA-1920-80.png",
+          "summary": "Josh is going off on one about MUDs again, lads."
+        },
+        {
+          "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+          "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+          "date": "2027-01-01T14:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-1920-80.jpg",
+          "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it."
+        },
         {
           "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
           "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
@@ -1904,34 +1932,6 @@
           "date": "2026-12-31T03:06:04+00:00",
           "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg",
           "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users."
-        },
-        {
-          "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-          "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-          "date": "2026-12-30T23:15:21+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/DRAvip4buV4DMD7biWSmJ6-1920-80.jpg",
-          "summary": "The mod recreates gig work in Azeroth."
-        },
-        {
-          "title": "My favorite game of 2026 looks like it comes from 1996",
-          "link": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
-          "date": "2026-12-30T16:19:33+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/bRUKskq9RYLMKs876Vo7Cg-1920-80.jpg",
-          "summary": "Underkeep brings the feeling of classic dungeon crawlers into the 21st century."
-        },
-        {
-          "title": "The definition of a PC is changing, and I don't mind",
-          "link": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
-          "date": "2026-12-30T16:19:01+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/igBtr3u3sJwekoRA2kuqRE-1920-80.png",
-          "summary": "Linux, Arm, Proton, the Steam Frame, RTX Spark… heck, Apple even slapped a keyboard on a phone chip and called it a laptop this year."
-        },
-        {
-          "title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
-          "link": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
-          "date": "2026-12-30T16:00:00+00:00",
-          "image": "https://cdn.mos.cms.futurecdn.net/6frSp3frg4t6zCS6t3e3aA-1920-80.jpg",
-          "summary": "The 2025 'MMO massacre' is still being felt."
         }
       ],
       "ok": true,
@@ -1941,6 +1941,13 @@
       "name": "PlayStation Blog",
       "cat": "gaming",
       "items": [
+        {
+          "title": "14 most-wanted PS5 games of early 2027",
+          "link": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+          "date": "2027-01-01T16:00:00+00:00",
+          "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg",
+          "summary": "We were absolutely buried in great games in 2026. The vast and strange open world of Control Resonant, the frightening story driven horrors of Silent Hill: Townfall, the beautiful…"
+        },
         {
           "title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
           "link": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
@@ -2003,13 +2010,6 @@
           "date": "2026-12-18T18:00:35+00:00",
           "image": "https://live.staticflickr.com/65535/55714086446_955b20a980_k.jpg",
           "summary": "Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:…"
-        },
-        {
-          "title": "Fate/Extra Record demo launches on PS5 today",
-          "link": "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/",
-          "date": "2026-12-18T15:01:06+00:00",
-          "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg",
-          "summary": "Today your quest to emerge victorious in the Moon Holy Grail War begins. Available now at PlayStation Store, the Fate/Extra Record demo is an expansive introduction to the full…"
         }
       ],
       "ok": true,
@@ -2332,74 +2332,74 @@
       "cat": "engineering",
       "items": [
         {
-          "title": "New defect-engineering method boosts superconducting magnet performance by 15 times",
-          "link": "https://interestingengineering.com/innovation/mit-reinforcement-learning-superconducting-magnets-fusion",
-          "date": "2027-01-01T03:51:35+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/fusion.jpg",
-          "summary": "MIT researchers have developed a computational approach that could help design more powerful superconducting magnets..."
+          "title": "US defense firm fires 30 mm cannon and machine guns from a single anti-drone sled",
+          "link": "https://interestingengineering.com/military/moog-fires-cannon-guns-drone-sled",
+          "date": "2027-01-01T15:24:22+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/Moog.jpg",
+          "summary": "US defense firm Moog has completed the first live-fire test of its new air defense..."
         },
         {
-          "title": "Upgraded Iron Dome intercepts rockets, cruise missiles, drones in new Israeli test",
-          "link": "https://interestingengineering.com/military/iron-dome-intercepts-rockets-missiles",
-          "date": "2027-01-01T03:35:57+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/10crfphjugm.jpg",
-          "summary": "Israel has successfully tested an upgraded version of its Iron Dome air defense system against..."
+          "title": "China claims airborne wind power system tested successfully at 32,000 feet",
+          "link": "https://interestingengineering.com/energy/china-yunchuan-10000-floating-wind-power",
+          "date": "2027-01-01T14:29:10+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/Airborne-wind-power-system.jpg",
+          "summary": "China has claimed the successful completion of a 10,000-meter-class floating wind power verification test. The..."
         },
         {
-          "title": "NVIDIA-backed startup gets approval for 88,000 data center satellites in space",
-          "link": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites",
-          "date": "2027-01-01T03:15:51+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/starcloud-hero-poster.jpeg",
-          "summary": "The Federal Communications Commission (FCC) has authorized Starcloud, a NVIDIA-back space startup, to operate a..."
+          "title": "Up to 148,000-year-old fossil in China reveals first Denisovan forearm bone",
+          "link": "https://interestingengineering.com/science/denisovan-fossils-china-forearm-bone",
+          "date": "2027-01-01T13:54:04+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/denisovan-bones.jpg",
+          "summary": "Researchers at the Chinese Academy of Sciences (CAS) have identified the first known Denisovan forearm..."
         },
         {
-          "title": "OpenAI takes on cosmic censorship and Navier-Stokes in sweeping 55-paper release",
-          "link": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics",
-          "date": "2027-01-01T02:42:13+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/GettyImages-2273062641.jpg",
-          "summary": "OpenAI has made bold claims about some of science’s biggest unanswered questions, challenging assumptions linked..."
+          "title": "Starlink-connected ground robot turned into 220-pound bomb-carrying strike drone",
+          "link": "https://interestingengineering.com/military/ground-robot-turned-into-bomb-drone",
+          "date": "2027-01-01T13:42:21+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/Bimbo-1.jpg",
+          "summary": "Ukrainian defense firm Armolab has turned its Unimod logistics robot into a one-way attack drone...."
         },
         {
-          "title": "World-first: China completes MW-scale seawater hydrogen trial with 99.99% pure output",
-          "link": "https://interestingengineering.com/energy/china-seawater-hydrogen-production-megawatt-sea-trial",
-          "date": "2026-12-31T21:42:21+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/China-completes-worlds-largest-megawatt-scale-sea-trial-of-hydrogen-production-directly-from-seawater.jpg",
-          "summary": "China has completed the world’s largest megawatt-scale sea trial of hydrogen production directly from seawater..."
+          "title": "Mercedes-AMG electric SUV hits 737 kW charging speed, adds 111 kWh in 14 minutes",
+          "link": "https://interestingengineering.com/transportation/mercedes-amg-electric-suv-hits-737-kw",
+          "date": "2027-01-01T13:38:44+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/Mercedes-AMG-GT-SUV.jpg",
+          "summary": "A Mercedes-AMG GT SUV hit a peak charging speed of 737 kilowatts (kW) at an..."
         },
         {
-          "title": "Tesla’s Optimus Gen 3 makes debut with autonomous soccer demo at training facility",
-          "link": "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer",
-          "date": "2026-12-31T20:54:56+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/optimus-gen-3-1.jpg",
-          "summary": "Tesla is closing out 2026 on a high note. The Elon Musk-led company unveiled Optimus..."
+          "title": "Chinese firms’ 100 GWh battery deal to power up to 2 million EVs with standardized cells",
+          "link": "https://interestingengineering.com/energy/chinese-battery-deal-for-2-million-evs",
+          "date": "2027-01-01T13:09:04+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/Battery-Material.jpg",
+          "summary": "Leapmotor and Gotion High-Tech have signed a three-year agreement for 100 GWh of power batteries...."
         },
         {
-          "title": "China builds EV battery test facility that recreates -58°F cold and extreme winds",
-          "link": "https://interestingengineering.com/transportation/catl-battery-testing-facility-winter-conditions",
-          "date": "2026-12-31T18:39:51+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-44-2.jpg",
-          "summary": "Contemporary Amperex Technology Co. Ltd. has developed a battery pack testing facility which can recreate..."
+          "title": "Google scientists reverse quantum scrambling, measure magnetic field using 49 qubits",
+          "link": "https://interestingengineering.com/science/google-reverse-quantum-scrambling-49-qubits",
+          "date": "2027-01-01T12:58:33+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/Quantum-computer-1.jpg",
+          "summary": "Researchers at Google Quantum AI and the Unitary Foundation have successfully reversed quantum scrambling using..."
         },
         {
-          "title": "Unknown microbes in marine rust may help explain how steel corrodes underwater",
-          "link": "https://interestingengineering.com/science/microbes-marine-steel-rust-corrosion",
-          "date": "2026-12-31T18:21:03+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-43-1.jpg",
-          "summary": "Microorganisms residing in rust on marine steel may play an important role. Researchers from the..."
+          "title": "Voyager 1 returns science data after 1981 records help NASA fix 35-day outage",
+          "link": "https://interestingengineering.com/space/voyager-1-science-data-returns",
+          "date": "2027-01-01T12:51:25+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/1-Voyager-artist-concept.jpg",
+          "summary": "Science data from Voyager 1, currently around 16.1 billion miles (25.9 billion kilometers) from Earth,..."
         },
         {
-          "title": "Chinese firm’s 27,558-lbf reusable rocket engine turns waste heat into power",
-          "link": "https://interestingengineering.com/space/china-cq-20-methane-rocket-engine",
-          "date": "2026-12-31T18:16:18+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/kycqfk-b_v8.jpg",
-          "summary": "Private Chinese rocket maker Galactic Energy Aerospace (GAE) has finished building its first CQ-20 liquid..."
+          "title": "BAE Systems to upgrade aging US Army facility that makes military ammunition propellant",
+          "link": "https://interestingengineering.com/military/bae-systems-to-upgrade-ammunition-plant",
+          "date": "2027-01-01T12:36:09+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/Rocket-Tube-Propellant-Production.jpg",
+          "summary": "The U.S. Army has awarded BAE Systems a contract worth up to $150 million to..."
         },
         {
-          "title": "Top 7 must-read space stories of 2026 – Interesting Engineering",
-          "link": "https://interestingengineering.com/space/top-7-space-stories-of-2026",
-          "date": "2026-12-31T17:45:51+00:00",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/1-3-2.jpg?w=150&h=150&crop=1",
-          "summary": "Living tissues printed in orbit and record-cold atoms floating in microgravity made 2026 a busy..."
+          "title": "Moon’s soil may preserve 100 million years of radioactive debris from supernovas",
+          "link": "https://interestingengineering.com/space/moon-radioactive-stardust-solar-systems-space",
+          "date": "2027-01-01T12:30:00+00:00",
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-27-1.jpg",
+          "summary": "Scientists have created a new model to determine how radioactive material thrown out by exploding..."
         }
       ],
       "ok": true,
@@ -2502,6 +2502,13 @@
       "cat": "engineering",
       "items": [
         {
+          "title": "Until breathing feels good",
+          "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+          "date": "2027-01-01T10:00:00+00:00",
+          "image": "https://wp.technologyreview.com/wp-content/uploads/2024/09/cropped-TR-Logo-Block-Centered-R.png?w=32",
+          "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it…"
+        },
+        {
           "title": "How Copenhagen charts a path forward for clean shipping",
           "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
           "date": "2026-12-31T10:00:00+00:00",
@@ -2563,13 +2570,6 @@
           "date": "2026-12-25T10:00:00+00:00",
           "image": "https://wp.technologyreview.com/wp-content/uploads/2024/09/cropped-TR-Logo-Block-Centered-R.png?w=32",
           "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in…"
-        },
-        {
-          "title": "AI is giving people an extreme case of future shock",
-          "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-          "date": "2026-12-24T10:00:00+00:00",
-          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some…"
         }
       ],
       "ok": true,
@@ -2579,6 +2579,34 @@
       "name": "Ars Technica",
       "cat": "engineering",
       "items": [
+        {
+          "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+          "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+          "date": "2027-01-01T16:21:15+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-500x500-1798727981.jpg",
+          "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s"
+        },
+        {
+          "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+          "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+          "date": "2027-01-01T14:11:07+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-500x500.jpg",
+          "summary": "\"I had a vision. I saw gods, wars, and the dark side.\""
+        },
+        {
+          "title": "Strange prehistoric squid was the chunkiest of its kind",
+          "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+          "date": "2027-01-01T13:00:00+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-500x500.jpg",
+          "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment."
+        },
+        {
+          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+          "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "date": "2027-01-01T12:00:59+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-500x500.jpg",
+          "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+        },
         {
           "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
           "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
@@ -2620,34 +2648,6 @@
           "date": "2026-12-30T12:00:04+00:00",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-500x500-1783536860.jpg",
           "summary": "One court after another rejects claim that sports event contracts aren't gambling."
-        },
-        {
-          "title": "Politics overrules personal experience: partisanship and antidepressants",
-          "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-          "date": "2026-12-29T20:41:40+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-500x500.jpg",
-          "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse."
-        },
-        {
-          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-          "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-          "date": "2026-12-29T18:10:01+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-500x500-1748090947.jpg",
-          "summary": "Five out of six times, the egg (including the yolk) was still intact after impact."
-        },
-        {
-          "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-          "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-          "date": "2026-12-29T13:00:18+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-500x500.jpg",
-          "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda."
-        },
-        {
-          "title": "Film Technica: Our top picks for the best films of 2026",
-          "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-          "date": "2026-12-29T12:00:15+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-500x500.jpg",
-          "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything."
         }
       ],
       "ok": true,
